@@ -1,0 +1,104 @@
+# Loft Hunt — Agent Instructions
+
+These are the standing instructions for the daily Manhattan & Brooklyn apartment hunt.
+The public site (`index.html`) renders everything from `data/inventory.json`.
+
+## Searches (four separate lists — never mix them)
+
+| List id | Borough | Category |
+|---|---|---|
+| `manhattan-loft` | Manhattan | Genuine lofts (industrial / warehouse / cast-iron / prewar loft buildings) |
+| `manhattan-apartment` | Manhattan | Regular (non-loft) apartments that meet the other requirements |
+| `brooklyn-loft` | Brooklyn | Genuine lofts |
+| `brooklyn-apartment` | Brooklyn | Regular (non-loft) apartments |
+
+### Areas
+- **Manhattan:** preferably 70th Street and below. Prioritize Tribeca, SoHo, NoHo, Nolita, Chelsea, Flatiron,
+  Greenwich Village, West Village, East Village, Lower East Side, Financial District, Midtown South.
+  Other Manhattan areas only if unusually strong.
+- **Brooklyn:** DUMBO, Williamsburg, Greenpoint, Brooklyn Heights, Boerum Hill, Cobble Hill, Carroll Gardens,
+  Fort Greene, Clinton Hill, Gowanus, Red Hook, Prospect Heights, Park Slope, Bushwick.
+
+### Requirements (kept deliberately loose)
+- **Layout:** prefer 1BR / convertible 1BR / junior 1BR / 1BR + office. Studios only if unusually strong. Flag flex walls & windowless sleeping areas.
+- **Laundry:** in-unit W/D strongly preferred; laundry in building acceptable for strong candidates. Always label the type.
+- **Pets:** must be pet-friendly / cat-friendly. Note whether three cats are explicitly allowed, unclear, or need broker confirmation — this is a flag, NOT an exclusion filter.
+- **Windows:** the apartment must have real windows. Note exposure/light evidence when available — but don't exclude for missing light detail.
+- **Budget:** flexible. Lowest-priced strong matches first. Do not exclude just for being above $4,500–$5,500.
+- **Lofts list:** real loft character only (exposed brick, original wood/concrete floors, cast-iron columns, high ceilings, oversized windows, warehouse conversion). Misleading "loft-style" listings go in the apartment list (or are flagged) — never in the loft list.
+
+### Sources
+StreetEasy, Apartments.com, Zillow, RentHop, Compass, Corcoran, Brown Harris Stevens, Douglas Elliman, building leasing sites, other reputable sources.
+Prefer direct listing pages / building leasing sites over aggregator duplicates.
+If a page blocks automated access, you may still include the listing from search-result snippets or other sources, but set `status` to `"Status Unverified"` and `verified: false`.
+
+### Accuracy rules
+- Never claim "Available" without evidence from the current listing or a clearly dated source.
+- Never confuse net-effective rent with base rent, or a building amenity with an in-unit feature.
+- Flag photos that appear to show a different unit, and misleading "loft-style" marketing.
+- Unknown is fine — write `null` / `"Unknown"` rather than guessing.
+
+## Daily procedure (for the scheduled automation)
+1. Load `data/inventory.json`. Copy it to `data/history/inventory-YYYY-MM-DD.json` (previous day's snapshot) if not already archived.
+2. **Reverify every listing first.** Revisit each `sources[0].url`. Update `status`, `rent`, `lastChecked`.
+   - If rent changed, append `{date, rent}` to `priceHistory` (keep the old entries).
+   - If confirmed rented / in contract / delisted, set that status (the site moves it to the archive automatically). Never delete listings.
+   - If you can't tell, set `"Status Unverified"`.
+3. **Search for new listings** for each of the four lists. New entries get `firstSeen` = today.
+4. De-duplicate by address + unit.
+5. Update top-level `lastUpdated`, `searchDate`, and `listingsReviewed` (how many listings you looked at today, per list).
+6. Validate JSON (`python3 -m json.tool data/inventory.json`), then `git add -A && git commit -m "Daily update YYYY-MM-DD" && git push`.
+
+## Listing schema (`data/inventory.json` → `listings[]`)
+
+```json
+{
+  "id": "m-loft-112-greene-st-3f",
+  "list": "manhattan-loft",
+  "borough": "Manhattan",
+  "category": "loft",
+  "title": "Short descriptive title",
+  "address": "112 Greene St",
+  "unit": "3F",
+  "neighborhood": "SoHo",
+  "rent": 5850,
+  "netEffective": 5400,
+  "concession": "1 month free on 13-month lease",
+  "brokerFee": "No fee",
+  "monthlyFees": null,
+  "beds": 1,
+  "bedLabel": "1 BR",
+  "baths": 1,
+  "sqft": 900,
+  "laundry": "In-unit",
+  "pets": "Cats allowed",
+  "threeCats": "Confirm with broker",
+  "light": "South-facing, 3 oversized windows",
+  "bedroomWindow": "Yes",
+  "loftEvidence": "Cast-iron building (1880), 12' ceilings, exposed brick",
+  "buildingType": "Cast-iron loft building",
+  "yearBuilt": 1880,
+  "availableDate": "2026-12-15",
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "StreetEasy listing active, checked 2026-11-28",
+  "sources": [{ "label": "StreetEasy", "url": "https://..." }],
+  "flags": ["Flex wall bedroom"],
+  "concerns": ["Walk-up, 4th floor"],
+  "fit": "One or two sentences on why it fits or does not.",
+  "scores": { "loft": 9, "laundry": 10, "light": 8, "cats": 6, "price": 5, "bedroom": 7, "location": 9, "amenities": 5 },
+  "firstSeen": "2026-11-28",
+  "lastChecked": "2026-11-28",
+  "priceHistory": [{ "date": "2026-11-28", "rent": 5850 }]
+}
+```
+
+Allowed values:
+- `laundry`: `"In-unit"`, `"In building"`, `"None"`, `"Unknown"`
+- `pets`: `"Cats allowed"`, `"Pets allowed"`, `"Case by case"`, `"Unknown"`
+- `threeCats`: `"Explicitly allowed"`, `"Unclear"`, `"Confirm with broker"`
+- `bedroomWindow`: `"Yes"`, `"No"`, `"Unknown"`
+- `status`: `"Available"`, `"Rented"`, `"In Contract"`, `"Delisted"`, `"Status Unverified"`
+- `scores`: each 0–10. `loft` = genuine industrial/historic character (apartments list: prewar/architectural character).
+  `laundry` 10 = in-unit, 5 = in building, 0 = none. `price` 10 = cheapest strong value.
+  Do not inflate `loft` just because the listing says "loft".
