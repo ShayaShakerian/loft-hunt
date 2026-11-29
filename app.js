@@ -1,13 +1,13 @@
 (() => {
   const WEIGHTS = [
-    ["loft", "Character (genuine loft / historic)", 22],
-    ["laundry", "In-unit washer/dryer", 18],
-    ["light", "Brightness & windows", 16],
-    ["cats", "Cat compatibility (3 cats)", 14],
-    ["price", "Price & value", 12],
-    ["bedroom", "True bedroom usability", 8],
-    ["location", "Preferred location", 6],
-    ["amenities", "Amenities & convenience", 4],
+    ["loft", "Character (genuine loft / historic)", 22, "Character"],
+    ["laundry", "In-unit washer/dryer", 18, "Laundry"],
+    ["light", "Brightness & windows", 16, "Light"],
+    ["cats", "Cat compatibility (3 cats)", 14, "Cats"],
+    ["price", "Price & value", 12, "Price"],
+    ["bedroom", "True bedroom usability", 8, "Bedroom"],
+    ["location", "Preferred location", 6, "Location"],
+    ["amenities", "Amenities & convenience", 4, "Amenities"],
   ];
   const ACTIVE = new Set(["Available", "Status Unverified"]);
   const ARCHIVED = new Set(["Rented", "In Contract", "Delisted"]);
@@ -17,7 +17,12 @@
   };
 
   let inv = { listings: [] };
-  const state = { borough: "Manhattan", category: "loft", q: "", laundry: "", status: "", maxRent: "", beds: "", cats: "", sort: "score", dir: -1, open: null };
+  const state = { borough: "Manhattan", category: "loft", q: "", laundry: "", status: "", maxRent: "", beds: "", cats: "", saved: "", sort: "score", dir: -1, open: null };
+
+  const SAVED_KEY = "loftHunt.saved";
+  const saved = new Set((() => { try { return JSON.parse(localStorage.getItem(SAVED_KEY)) || []; } catch { return []; } })());
+  const persistSaved = () => { try { localStorage.setItem(SAVED_KEY, JSON.stringify([...saved])); } catch {} };
+  const heart = (l) => `<button type="button" class="heart ${saved.has(l.id) ? "on" : ""}" data-heart="${esc(l.id)}" aria-pressed="${saved.has(l.id)}" title="${saved.has(l.id) ? "Remove from saved" : "Save this listing"}">${saved.has(l.id) ? "♥" : "♡"}</button>`;
 
   const $ = (s, el = document) => el.querySelector(s);
   const esc = (v) => String(v ?? "").replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
@@ -103,6 +108,7 @@
       [act.filter(lastChange).length, "Price changes"],
       [ls.filter((l) => l.status === "Status Unverified").length, "Needs reverification"],
       [ls.filter((l) => ARCHIVED.has(l.status)).length, "Archived"],
+      [ls.filter((l) => saved.has(l.id)).length, "♥ Saved"],
     ];
     $("#boroughStats").innerHTML = stats.map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${esc(l)}</div></div>`).join("");
     document.querySelectorAll("#listTabs button").forEach((b) => {
@@ -115,7 +121,7 @@
   function pickCard(l, i) {
     const s = score(l);
     return `<article class="pick">
-      <div style="display:flex;justify-content:space-between;align-items:center"><span class="rank">#${i + 1} overall</span><span class="score ${scoreClass(s)}">${s}</span></div>
+      <div class="pick-top"><span class="rank">#${i + 1} overall</span><span class="pick-actions">${heart(l)}<span class="score ${scoreClass(s)}">${s}</span></span></div>
       <h3>${esc(l.title || l.address)}</h3>
       <div class="addr">${esc(l.address)}${l.unit ? ", Unit " + esc(l.unit) : ""} · ${esc(l.neighborhood)}</div>
       <div class="price">${priceBlock(l)}</div>
@@ -123,6 +129,28 @@
       <p class="fit">${esc(l.fit)}</p>
       ${(l.concerns || []).length ? `<ul class="concerns">${l.concerns.map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
       <div class="links">${(l.sources || []).map((s) => link(s.url, s.label + " ↗")).join("")}</div>
+    </article>`;
+  }
+
+  function newCard(l, rank, total) {
+    const s = score(l), sc = l.scores || {};
+    const verdict = s >= 75 ? "Strong match" : s >= 55 ? "Good match" : "Weaker match";
+    return `<article class="newcard">
+      <div class="newcard-score ${scoreClass(s)}"><div class="big">${s}</div><div class="of">/100</div><div class="verdict">${verdict}</div></div>
+      <div class="newcard-body">
+        <div class="pick-top"><span class="rank">New · ranks #${rank} of ${total} current</span>${heart(l)}</div>
+        <h3><a href="#row-${esc(l.id)}" data-open="${esc(l.id)}">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""}</a></h3>
+        <div class="addr">${esc(l.neighborhood)} · ${esc(l.bedLabel || "?")}${l.sqft ? " · " + esc(l.sqft) + " ft²" : ""}</div>
+        <div class="price">${priceBlock(l)}</div>
+        <div class="chips">${statusBadge(l.status)} ${laundryChip(l.laundry)} ${catChip(l)}</div>
+        <div class="bars">${WEIGHTS.map(([k, label, w, short]) => {
+          const v = Number(sc[k]) || 0;
+          return `<div class="bar" title="${esc(label)}: ${v}/10 × ${w} pts"><span>${esc(short)}</span><i><em style="width:${v * 10}%"></em></i><b>${Math.round(v * w / 10)}<small>/${w}</small></b></div>`;
+        }).join("")}</div>
+        <p class="fit">${esc(l.fit)}</p>
+        ${(l.concerns || []).length ? `<ul class="concerns">${l.concerns.slice(0, 3).map((c) => `<li>${esc(c)}</li>`).join("")}</ul>` : ""}
+        <div class="links">${(l.sources || []).map((x) => link(x.url, x.label + " ↗")).join("")}</div>
+      </div>
     </article>`;
   }
 
@@ -154,6 +182,8 @@
     if (state.beds === "studio") out = out.filter((l) => (l.beds || 0) < 1);
     if (state.cats === "3ok") out = out.filter((l) => l.threeCats === "Explicitly allowed");
     if (state.cats === "confirm") out = out.filter((l) => l.threeCats !== "Explicitly allowed");
+    if (state.saved === "saved") out = out.filter((l) => saved.has(l.id));
+    if (state.saved === "new") out = out.filter(isNew);
     const key = {
       score: score, rent: (l) => l.rent ?? 1e9, net: (l) => l.netEffective ?? l.rent ?? 1e9,
       sqft: (l) => l.sqft ?? 0, address: (l) => l.address || "", neighborhood: (l) => l.neighborhood || "",
@@ -168,7 +198,7 @@
   function detailRow(l) {
     const s = l.scores || {};
     const d = (label, v) => `<div><b>${esc(label)}</b>${v == null || v === "" ? "—" : v}</div>`;
-    return `<tr class="detail"><td colspan="9">
+    return `<tr class="detail"><td colspan="10">
       <p style="margin:0 0 12px">${esc(l.fit)}</p>
       <div class="detail-grid">
         ${d("Base rent", money(l.rent))}
@@ -196,7 +226,7 @@
   }
 
   function tableHtml(rows) {
-    const cols = [["score", "Score"], ["address", "Listing"], ["neighborhood", "Area"], ["rent", "Rent"], [null, "Layout"], [null, "Laundry"], [null, "Cats"], ["status", "Status"], [null, "Link"]];
+    const cols = [[null, "♥"], ["score", "Score"], ["address", "Listing"], ["neighborhood", "Area"], ["rent", "Rent"], [null, "Layout"], [null, "Laundry"], [null, "Cats"], ["status", "Status"], [null, "Link"]];
     const head = cols.map(([k, l]) => k
       ? `<th data-sort="${k}">${l} <span class="arrow">${state.sort === k ? (state.dir > 0 ? "▲" : "▼") : ""}</span></th>`
       : `<th class="nosort">${l}</th>`).join("");
@@ -204,7 +234,8 @@
     const body = rows.map((l) => {
       const s = score(l), ch = lastChange(l);
       const rent = `${money(l.rent)}${ch ? `<br><span class="${ch.to < ch.from ? "down" : "up"}">${ch.to < ch.from ? "▼" : "▲"} from ${money(ch.from)}</span>` : ""}${l.netEffective && l.netEffective !== l.rent ? `<br><span class="a">${money(l.netEffective)} net</span>` : ""}`;
-      return `<tr class="row" id="row-${esc(l.id)}" data-id="${esc(l.id)}">
+      return `<tr class="row ${isNew(l) ? "is-new" : ""}" id="row-${esc(l.id)}" data-id="${esc(l.id)}">
+        <td>${heart(l)}</td>
         <td><span class="score ${scoreClass(s)}">${s}</span></td>
         <td><div class="t">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""} ${isNew(l) ? '<span class="chip good">New</span>' : ""}</div><div class="a">${esc(l.title)}</div></td>
         <td>${esc(l.neighborhood)}</td>
@@ -217,6 +248,19 @@
       </tr>${state.open === l.id ? detailRow(l) : ""}`;
     }).join("");
     return `<div class="table-wrap"><table><thead><tr>${head}</tr></thead><tbody>${body}</tbody></table></div>`;
+  }
+
+  const addr = (l) => `<a href="#row-${esc(l.id)}" data-open="${esc(l.id)}">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""}</a><div class="a">${esc(l.neighborhood)}</div>`;
+
+  function savedHtml() {
+    const label = listLabel(state.borough, state.category);
+    const mine = inScope(state.borough, state.category).filter((l) => saved.has(l.id)).sort((x, y) => score(y) - score(x));
+    const head = `<div class="section-head"><h2>♥ Your saved ${esc(label)} <span class="count-pill">${mine.length}</span></h2><span class="sub">Tap ♡ on any listing to save it · kept in this browser only</span></div>`;
+    if (!mine.length) return head + `<div class="card empty-state">Nothing saved yet — tap the ♡ on a listing you like.</div>`;
+    return head + `<div class="table-wrap"><table class="mini"><thead><tr><th class="nosort"></th><th class="nosort">Score</th><th class="nosort">Listing</th><th class="nosort">Rent</th><th class="nosort">Laundry</th><th class="nosort">Cats</th><th class="nosort">Status</th><th class="nosort">Link</th></tr></thead><tbody>${mine.map((l) => {
+      const ch = lastChange(l);
+      return `<tr><td>${heart(l)}</td><td><span class="score ${scoreClass(score(l))}">${score(l)}</span></td><td>${addr(l)}</td><td>${money(l.rent)}${ch ? `<div class="${ch.to < ch.from ? "down" : "up"}">was ${money(ch.from)}</div>` : ""}</td><td>${esc(l.laundry)}</td><td>${esc(l.threeCats === "Explicitly allowed" ? "3 cats OK" : l.pets)}</td><td>${statusBadge(l.status)}</td><td>${(l.sources || []).slice(0, 1).map((x) => link(x.url, "View ↗")).join("")}</td></tr>`;
+    }).join("")}</tbody></table></div>`;
   }
 
   function renderList() {
@@ -232,11 +276,16 @@
     const changed = all.filter(lastChange);
     const isLoft = c === "loft";
 
-    const addr = (l) => `<a href="#row-${esc(l.id)}" data-open="${esc(l.id)}">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""}</a><div class="a">${esc(l.neighborhood)}</div>`;
-
     $("#listView").innerHTML = `
       <div class="section-head"><h2>${esc(label)} — Best overall matches</h2><span class="sub">${active.length} current option${active.length === 1 ? "" : "s"} · ranked by overall fit</span></div>
       ${ranked.length ? `<div class="picks">${ranked.slice(0, 3).map(pickCard).join("")}</div>` : `<div class="card empty-state">No current ${esc(label.toLowerCase())} yet.</div>`}
+
+      <div class="section-head"><h2>New Today <span class="count-pill">${newToday.length}</span></h2><span class="sub">${esc(label)} first found ${fmtDate(inv.searchDate)} · highest score first · bars show points earned per category</span></div>
+      ${newToday.length
+        ? `<div class="newcards">${[...newToday].sort((x, y) => score(y) - score(x)).map((l) => newCard(l, ranked.indexOf(l) + 1, ranked.length)).join("")}</div>`
+        : `<div class="card empty-state">No new ${esc(label.toLowerCase())} today.</div>`}
+
+      <div id="savedHost">${savedHtml()}</div>
 
       <div class="section-head"><h2>Highlights</h2><span class="sub">${esc(label)} only</span></div>
       <div class="highlights">
@@ -245,9 +294,6 @@
         ${highlight("Best bright apartments", by((x, y) => (y.scores?.light || 0) - (x.scores?.light || 0) || score(y) - score(x)), (l) => `light ${l.scores?.light ?? "?"}/10`)}
         ${highlight("Best in-unit-laundry options", active.filter((l) => l.laundry === "In-unit").sort((x, y) => score(y) - score(x)).slice(0, 5), (l) => `${money(l.rent)} · score ${score(l)}`, "No in-unit W/D listings yet.")}
       </div>
-
-      <div class="section-head"><h2>New Today</h2><span class="sub">${esc(label)} first found on ${fmtDate(inv.searchDate)}</span></div>
-      ${newToday.length ? `<div class="highlights"><div class="card highlight"><ol>${newToday.sort((x, y) => score(y) - score(x)).map((l) => `<li>${addr(l)} <span class="val">${money(l.rent)} · score ${score(l)}</span></li>`).join("")}</ol></div></div>` : `<div class="card empty-state">No new listings today.</div>`}
 
       ${miniTable("Price Changes", `${label} · verified increases and reductions`, changed, [
         ["Listing", addr], ["Was", (l) => money(lastChange(l).from)], ["Now", (l) => `<span class="${lastChange(l).to < lastChange(l).from ? "down" : "up"}">${money(lastChange(l).to)}</span>`], ["Changed", (l) => fmtDate(lastChange(l).date)], ["Status", (l) => statusBadge(l.status)],
@@ -260,6 +306,7 @@
         <select id="fStatus"><option value="">Any status</option>${["Available", "Status Unverified"].map((v) => `<option ${state.status === v ? "selected" : ""}>${v}</option>`).join("")}</select>
         <select id="fBeds"><option value="">Any layout</option><option value="1+" ${state.beds === "1+" ? "selected" : ""}>1 BR or more</option><option value="studio" ${state.beds === "studio" ? "selected" : ""}>Studio / alcove</option></select>
         <select id="fCats"><option value="">Any cat policy</option><option value="3ok" ${state.cats === "3ok" ? "selected" : ""}>3 cats explicitly OK</option><option value="confirm" ${state.cats === "confirm" ? "selected" : ""}>Needs confirmation</option></select>
+        <select id="fSaved"><option value="">All listings</option><option value="saved" ${state.saved === "saved" ? "selected" : ""}>♥ Saved only</option><option value="new" ${state.saved === "new" ? "selected" : ""}>New today only</option></select>
         <select id="fMax"><option value="">Any rent</option>${[4000, 4500, 5000, 5500, 6000, 7000, 8000].map((v) => `<option value="${v}" ${String(state.maxRent) === String(v) ? "selected" : ""}>≤ $${v.toLocaleString()}</option>`).join("")}</select>
       </div>
       <div id="tableHost">${tableHtml(filtered(all))}</div>
@@ -289,10 +336,23 @@
 
   function bindList() {
     const on = (id, key) => $(id).addEventListener("input", (e) => { state[key] = e.target.value; refreshTable(); });
-    on("#fQ", "q"); on("#fLaundry", "laundry"); on("#fStatus", "status"); on("#fBeds", "beds"); on("#fCats", "cats"); on("#fMax", "maxRent");
+    on("#fQ", "q"); on("#fLaundry", "laundry"); on("#fStatus", "status"); on("#fBeds", "beds"); on("#fCats", "cats"); on("#fSaved", "saved"); on("#fMax", "maxRent");
   }
 
   document.addEventListener("click", (e) => {
+    const h = e.target.closest("[data-heart]");
+    if (h) {
+      e.preventDefault(); e.stopPropagation();
+      const id = h.dataset.heart;
+      saved.has(id) ? saved.delete(id) : saved.add(id);
+      persistSaved();
+      const l = inv.listings.find((x) => x.id === id);
+      document.querySelectorAll(`[data-heart="${CSS.escape(id)}"]`).forEach((btn) => { btn.outerHTML = heart(l); });
+      $("#savedHost").innerHTML = savedHtml();
+      if (state.saved === "saved") refreshTable();
+      renderBoroughStats();
+      return;
+    }
     const th = e.target.closest("th[data-sort]");
     if (th) {
       const k = th.dataset.sort;
@@ -304,7 +364,7 @@
     if (jump) {
       e.preventDefault();
       state.open = jump.dataset.open;
-      state.q = state.laundry = state.status = state.maxRent = state.beds = state.cats = "";
+      state.q = state.laundry = state.status = state.maxRent = state.beds = state.cats = state.saved = "";
       renderList();
       const row = document.getElementById("row-" + state.open);
       if (row) row.scrollIntoView({ behavior: "smooth", block: "center" });
