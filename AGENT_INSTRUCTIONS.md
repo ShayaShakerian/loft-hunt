@@ -39,15 +39,21 @@ If a page blocks automated access, you may still include the listing from search
 - Unknown is fine — write `null` / `"Unknown"` rather than guessing.
 
 ## Daily procedure (for the scheduled automation)
-1. Load `data/inventory.json`. Copy it to `data/history/inventory-YYYY-MM-DD.json` (previous day's snapshot) if not already archived.
-2. **Reverify every listing first.** Revisit each `sources[0].url`. Update `status`, `rent`, `lastChecked`.
-   - If rent changed, append `{date, rent}` to `priceHistory` (keep the old entries).
-   - If confirmed rented / in contract / delisted, set that status (the site moves it to the archive automatically). Never delete listings.
-   - If you can't tell, set `"Status Unverified"`.
-3. **Search for new listings** for each of the four lists. New entries get `firstSeen` = today.
-4. De-duplicate by address + unit.
-5. Update top-level `lastUpdated`, `searchDate`, and `listingsReviewed` (how many listings you looked at today, per list).
-6. Validate JSON (`python3 -m json.tool data/inventory.json`), then `git add -A && git commit -m "Daily update YYYY-MM-DD" && git push`.
+Do this separately for each of the four lists. Never hand-edit `data/inventory.json`; `scripts/merge.py` owns it.
+
+1. **Reverify every existing listing first** (from `data/inventory.json`, filtered by `list`), including archived ones that might have come back.
+   Revisit each source URL (search by address + unit if blocked). Update `status`, `rent`, `netEffective`, `concession`,
+   `statusEvidence` (what you saw, with today's date), and changed details. Keep the same `id`. Never assume a listing
+   is still available because it was yesterday; if you can't tell, use `"Status Unverified"`. Never drop listings.
+2. **Search for new listings** not already tracked (de-duplicate by address + unit).
+3. Overwrite `data/raw/<list>.json` with ONE array: all reverified existing listings + new ones.
+4. Overwrite `data/raw/meta.json`:
+   `{"lastUpdated": "YYYY-MM-DD", "reviewed": {"manhattan-loft": n, ...}, "summary": "...", "comparisonNote": "..."}`.
+   The summary should cover both boroughs separately: new today, price changes, newly unavailable, best current picks.
+5. Run `python3 scripts/merge.py YYYY-MM-DD` — it snapshots yesterday to `data/history/`, keeps `firstSeen`,
+   appends price changes to `priceHistory`, and marks new listings.
+6. Validate (`python3 -m json.tool data/inventory.json > /dev/null`), then
+   `git add -A && git commit -m "Daily update YYYY-MM-DD" && git push origin main`. The public site updates within ~1 minute.
 
 ## Listing schema (`data/inventory.json` → `listings[]`)
 
