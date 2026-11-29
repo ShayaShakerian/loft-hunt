@@ -28,17 +28,41 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 23 hours ago, Immediate Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $3,000 ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/1571-broadway/8/77401479" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/1571-broadway/8/77401479"
+      }
     ],
-    "flags": ["Only 3 photos on listing", "Listing copy pitched at roommates — confirm layout"],
-    "concerns": ["11207 zip — eastern edge of Bushwick near Broadway/J-train el; check block noise", "No light/exposure info", "No character"],
+    "flags": [
+      "Only 3 photos on listing",
+      "Listing copy pitched at roommates — confirm layout"
+    ],
+    "concerns": [
+      "11207 zip — eastern edge of Bushwick near Broadway/J-train el; check block noise",
+      "No light/exposure info",
+      "No character"
+    ],
     "fit": "Cheapest true 1BR found with in-unit W/D and cats/dogs allowed. Zero prewar character and sparse listing detail, so it's a pure value play.",
-    "scores": { "loft": 1, "laundry": 10, "light": 4, "cats": 6, "price": 10, "bedroom": 6, "location": 5, "amenities": 6 },
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 4,
+      "cats": 6,
+      "price": 10,
+      "bedroom": 6,
+      "location": 5,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3000 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3000
+      }
+    ]
   },
   {
     "id": "b-apt-503-4th-ave-1",
@@ -67,19 +91,42 @@
     "buildingType": "Low-rise building on 4th Avenue",
     "yearBuilt": null,
     "availableDate": null,
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 2 days ago, Immediate Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing page now shows 'LEASED / EXPIRED' (was $3,300), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/503-4th-ave/1/77452235" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/503-4th-ave/1/77452235"
+      }
     ],
-    "flags": ["Bedroom on lower/basement level — confirm it has a legal window", "Listing says some images may be AI-enhanced"],
-    "concerns": ["4th Avenue traffic noise", "Below-grade bedroom likely dim"],
+    "flags": [
+      "Bedroom on lower/basement level — confirm it has a legal window",
+      "Listing says some images may be AI-enhanced"
+    ],
+    "concerns": [
+      "4th Avenue traffic noise",
+      "Below-grade bedroom likely dim"
+    ],
     "fit": "Very low price for Park Slope with in-unit W/D, 2 baths and pets allowed. The basement-level bedroom is the big question to check in person.",
-    "scores": { "loft": 2, "laundry": 10, "light": 4, "cats": 6, "price": 9, "bedroom": 4, "location": 7, "amenities": 4 },
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 4,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 4,
+      "location": 7,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3300 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3300
+      }
+    ]
   },
   {
     "id": "b-apt-117-nelson-st-2",
@@ -110,18 +157,43 @@
     "availableDate": "2026-11-03",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Listed on Brownstone Real Estate current rentals page and RentHop (posted 20 hours ago, RLS updated 9 hours ago), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $3,050 ('Posted 10 hours ago, Immediate Move-In'; RLS data updated 7 hours ago), fetched 2026-11-29",
     "sources": [
-      { "label": "Brownstone Real Estate", "url": "https://www.brownstonelistings.com/carroll-gardens/apartment-for-rent/117-nelson-street-2/35401" },
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/117-nelson-street/2/77330221" }
+      {
+        "label": "Brownstone Real Estate",
+        "url": "https://www.brownstonelistings.com/carroll-gardens/apartment-for-rent/117-nelson-street-2/35401"
+      },
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/117-nelson-street/2/77330221"
+      }
     ],
-    "flags": ["Laundry: MLS says 'None' but a RentHop tag says 'Laundry In Building' — confirm"],
-    "concerns": ["No in-unit laundry", "Pets case by case only"],
+    "flags": [
+      "Laundry: MLS says 'None' but a RentHop tag says 'Laundry In Building' — confirm"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Pets case by case only"
+    ],
     "fit": "Lowest-priced character apartment found, with real prewar detail in prime Carroll Gardens. The lack of laundry keeps it from being a top pick.",
-    "scores": { "loft": 7, "laundry": 0, "light": 7, "cats": 4, "price": 10, "bedroom": 6, "location": 9, "amenities": 2 },
+    "scores": {
+      "loft": 7,
+      "laundry": 0,
+      "light": 7,
+      "cats": 4,
+      "price": 10,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 2
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3050 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3050
+      }
+    ]
   },
   {
     "id": "b-apt-74-st-marks-pl-2",
@@ -152,17 +224,40 @@
     "availableDate": "2026-11-30",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 23 hours ago, Nov 30 Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $3,900 net ('Posted 1 day ago, Nov 30 Move-In'; agent states gross $4,150, 1 month free on 18-month lease), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/74-st-marks-place/2/77439278" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/74-st-marks-place/2/77439278"
+      }
     ],
-    "flags": ["Advertised $3,900 is net effective; agent states gross $4,150, RentHop data says $4,300 — confirm base rent", "Photos may be of similar units"],
-    "concerns": ["Amenity fee and utilities push the real monthly cost up", "Corner of 4th Ave — traffic"],
+    "flags": [
+      "Advertised $3,900 is net effective; agent states gross $4,150, RentHop data says $4,300 — confirm base rent",
+      "Photos may be of similar units"
+    ],
+    "concerns": [
+      "Amenity fee and utilities push the real monthly cost up",
+      "Corner of 4th Ave — traffic"
+    ],
     "fit": "Good-value modern 1BR in North Slope with in-unit W/D and a pet-friendly building. Watch the net-vs-gross gap and the add-on fees.",
-    "scores": { "loft": 1, "laundry": 10, "light": 6, "cats": 6, "price": 8, "bedroom": 6, "location": 8, "amenities": 8 },
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 8,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 8
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4150 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4150
+      }
+    ]
   },
   {
     "id": "b-apt-93-2nd-pl-1a",
@@ -193,18 +288,44 @@
     "availableDate": "2026-09-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Still on Brownstone Real Estate current rentals page (same page shows 11/29 open houses), fetched 2026-11-28",
+    "statusEvidence": "Brownstone Real Estate listing page still live at $3,950, no fee, pet policy 'Case By Case', fetched 2026-11-29",
     "sources": [
-      { "label": "Brownstone Real Estate", "url": "https://www.brownstonelistings.com/carroll-gardens/apartment-for-rent/93-2nd-place-1a-garden/35394" },
-      { "label": "Coldwell Banker (MLS RLS20109437)", "url": "https://www.coldwellbankerhomes.com/ny/brooklyn/93-2nd-pl-1a-garden/pid_73069123/" }
+      {
+        "label": "Brownstone Real Estate",
+        "url": "https://www.brownstonelistings.com/carroll-gardens/apartment-for-rent/93-2nd-place-1a-garden/35394"
+      },
+      {
+        "label": "Coldwell Banker (MLS RLS20109437)",
+        "url": "https://www.coldwellbankerhomes.com/ny/brooklyn/93-2nd-pl-1a-garden/pid_73069123/"
+      }
     ],
-    "flags": ["Pet policy conflict: broker says case by case, one aggregator (Diggz) says no pets"],
-    "concerns": ["No laundry (MLS: Building None)", "On market since August — ask why", "Garden level light"],
+    "flags": [
+      "Pet policy conflict: broker says case by case, one aggregator (Diggz) says no pets"
+    ],
+    "concerns": [
+      "No laundry (MLS: Building None)",
+      "On market since August — ask why",
+      "Garden level light"
+    ],
     "fit": "Classic brownstone garden apartment with a private yard and heat/hot water included. No laundry and an unclear pet policy hold it back.",
-    "scores": { "loft": 6, "laundry": 0, "light": 4, "cats": 3, "price": 8, "bedroom": 6, "location": 9, "amenities": 4 },
+    "scores": {
+      "loft": 6,
+      "laundry": 0,
+      "light": 4,
+      "cats": 3,
+      "price": 8,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3950 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3950
+      }
+    ]
   },
   {
     "id": "b-apt-630-grand-st-6c",
@@ -235,17 +356,39 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 17 hours ago'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $4,000 ('Posted 15 hours ago'; description says available Dec 1), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/630-grand-street/630-grand-street-6c/77471378" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/630-grand-street/630-grand-street-6c/77471378"
+      }
     ],
-    "flags": ["Description says W/D in unit but RentHop amenity tags only list 'Laundry In Building' — confirm"],
-    "concerns": ["Bedroom fits only a queen", "Grand St / East Williamsburg, near BQE side"],
+    "flags": [
+      "Description says W/D in unit but RentHop amenity tags only list 'Laundry In Building' — confirm"
+    ],
+    "concerns": [
+      "Bedroom fits only a queen",
+      "Grand St / East Williamsburg, near BQE side"
+    ],
     "fit": "Solid price for a new Williamsburg 1BR with W/D and pets allowed. Modern with no character.",
-    "scores": { "loft": 1, "laundry": 9, "light": 7, "cats": 6, "price": 8, "bedroom": 5, "location": 7, "amenities": 6 },
+    "scores": {
+      "loft": 1,
+      "laundry": 9,
+      "light": 7,
+      "cats": 6,
+      "price": 8,
+      "bedroom": 5,
+      "location": 7,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4000 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4000
+      }
+    ]
   },
   {
     "id": "b-apt-440-pacific-st",
@@ -276,17 +419,40 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "realestate.com.au (MLS feed, Compass) shows 'Listing Status Active', last updated 28 Nov 2026, fetched 2026-11-28",
+    "statusEvidence": "realestate.com.au (MLS feed, Compass) shows 'Listing Status Active' at $4,200, last updated 29 Nov 2026; description says available Dec 1, fetched 2026-11-29",
     "sources": [
-      { "label": "realestate.com.au (Compass via MLS)", "url": "https://www.realestate.com.au/international/us/440-pacific-street-brooklyn-ny-110121343926/" }
+      {
+        "label": "realestate.com.au (Compass via MLS)",
+        "url": "https://www.realestate.com.au/international/us/440-pacific-street-brooklyn-ny-110121343926/"
+      }
     ],
-    "flags": ["Pet policy not stated — must confirm cats are allowed", "Unit number not given"],
-    "concerns": ["Near Atlantic Ave / Barclays edge — check noise", "Kitchen is a 'nook'"],
+    "flags": [
+      "Pet policy not stated — must confirm cats are allowed",
+      "Unit number not given"
+    ],
+    "concerns": [
+      "Near Atlantic Ave / Barclays edge — check noise",
+      "Kitchen is a 'nook'"
+    ],
     "fit": "One of the best character-plus-laundry matches: a townhouse 1BR with its own W/D, shared garden and big windows at $4,200. Confirm the pet policy first.",
-    "scores": { "loft": 6, "laundry": 10, "light": 7, "cats": 2, "price": 8, "bedroom": 7, "location": 9, "amenities": 5 },
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 7,
+      "cats": 2,
+      "price": 8,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 5
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4200 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4200
+      }
+    ]
   },
   {
     "id": "b-apt-141-amity-st-1",
@@ -317,17 +483,39 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 21 hours ago, Immediate Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $4,200 ('Posted 19 hours ago, Immediate Move-In', featured), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/amity-st/1/77505693" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/amity-st/1/77505693"
+      }
     ],
-    "flags": ["Agent replies slowly (3 of 15 inquiries answered)"],
-    "concerns": ["No laundry (laundromat around the corner)", "No dogs"],
+    "flags": [
+      "Agent replies slowly (3 of 15 inquiries answered)"
+    ],
+    "concerns": [
+      "No laundry (laundromat around the corner)",
+      "No dogs"
+    ],
     "fit": "Excellent brownstone character on a top Cobble Hill block, cats explicitly OK, and a big king-size bedroom. No laundry at all.",
-    "scores": { "loft": 8, "laundry": 0, "light": 7, "cats": 7, "price": 7, "bedroom": 8, "location": 10, "amenities": 3 },
+    "scores": {
+      "loft": 8,
+      "laundry": 0,
+      "light": 7,
+      "cats": 7,
+      "price": 7,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4200 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4200
+      }
+    ]
   },
   {
     "id": "b-apt-columbia-heights-8a",
@@ -358,17 +546,40 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-28; price updated from $4,486 to $4,222 net",
+    "statusEvidence": "RentHop listing active at $4,222 net / $4,750 gross, 2 months free on 18-month lease ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/columbia-heights/8a/76899996" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/columbia-heights/8a/76899996"
+      }
     ],
-    "flags": ["Exact street number not shown on listing", "Advertised price is net effective — landlord qualifies on $4,750 gross"],
-    "concerns": ["Small at 513 sf", "Listing tags both in-unit and on-site laundry — confirm W/D is in this unit"],
+    "flags": [
+      "Exact street number not shown on listing",
+      "Advertised price is net effective — landlord qualifies on $4,750 gross"
+    ],
+    "concerns": [
+      "Small at 513 sf",
+      "Listing tags both in-unit and on-site laundry — confirm W/D is in this unit"
+    ],
     "fit": "Lets you live in prime Brooklyn Heights with in-unit laundry and a pet-friendly building, but it's small and modern, and the real rent is $4,750.",
-    "scores": { "loft": 1, "laundry": 9, "light": 5, "cats": 6, "price": 5, "bedroom": 4, "location": 10, "amenities": 8 },
+    "scores": {
+      "loft": 1,
+      "laundry": 9,
+      "light": 5,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 4,
+      "location": 10,
+      "amenities": 8
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4750 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4750
+      }
+    ]
   },
   {
     "id": "b-apt-20-rockwell-pl-1406",
@@ -399,17 +610,39 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $4,400 ('Posted 2 days ago, Immediate Move-In'), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/20-rockwell-place/1406/74156256" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/20-rockwell-place/1406/74156256"
+      }
     ],
-    "flags": ["Generic listing copy ('in-unit laundry options') — confirm actual W/D in unit"],
-    "concerns": ["Downtown Brooklyn edge of Fort Greene — busy area", "No character"],
+    "flags": [
+      "Generic listing copy ('in-unit laundry options') — confirm actual W/D in unit"
+    ],
+    "concerns": [
+      "Downtown Brooklyn edge of Fort Greene — busy area",
+      "No character"
+    ],
     "fit": "Fair-priced modern 1BR with laundry and pets allowed near Fort Greene Park and BAM. A practical option rather than a charming one.",
-    "scores": { "loft": 1, "laundry": 9, "light": 7, "cats": 6, "price": 7, "bedroom": 6, "location": 8, "amenities": 8 },
+    "scores": {
+      "loft": 1,
+      "laundry": 9,
+      "light": 7,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 8
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4400 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4400
+      }
+    ]
   },
   {
     "id": "b-apt-president-st-740",
@@ -440,17 +673,39 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $4,400 ('Posted 4 days ago, Immediate Move-In'; reduced security deposit still offered), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/president-street/740/77497280" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/president-street/740/77497280"
+      }
     ],
-    "flags": ["Street number not disclosed (unit 740 on President St)"],
-    "concerns": ["Gowanus canal-side construction zone", "No character"],
+    "flags": [
+      "Street number not disclosed (unit 740 on President St)"
+    ],
+    "concerns": [
+      "Gowanus canal-side construction zone",
+      "No character"
+    ],
     "fit": "A private terrace, in-unit W/D and pets allowed at a mid-range price. A modern Gowanus tower with no prewar appeal.",
-    "scores": { "loft": 1, "laundry": 10, "light": 6, "cats": 6, "price": 7, "bedroom": 6, "location": 7, "amenities": 9 },
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 9
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4400 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4400
+      }
+    ]
   },
   {
     "id": "b-apt-8th-ave-park-slope-8230",
@@ -481,17 +736,40 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Listed on Brownstone Real Estate current rentals page and homepage featured listings, fetched 2026-11-28",
+    "statusEvidence": "Brownstone Real Estate listing page live at $4,745 no fee and still on homepage featured listings, fetched 2026-11-29",
     "sources": [
-      { "label": "Brownstone Real Estate", "url": "https://www.brownstonelistings.com/park-slope/apartment-for-rent/8th-ave/8230" }
+      {
+        "label": "Brownstone Real Estate",
+        "url": "https://www.brownstonelistings.com/park-slope/apartment-for-rent/8th-ave/8230"
+      }
     ],
-    "flags": ["Center room holding the W/D is likely windowless", "Exact address withheld"],
-    "concerns": ["No outdoor space", "Floor: listing says 1 — ground-floor privacy/noise"],
+    "flags": [
+      "Center room holding the W/D is likely windowless",
+      "Exact address withheld"
+    ],
+    "concerns": [
+      "No outdoor space",
+      "Floor: listing says 1 — ground-floor privacy/noise"
+    ],
     "fit": "Rare floor-through with a true 1BR plus a separate office, in-unit W/D and mantels, a block from Prospect Park. Cats and small dogs are allowed on approval.",
-    "scores": { "loft": 6, "laundry": 10, "light": 5, "cats": 5, "price": 6, "bedroom": 8, "location": 9, "amenities": 3 },
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 6,
+      "bedroom": 8,
+      "location": 9,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4745 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4745
+      }
+    ]
   },
   {
     "id": "b-apt-223-n-8th-st-s-2e",
@@ -522,17 +800,39 @@
     "availableDate": "2026-12-14",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Sidewalk listing active (listed Nov 13, 2026, available Dec 14), fetched 2026-11-28",
+    "statusEvidence": "Sidewalk listing active at $4,883 (listed Nov 13, 2026; available Dec 14, TF Cornerstone), fetched 2026-11-29",
     "sources": [
-      { "label": "Sidewalk", "url": "https://hellosidewalk.com/listings/223-north-eighth-street-s-2e" }
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/223-north-eighth-street-s-2e"
+      }
     ],
-    "flags": ["Building metadata conflicts (5-story walk-up built 1910 vs. doorman/elevator/garage amenities)", "Imagery is 'for illustrative purposes'"],
-    "concerns": ["Price is at the high end of target range"],
+    "flags": [
+      "Building metadata conflicts (5-story walk-up built 1910 vs. doorman/elevator/garage amenities)",
+      "Imagery is 'for illustrative purposes'"
+    ],
+    "concerns": [
+      "Price is at the high end of target range"
+    ],
     "fit": "Prime spot 2 minutes from the Bedford L, with in-unit laundry and southwest light. Building details need clarifying.",
-    "scores": { "loft": 2, "laundry": 10, "light": 7, "cats": 6, "price": 5, "bedroom": 6, "location": 9, "amenities": 7 },
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 7,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 7
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4883 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4883
+      }
+    ]
   },
   {
     "id": "b-apt-595-dean-st-434",
@@ -563,17 +863,39 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Listed under 'Current Residential Availabilities' on TF Cornerstone site with open house Nov 28, fetched 2026-11-28",
+    "statusEvidence": "TF Cornerstone site lists #434 at $5,363 under 'Current Residential Availabilities' with open house Nov 30 (12-5p), fetched 2026-11-29",
     "sources": [
-      { "label": "TF Cornerstone", "url": "https://tfc.com/apartments/595-dean" }
+      {
+        "label": "TF Cornerstone",
+        "url": "https://tfc.com/apartments/595-dean"
+      }
     ],
-    "flags": ["In-unit W/D only in 'select apartments' — confirm for #434"],
-    "concerns": ["Pricey for a modern 1BR", "Alcove layouts are common here — confirm a true walled bedroom"],
+    "flags": [
+      "In-unit W/D only in 'select apartments' — confirm for #434"
+    ],
+    "concerns": [
+      "Pricey for a modern 1BR",
+      "Alcove layouts are common here — confirm a true walled bedroom"
+    ],
     "fit": "Strong amenities and location near Prospect Park, with a direct-landlord listing. Expensive, and in-unit laundry isn't confirmed for this unit.",
-    "scores": { "loft": 1, "laundry": 5, "light": 5, "cats": 6, "price": 3, "bedroom": 5, "location": 8, "amenities": 10 },
+    "scores": {
+      "loft": 1,
+      "laundry": 5,
+      "light": 5,
+      "cats": 6,
+      "price": 3,
+      "bedroom": 5,
+      "location": 8,
+      "amenities": 10
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5363 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5363
+      }
+    ]
   },
   {
     "id": "b-apt-180-ashland-pl-ph3",
@@ -604,17 +926,37 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Rockrose listing page shows open houses Nov 28 – Dec 4, 2026, fetched 2026-11-28",
+    "statusEvidence": "Rockrose listing page live at $5,575 ('1 Month OP') with open houses Nov 29 - Dec 5, 2026, fetched 2026-11-29",
     "sources": [
-      { "label": "Rockrose", "url": "https://rockrose.com/listing/ph3/" }
+      {
+        "label": "Rockrose",
+        "url": "https://rockrose.com/listing/ph3/"
+      }
     ],
     "flags": [],
-    "concerns": ["Above target budget", "No character"],
+    "concerns": [
+      "Above target budget",
+      "No character"
+    ],
     "fit": "The brightest modern option, with a penthouse-floor west view, in-home W/D and a dog-run building. The price and lack of character put it near the bottom of the list.",
-    "scores": { "loft": 1, "laundry": 10, "light": 9, "cats": 6, "price": 3, "bedroom": 6, "location": 8, "amenities": 10 },
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 9,
+      "cats": 6,
+      "price": 3,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 10
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5575 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5575
+      }
+    ]
   },
   {
     "id": "b-apt-229-wythe-ave-202",
@@ -645,17 +987,39 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active ('Posted last 30 min, Immediate Move-In'), fetched 2026-11-28",
+    "statusEvidence": "RentHop listing active at $5,800 ('Posted 15 hours ago, Immediate Move-In'), fetched 2026-11-29",
     "sources": [
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/229-wythe-ave/202/77467207" }
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/229-wythe-ave/202/77467207"
+      }
     ],
-    "flags": ["Generic building-level description; few unit specifics"],
-    "concerns": ["Most expensive listing in this set", "2nd floor on busy Wythe Ave"],
+    "flags": [
+      "Generic building-level description; few unit specifics"
+    ],
+    "concerns": [
+      "Most expensive listing in this set",
+      "2nd floor on busy Wythe Ave"
+    ],
     "fit": "A prime North Williamsburg location with W/D, a balcony and pets allowed. Overpriced compared with the other options here.",
-    "scores": { "loft": 1, "laundry": 10, "light": 5, "cats": 6, "price": 2, "bedroom": 6, "location": 9, "amenities": 6 },
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 5,
+      "cats": 6,
+      "price": 2,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5800 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5800
+      }
+    ]
   },
   {
     "id": "b-apt-223-van-brunt-st-1r",
@@ -686,17 +1050,40 @@
     "availableDate": "2026-08-06",
     "status": "Status Unverified",
     "verified": false,
-    "statusEvidence": "Search snippet of Compass page (updated 08/06/2026, 32 days on market); Compass blocked automated fetch (406) on 2026-11-28",
+    "statusEvidence": "Compass blocked fetch again (406) on 2026-11-29; search shows Zumper building page 'Updated 20 Hours Ago' at $2,600 and Coldwell Banker 'Active', but the MLS record was last updated 08/06/2026 — no direct current confirmation",
     "sources": [
-      { "label": "Compass", "url": "https://www.compass.com/homedetails/223-Van-Brunt-St-Unit-1R-Brooklyn-NY-11231/2DCC2B_pid/" }
+      {
+        "label": "Compass",
+        "url": "https://www.compass.com/homedetails/223-Van-Brunt-St-Unit-1R-Brooklyn-NY-11231/2DCC2B_pid/"
+      }
     ],
-    "flags": ["Listing is months old — may be rented", "Unit tag says W/D in unit but building laundry 'None' — confirm"],
-    "concerns": ["Red Hook transit is bus/ferry only", "Ground floor"],
+    "flags": [
+      "Listing is months old — may be rented",
+      "Unit tag says W/D in unit but building laundry 'None' — confirm"
+    ],
+    "concerns": [
+      "Red Hook transit is bus/ferry only",
+      "Ground floor"
+    ],
     "fit": "Exceptional value if it's still available: a prewar floor-through with W/D, a yard and cats OK for $2,600. It's likely stale.",
-    "scores": { "loft": 5, "laundry": 9, "light": 5, "cats": 7, "price": 10, "bedroom": 6, "location": 5, "amenities": 4 },
+    "scores": {
+      "loft": 5,
+      "laundry": 9,
+      "light": 5,
+      "cats": 7,
+      "price": 10,
+      "bedroom": 6,
+      "location": 5,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 2600 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 2600
+      }
+    ]
   },
   {
     "id": "b-apt-pineapple-st-5r",
@@ -727,16 +1114,557 @@
     "availableDate": null,
     "status": "Status Unverified",
     "verified": false,
-    "statusEvidence": "Zumper search-result snippet only (REAL New York); listing date not confirmed, not fetched directly on 2026-11-28",
+    "statusEvidence": "Zumper page loads but shows 'Updated 5+ Days Ago' and no monthly rent displayed (title still says $4,350), fetched 2026-11-29",
     "sources": [
-      { "label": "Zumper", "url": "https://www.zumper.com/listings/65430972/1-bedroom-brooklyn-heights-new-york-ny" }
+      {
+        "label": "Zumper",
+        "url": "https://www.zumper.com/listings/65430972/1-bedroom-brooklyn-heights-new-york-ny"
+      }
     ],
-    "flags": ["Exact address withheld", "Status unconfirmed"],
-    "concerns": ["Laundry in building only"],
+    "flags": [
+      "Exact address withheld",
+      "Status unconfirmed",
+      "Zumper no longer displays a rent — listing may be stale"
+    ],
+    "concerns": [
+      "Laundry in building only"
+    ],
     "fit": "A bright 1BR with a private balcony two blocks from the Promenade, priced below the area median. Laundry is in the building only and the status is unconfirmed.",
-    "scores": { "loft": 3, "laundry": 5, "light": 8, "cats": 6, "price": 7, "bedroom": 6, "location": 10, "amenities": 5 },
+    "scores": {
+      "loft": 3,
+      "laundry": 5,
+      "light": 8,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 5
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4350 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4350
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": 1900,
+    "availableDate": "2026-11-29",
+    "sqft": null,
+    "netEffective": null,
+    "concession": null,
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-93-1st-pl-3r",
+    "title": "Prewar Carroll Gardens townhouse 1BR with stacked W/D and 10' ceilings",
+    "address": "93 1st Place",
+    "unit": "3R",
+    "neighborhood": "Carroll Gardens",
+    "rent": 3950,
+    "brokerFee": "Unknown",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Cats allowed",
+    "threeCats": "Confirm with broker",
+    "light": "'Gets loads of sunlight' per listing; exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Prewar (1900) 4-story townhouse; 10'+ ceilings, sunken living room, hardwood floors",
+    "buildingType": "Prewar townhouse walk-up (4 floors / 6 units)",
+    "statusEvidence": "Linecity listing (Compass, Yosef Amresh) shows $3,950, 'Available Now', 'Updated 3 days ago', schema availability InStock, fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "Linecity (Compass)",
+        "url": "https://www.linecity.com/listing/3900504/93-1st-Place-Carroll-Gardens-Brooklyn-NY-Rent"
+      }
+    ],
+    "flags": [
+      "An earlier Real Street listing for this unit on RentHop shows 'LEASED / EXPIRED' — confirm still available with Compass",
+      "Broker fee not stated"
+    ],
+    "concerns": [
+      "3rd-floor walk-up",
+      "Listed since 09/24/2026 — long time on market"
+    ],
+    "fit": "Rare combination of prewar townhouse character, in-unit W/D and cats allowed under $4K, one block from the F/G. Strong value if still available.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 7,
+      "cats": 7,
+      "price": 8,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 4
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 3950
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": null,
+    "availableDate": "2026-12-15",
+    "sqft": 550,
+    "netEffective": null,
+    "concession": null,
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-sixth-ave-park-slope-3b",
+    "title": "Cheap Park Slope limestone 1BR two blocks from Prospect Park",
+    "address": "Sixth Avenue (exact number withheld)",
+    "unit": "3B",
+    "neighborhood": "Park Slope",
+    "rent": 3600,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "None",
+    "pets": "Cats allowed",
+    "threeCats": "Unclear",
+    "light": "Unknown — no exposure detail",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Charming limestone row house; hardwood floors",
+    "buildingType": "Limestone walk-up",
+    "statusEvidence": "RentHop listing active at $3,600 ('Posted 1 day ago, Dec 15 Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/sixth-avenue/3b/77451008"
+      }
+    ],
+    "flags": [
+      "'Small pets will be considered with a pet fee' — three cats unclear",
+      "Exact address withheld",
+      "Agent replies slowly (2 of 10 inquiries answered)"
+    ],
+    "concerns": [
+      "No laundry in building — laundromat around the corner",
+      "3rd-floor walk-up",
+      "550 sq ft"
+    ],
+    "fit": "Lowest-priced Park Slope brownstone-type 1BR found today, heat/hot water included, near the park. Lack of any laundry is the main drawback.",
+    "scores": {
+      "loft": 6,
+      "laundry": 0,
+      "light": 5,
+      "cats": 5,
+      "price": 9,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 2
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 3600
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "sqft": null,
+    "netEffective": 3750,
+    "concession": "2 months free on 12-month lease (net $3,750; landlord does not amortize — gross $4,500 paid monthly)",
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-184-eagle-st",
+    "title": "Greenpoint 1BR with in-unit W/D, floor-to-ceiling windows, 2 months free",
+    "address": "184 Eagle Street",
+    "unit": null,
+    "neighborhood": "Greenpoint",
+    "rent": 4500,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "'Amazing natural light', floor-to-ceiling windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — renovated elevator building; high ceilings",
+    "buildingType": "Elevator rental building",
+    "statusEvidence": "RentHop listing active at $3,750 net / $4,500 gross ('Posted 17 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/freeman-st-and-pulaski/na/77496491"
+      }
+    ],
+    "flags": [
+      "Advertised $3,750 is net effective; base rent is $4,500 and concessions are not amortized",
+      "Unit number not given",
+      "RentHop pet field blank though description says 'Pets OK'"
+    ],
+    "concerns": [
+      "You pay $4,500 most months — qualify on 40x gross",
+      "No prewar character"
+    ],
+    "fit": "Good value Greenpoint 1BR with in-unit W/D and lots of light if the 2-months-free deal holds; modern, not characterful.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 8,
+      "cats": 6,
+      "price": 8,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 5
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4500
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": 50,
+    "yearBuilt": null,
+    "availableDate": null,
+    "sqft": null,
+    "netEffective": 4069,
+    "concession": "Listing cites '1 Month OP + 1 Month Free' on select 1BRs; advertised $4,069 is net of gross $4,215",
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-dean-st-451",
+    "title": "Prospect Heights 1BR with in-home W/D in full-service Pacific Park tower",
+    "address": "Dean St (exact number withheld)",
+    "unit": "451",
+    "neighborhood": "Prospect Heights",
+    "rent": 4215,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Floor-to-ceiling windows, eastern exposure",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — new-construction tower; high ceilings",
+    "buildingType": "New-construction doorman/elevator rental",
+    "statusEvidence": "RentHop listing active at $4,069 net ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/dean-st/451/75211364"
+      }
+    ],
+    "flags": [
+      "Advertised price is net effective — gross $4,215",
+      "$50/person/month community fee",
+      "'All imagery is for illustrative purposes only'",
+      "Exact address withheld"
+    ],
+    "concerns": [
+      "Card payment surcharges up to $258",
+      "No character"
+    ],
+    "fit": "Mid-priced Prospect Heights 1BR with in-unit laundry and good amenities; corporate building with extra fees.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 7,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 8
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4215
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "sqft": null,
+    "netEffective": null,
+    "concession": null,
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-vanderbilt-ave-27g",
+    "title": "High-floor 1BR on Vanderbilt Ave with gym and roof deck",
+    "address": "Vanderbilt Avenue (exact number withheld)",
+    "unit": "27G",
+    "neighborhood": "Clinton Hill / Prospect Heights",
+    "rent": 4195,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In building",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "'Bright, high-floor' per listing",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — modern high-rise",
+    "buildingType": "Modern elevator rental high-rise",
+    "statusEvidence": "RentHop listing active at $4,195 ('Posted 6 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/vanderbilt-avenue/27g/77413480"
+      }
+    ],
+    "flags": [
+      "Photos are from similar units in the building",
+      "RentHop tags it Clinton Hill but description says Prospect Heights",
+      "Exact address withheld"
+    ],
+    "concerns": [
+      "No in-unit W/D (on-site laundry only)",
+      "Sparse unit detail"
+    ],
+    "fit": "Bright high-floor 1BR at a moderate price with pet-friendly amenities, but only building laundry and no character.",
+    "scores": {
+      "loft": 1,
+      "laundry": 5,
+      "light": 7,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4195
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "sqft": null,
+    "netEffective": null,
+    "concession": null,
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-52-4th-ave-803",
+    "title": "New Boerum Hill 1BR with in-unit W/D and private balcony at The Eleanor",
+    "address": "52 4th Avenue",
+    "unit": "803",
+    "neighborhood": "Boerum Hill",
+    "rent": 4450,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Oversized windows, 'excellent natural light'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — brand-new development",
+    "buildingType": "New-construction elevator rental (The Eleanor)",
+    "statusEvidence": "RentHop listing active at $4,450 ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/52-4th-avenue/52-4th-avenue-803/77244491"
+      }
+    ],
+    "flags": [
+      "Price conflict: header says $4,450 but description says 'Rent $4,300' — confirm",
+      "Listing says no management, amenity or pet fees"
+    ],
+    "concerns": [
+      "On busy 4th Ave near Atlantic",
+      "No character"
+    ],
+    "fit": "Well-located new 1BR with in-unit W/D, balcony and pet spa and no pet fees; pricier and modern.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 7,
+      "cats": 7,
+      "price": 6,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 8
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4450
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": null,
+    "availableDate": "2027-01-01",
+    "sqft": null,
+    "netEffective": null,
+    "concession": null,
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-210-greenpoint-ave-6i",
+    "title": "New Greenpoint 1BR with in-unit W/D and floor-to-ceiling windows",
+    "address": "210 Greenpoint Avenue",
+    "unit": "6I",
+    "neighborhood": "Greenpoint",
+    "rent": 4500,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Floor-to-ceiling windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — new luxury building",
+    "buildingType": "New-construction elevator rental",
+    "statusEvidence": "RentHop listing active at $4,500 ('Posted 2 days ago, Jan 1 Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/210-greenpoint-avenue/6i/77476369"
+      }
+    ],
+    "flags": [],
+    "concerns": [
+      "Jan 1 move-in",
+      "No character",
+      "Near the G only"
+    ],
+    "fit": "Solid modern Greenpoint 1BR with in-unit W/D, central air and roof deck; nothing distinctive.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 7,
+      "cats": 6,
+      "price": 6,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4500
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "monthlyFees": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "sqft": 647,
+    "netEffective": null,
+    "concession": null,
+    "verified": true,
+    "status": "Available",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-apt-blue-slip-33e",
+    "title": "High-floor Greenpoint Landing 1BR with in-unit W/D and pool",
+    "address": "Blue Slip (exact number withheld)",
+    "unit": "33E",
+    "neighborhood": "Greenpoint",
+    "rent": 5510,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "High floor, 'abundant natural light', clear views",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — waterfront high-rise",
+    "buildingType": "Full-service waterfront high-rise",
+    "statusEvidence": "RentHop listing active at $5,510 ('Posted 5 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/blue-slip/33e/77153932"
+      }
+    ],
+    "flags": [
+      "Amenity tags include both 'No Pets' and 'Cats/Dogs Allowed'; description says 'Cats & Dogs Welcome'",
+      "Photos are from similar units",
+      "Rent rose from $5,500 (search snippet) to $5,510"
+    ],
+    "concerns": [
+      "Most expensive new option",
+      "No character",
+      "Remote waterfront corner of Greenpoint"
+    ],
+    "fit": "High-floor views and full amenities with in-unit W/D, but expensive and modern.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 9,
+      "cats": 6,
+      "price": 3,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 9
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 5510
+      }
+    ]
   }
 ]

@@ -28,15 +28,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/25/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/275-broome-street-new_york/3b" }],
-    "flags": ["Junior 1BR - confirm bedroom is separate and windowed", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["3rd floor walk-up", "Size unknown"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,495 base rent, 4 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/275-broome-street-new_york/3b"
+      }
+    ],
+    "flags": [
+      "Junior 1BR - confirm bedroom is separate and windowed",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "3rd floor walk-up",
+      "Size unknown"
+    ],
     "fit": "Cheapest in-unit W/D option found below 70th; junior 1BR layout is the main question.",
-    "scores": { "loft": 3, "laundry": 10, "light": 5, "cats": 4, "price": 10, "bedroom": 4, "location": 8, "amenities": 2 },
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 10,
+      "bedroom": 4,
+      "location": 8,
+      "amenities": 2
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3495 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3495
+      }
+    ]
   },
   {
     "id": "m-apt-225-e-14th-st-d3",
@@ -67,15 +92,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/20/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/225-east-14-street-new_york/d3" }],
-    "flags": ["Description says 'heart of Chelsea' but address is E 14th St between 2nd & 3rd Ave - boilerplate copy", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["Busy 14th Street frontage - ask about unit orientation", "Likely walk-up"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,875 base rent, 9 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/225-east-14-street-new_york/d3"
+      }
+    ],
+    "flags": [
+      "Description says 'heart of Chelsea' but address is E 14th St between 2nd & 3rd Ave - boilerplate copy",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Busy 14th Street frontage - ask about unit orientation",
+      "Likely walk-up"
+    ],
     "fit": "Very low price for in-unit W/D plus central air in a prewar building; location is good but on a loud street.",
-    "scores": { "loft": 4, "laundry": 10, "light": 5, "cats": 4, "price": 9, "bedroom": 6, "location": 7, "amenities": 4 },
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 9,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3875 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3875
+      }
+    ]
   },
   {
     "id": "m-apt-515-e-12th-st-3",
@@ -106,15 +156,41 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing (Compass) shows 'Available now', listed 11/23/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/515-east-12-street-new_york/3" }],
-    "flags": ["'Private outdoor space: roof deck' listed - confirm private vs shared", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter", "Building marketing ('collection of residences') - photos may not be this unit"],
-    "concerns": ["Rent jumped from $2,550 (2024) after gut renovation", "Likely walk-up"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,995 base rent, 6 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/515-east-12-street-new_york/3"
+      }
+    ],
+    "flags": [
+      "'Private outdoor space: roof deck' listed - confirm private vs shared",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "Building marketing ('collection of residences') - photos may not be this unit"
+    ],
+    "concerns": [
+      "Rent jumped from $2,550 (2024) after gut renovation",
+      "Likely walk-up"
+    ],
     "fit": "Strong value: in-unit W/D and central air near Tompkins Square for under $4K.",
-    "scores": { "loft": 3, "laundry": 10, "light": 5, "cats": 4, "price": 9, "bedroom": 6, "location": 8, "amenities": 5 },
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 5
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3995
+      }
+    ]
   },
   {
     "id": "m-apt-438-e-13th-st-4a",
@@ -145,15 +221,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', relisted 11/24/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/438-east-13-street-new_york/4a" }],
-    "flags": ["Roof rights listed - confirm what this means", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["4th floor, likely walk-up", "Previously listed Sept at $4,195 and delisted"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,095 base rent, 1 month free on 12-month lease (net effective $3,754), 5 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/438-east-13-street-new_york/4a"
+      }
+    ],
+    "flags": [
+      "Roof rights listed - confirm what this means",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "4th floor, likely walk-up",
+      "Previously listed Sept at $4,195 and delisted"
+    ],
     "fit": "One of the best values: W/D, bright, steps from L train, net effective under $3,800.",
-    "scores": { "loft": 3, "laundry": 10, "light": 7, "cats": 4, "price": 9, "bedroom": 6, "location": 8, "amenities": 4 },
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 7,
+      "cats": 4,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4095 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4095
+      }
+    ]
   },
   {
     "id": "m-apt-188-6th-ave-4rn",
@@ -184,15 +285,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/24/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/188-6-avenue-new_york/4rn" }],
-    "flags": ["Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter", "Price history volatile ($6,400 in March 2026, $4,500 rented Sept)"],
-    "concerns": ["4th floor, likely walk-up", "6th Avenue traffic noise"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,400 base rent, 1 month free on 12-month lease (net effective $4,033), 5 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/188-6-avenue-new_york/4rn"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "Price history volatile ($6,400 in March 2026, $4,500 rented Sept)"
+    ],
+    "concerns": [
+      "4th floor, likely walk-up",
+      "6th Avenue traffic noise"
+    ],
     "fit": "Excellent SoHo value with in-unit laundry and high ceilings; net effective about $4K.",
-    "scores": { "loft": 5, "laundry": 10, "light": 6, "cats": 4, "price": 8, "bedroom": 6, "location": 9, "amenities": 3 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 6,
+      "cats": 4,
+      "price": 8,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4400 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4400
+      }
+    ]
   },
   {
     "id": "m-apt-161-prince-st-11",
@@ -223,15 +349,41 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now' with open house 11/28, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/161-prince-street-new_york/11" }],
-    "flags": ["'Efficient layout' - likely small", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["Rent up from $3,100 in 2025 after renovation", "Walk-up likely"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 32 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/161-prince-street-new_york/11"
+      }
+    ],
+    "flags": [
+      "'Efficient layout' - likely small",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "32 days on market (listed 10/28/2026) - room to negotiate"
+    ],
+    "concerns": [
+      "Rent up from $3,100 in 2025 after renovation",
+      "Walk-up likely"
+    ],
     "fit": "Prime SoHo block with W/D at a reasonable price; probably compact.",
-    "scores": { "loft": 3, "laundry": 10, "light": 5, "cats": 4, "price": 7, "bedroom": 6, "location": 9, "amenities": 4 },
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 7,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4495 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4495
+      }
+    ]
   },
   {
     "id": "m-apt-195-stanton-st-a4",
@@ -262,15 +414,39 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/18/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/195-stanton-street-new_york/a4" }],
-    "flags": ["Centennial listing uses boilerplate views (City, Garden, Park, Skyline, Water) and 'options available in this area' - confirm photos are this unit", "Listing says 'pet-friendly'; specific pet policy not shown"],
-    "concerns": ["Private garden listed - verify; unit A4 floor unknown"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 11 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/195-stanton-street-new_york/a4"
+      }
+    ],
+    "flags": [
+      "Centennial listing uses boilerplate views (City, Garden, Park, Skyline, Water) and 'options available in this area' - confirm photos are this unit",
+      "Listing says 'pet-friendly'; specific pet policy not shown"
+    ],
+    "concerns": [
+      "Private garden listed - verify; unit A4 floor unknown"
+    ],
     "fit": "Elevator building with roof deck and W/D at a mid price; solid but generic.",
-    "scores": { "loft": 3, "laundry": 10, "light": 5, "cats": 5, "price": 7, "bedroom": 6, "location": 8, "amenities": 6 },
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 7,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4495 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4495
+      }
+    ]
   },
   {
     "id": "m-apt-62-avenue-b-5b",
@@ -301,15 +477,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/19/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/62-avenue-b-new_york/5b" }],
-    "flags": ["Not prewar"],
-    "concerns": ["Rented for $3,150 in 2020 - big increase"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,800 base rent, 10 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/62-avenue-b-new_york/5b"
+      }
+    ],
+    "flags": [
+      "Not prewar",
+      "Unit 6E in same building also listed at $5,750",
+      "Unit page explicitly lists 'Pets allowed'"
+    ],
+    "concerns": [
+      "Rented for $3,150 in 2020 - big increase"
+    ],
     "fit": "Best layout and amenity package found: separate dining/office area, windowed queen bedroom, doorman and gym.",
-    "scores": { "loft": 1, "laundry": 10, "light": 6, "cats": 5, "price": 6, "bedroom": 9, "location": 8, "amenities": 9 },
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 6,
+      "cats": 5,
+      "price": 6,
+      "bedroom": 9,
+      "location": 8,
+      "amenities": 9
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4800 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4800
+      }
+    ]
   },
   {
     "id": "m-apt-57-thompson-st-1br",
@@ -340,15 +541,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/17/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/57-thompson-street-new_york/1br" }],
-    "flags": ["Unit label '1BR' is not a real unit number - Centennial generic listing; confirm actual unit", "Boilerplate views (City, Garden, Park, Skyline, Water)", "Unit 2A in same building also listed at $4,995 by Tahari"],
-    "concerns": ["Co-op sublet - confirm no board approval (listing says none needed)"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 12 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/57-thompson-street-new_york/1br"
+      }
+    ],
+    "flags": [
+      "Unit label '1BR' is not a real unit number - Centennial generic listing; confirm actual unit",
+      "Boilerplate views (City, Garden, Park, Skyline, Water)",
+      "Unit 2A in same building listed at $4,995 by Tahari (added as m-apt-57-thompson-st-2a) - may be the same apartment"
+    ],
+    "concerns": [
+      "Co-op sublet - confirm no board approval (listing says none needed)"
+    ],
     "fit": "Explicit cats-and-dogs policy, elevator, roof deck and W/D in a prewar SoHo building at under $5K.",
-    "scores": { "loft": 5, "laundry": 10, "light": 5, "cats": 6, "price": 5, "bedroom": 6, "location": 10, "amenities": 6 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 5,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4995
+      }
+    ]
   },
   {
     "id": "m-apt-west-14th-st-corcoran-23851709",
@@ -379,15 +605,44 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Corcoran listing page shows 'Available Immediately', checked 2026-11-28",
-    "sources": [{ "label": "Corcoran", "url": "https://www.corcoran.com/listing/for-rent/west-village/23851709/ad/2321779/regionId/1" }],
-    "flags": ["Address and unit withheld - get from agent", "Outdoor space/deck mentioned - confirm private vs shared"],
-    "concerns": ["14th Street can be noisy"],
+    "statusEvidence": "Corcoran listing page (Web ID 23851709) still shows $4,995 and 'Available Immediately', checked 2026-11-29",
+    "sources": [
+      {
+        "label": "Corcoran",
+        "url": "https://www.corcoran.com/listing/for-rent/west-village/23851709/ad/2321779/regionId/1"
+      },
+      {
+        "label": "StreetEasy (likely same unit)",
+        "url": "https://streeteasy.com/building/234-west-14-street-new_york/5crp"
+      }
+    ],
+    "flags": [
+      "Address and unit withheld - get from agent",
+      "Outdoor space/deck mentioned - confirm private vs shared",
+      "Likely the same apartment as StreetEasy 234 W 14th St #5CRP (Centennial, $4,995, 1926 building, private roof deck, listed 11/18/2026) - confirm with agent"
+    ],
+    "concerns": [
+      "14th Street can be noisy"
+    ],
     "fit": "Prewar elevator building with in-unit W/D, high ceilings and pets allowed in the West Village at $4,995.",
-    "scores": { "loft": 5, "laundry": 10, "light": 5, "cats": 5, "price": 5, "bedroom": 6, "location": 8, "amenities": 6 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 5,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4995
+      }
+    ]
   },
   {
     "id": "m-apt-248-mott-st-8",
@@ -418,15 +673,41 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/13/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/248-mott-street-new_york/8" }],
-    "flags": ["Centennial boilerplate views (City, Garden, Park, Skyline, Water)", "Fireplace may be decorative", "Listing says 'pet-friendly'; specific policy not shown"],
-    "concerns": ["Rented in Oct 2026 at $4,895 and relisted a month later - ask why", "Likely walk-up"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 16 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/248-mott-street-new_york/8"
+      }
+    ],
+    "flags": [
+      "Centennial boilerplate views (City, Garden, Park, Skyline, Water)",
+      "Fireplace may be decorative",
+      "Listing says 'pet-friendly'; specific policy not shown"
+    ],
+    "concerns": [
+      "Rented in Oct 2026 at $4,895 and relisted a month later - ask why",
+      "Likely walk-up"
+    ],
     "fit": "Prime Nolita with in-unit laundry and a fireplace; character unconfirmed.",
-    "scores": { "loft": 4, "laundry": 10, "light": 5, "cats": 5, "price": 5, "bedroom": 6, "location": 10, "amenities": 4 },
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 5,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4995
+      }
+    ]
   },
   {
     "id": "m-apt-252-mott-st-14",
@@ -457,15 +738,39 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/24/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/252-mott-street-new_york/14" }],
-    "flags": ["Units #7 and #8 in same building also listed at $4,995", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["Only 2 rooms listed - may be compact"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 5 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/252-mott-street-new_york/14"
+      }
+    ],
+    "flags": [
+      "Units #7 and #8 in same building also listed at $4,995",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Only 2 rooms listed - may be compact"
+    ],
     "fit": "Same Nolita value as neighbors at 248/250 Mott; good fallback with multiple units to compare.",
-    "scores": { "loft": 3, "laundry": 10, "light": 5, "cats": 4, "price": 5, "bedroom": 5, "location": 10, "amenities": 4 },
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 5,
+      "bedroom": 5,
+      "location": 10,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4995
+      }
+    ]
   },
   {
     "id": "m-apt-52-barrow-st-2w",
@@ -496,15 +801,39 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', 88 days on market, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/52-barrow-street-new_york/2w" }],
-    "flags": ["88 days on market - room to negotiate", "Building listed pet-friendly by Centennial; unit page has no policy"],
-    "concerns": ["2nd floor walk-up likely"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,295 base rent, 89 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/52-barrow-street-new_york/2w"
+      }
+    ],
+    "flags": [
+      "89 days on market - room to negotiate",
+      "Building listed pet-friendly by Centennial; unit page has no policy"
+    ],
+    "concerns": [
+      "2nd floor walk-up likely"
+    ],
     "fit": "Lowest-priced Barrow St unit with in-unit W/D; long time on market suggests negotiation room.",
-    "scores": { "loft": 5, "laundry": 10, "light": 5, "cats": 5, "price": 4, "bedroom": 6, "location": 10, "amenities": 4 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 4,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5295 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5295
+      }
+    ]
   },
   {
     "id": "m-apt-101-charles-st-1fw",
@@ -535,15 +864,38 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/1/2026, 25 days on market, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/101-charles-street-new_york/1fw" }],
-    "flags": ["Unit '1FW' likely ground/first floor front-west - check light and street noise"],
-    "concerns": ["Rented for $4,000 in 2023"],
+    "statusEvidence": "StreetEasy listing active, available 12/1/2026, $5,450 base rent, 26 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/101-charles-street-new_york/1fw"
+      }
+    ],
+    "flags": [
+      "Unit '1FW' likely ground/first floor front-west - check light and street noise"
+    ],
+    "concerns": [
+      "Rented for $4,000 in 2023"
+    ],
     "fit": "Most character in the West Village group (brick, high ceilings, big windows) on one of the best blocks.",
-    "scores": { "loft": 7, "laundry": 10, "light": 6, "cats": 5, "price": 4, "bedroom": 7, "location": 10, "amenities": 3 },
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 6,
+      "cats": 5,
+      "price": 4,
+      "bedroom": 7,
+      "location": 10,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5450 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5450
+      }
+    ]
   },
   {
     "id": "m-apt-52-barrow-st-rw1",
@@ -574,15 +926,40 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/13/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/52-barrow-street-new_york/rw1" }],
-    "flags": ["Possible duplicate of #1W (Tahari, $5,495) - 'RW1' may be rear-west 1st floor", "Centennial boilerplate views", "'RW' suggests rear unit - may be dim"],
-    "concerns": ["$200 more than 2W in same building"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 16 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/52-barrow-street-new_york/rw1"
+      }
+    ],
+    "flags": [
+      "Possible duplicate of #1W (Tahari, $5,495) - 'RW1' may be rear-west 1st floor",
+      "Centennial boilerplate views",
+      "'RW' suggests rear unit - may be dim"
+    ],
+    "concerns": [
+      "$200 more than 2W in same building"
+    ],
     "fit": "Good kitchen and W/D in a prewar West Village building; compare against 2W first.",
-    "scores": { "loft": 5, "laundry": 10, "light": 4, "cats": 5, "price": 3, "bedroom": 6, "location": 10, "amenities": 4 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 4,
+      "cats": 5,
+      "price": 3,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5495 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5495
+      }
+    ]
   },
   {
     "id": "m-apt-47-jane-st-3b",
@@ -613,15 +990,39 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/18/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/47-jane-street-new_york/3b" }],
-    "flags": ["'Efficient layout' wording - may be small", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["3rd floor walk-up"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 11 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/47-jane-street-new_york/3b"
+      }
+    ],
+    "flags": [
+      "'Efficient layout' wording - may be small",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "3rd floor walk-up"
+    ],
     "fit": "Bright, freshly renovated with central air and W/D on a top West Village block.",
-    "scores": { "loft": 5, "laundry": 10, "light": 7, "cats": 4, "price": 3, "bedroom": 6, "location": 10, "amenities": 3 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 7,
+      "cats": 4,
+      "price": 3,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5495 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5495
+      }
+    ]
   },
   {
     "id": "m-apt-535-hudson-st-3",
@@ -652,15 +1053,39 @@
     "availableDate": "2026-11-30",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 11/30/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/535-hudson-street-new_york/3" }],
-    "flags": ["Studio converted to 1BR - likely flex/partition wall; confirm bedroom has its own window"],
-    "concerns": ["Rented at $7,700 in 2025 (likely different config/furnished)"],
+    "statusEvidence": "StreetEasy listing active, available 11/30/2026, $5,500 base rent, 15 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/535-hudson-street-new_york/3"
+      }
+    ],
+    "flags": [
+      "Studio converted to 1BR - likely flex/partition wall; confirm bedroom has its own window",
+      "Unit page explicitly lists 'Pets allowed'"
+    ],
+    "concerns": [
+      "Rented at $7,700 in 2025 (likely different config/furnished)"
+    ],
     "fit": "Explicit pets-allowed and W/D in a prewar building, but the bedroom is a conversion.",
-    "scores": { "loft": 5, "laundry": 10, "light": 5, "cats": 5, "price": 3, "bedroom": 4, "location": 10, "amenities": 3 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 3,
+      "bedroom": 4,
+      "location": 10,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5500 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5500
+      }
+    ]
   },
   {
     "id": "m-apt-560-hudson-st-3",
@@ -691,15 +1116,41 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/18/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/560-hudson-street-new_york/3" }],
-    "flags": ["Only 1 photo on listing", "Rented Sept 2026 at $5,395, relisted 2 months later at $5,995", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["Only 2 rooms listed - may be small", "Price above recent rent"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,995 base rent, 11 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/560-hudson-street-new_york/3"
+      }
+    ],
+    "flags": [
+      "Only 1 photo on listing",
+      "Rented Sept 2026 at $5,395, relisted 2 months later at $5,995",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Only 2 rooms listed - may be small",
+      "Price above recent rent"
+    ],
     "fit": "Small prewar building with fireplace and W/D, but pricey relative to its last rental.",
-    "scores": { "loft": 6, "laundry": 10, "light": 5, "cats": 4, "price": 2, "bedroom": 5, "location": 10, "amenities": 3 },
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 2,
+      "bedroom": 5,
+      "location": 10,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5995
+      }
+    ]
   },
   {
     "id": "m-apt-566-hudson-st-5",
@@ -730,15 +1181,40 @@
     "availableDate": "2026-12-06",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/6/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/566-hudson-street-new_york/5" }],
-    "flags": ["Centennial boilerplate views and 'options available in this area portfolio' - confirm photos are this unit", "Balcony listed - verify", "Price raised from $5,320 to $5,995 on relist"],
-    "concerns": ["Top floor of 4-story walk-up likely"],
+    "statusEvidence": "StreetEasy listing active, available 12/6/2026, $5,995 base rent, 17 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/566-hudson-street-new_york/5"
+      }
+    ],
+    "flags": [
+      "Centennial boilerplate views and 'options available in this area portfolio' - confirm photos are this unit",
+      "Balcony listed - verify",
+      "Price raised from $5,320 to $5,995 on relist"
+    ],
+    "concerns": [
+      "Top floor of 4-story walk-up likely"
+    ],
     "fit": "Private balcony plus fireplace and W/D is a rare combo, but price recently jumped.",
-    "scores": { "loft": 5, "laundry": 10, "light": 6, "cats": 5, "price": 2, "bedroom": 6, "location": 10, "amenities": 4 },
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 6,
+      "cats": 5,
+      "price": 2,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5995 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5995
+      }
+    ]
   },
   {
     "id": "m-apt-68-greenwich-ave-1",
@@ -769,14 +1245,877 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing shows 'Available now', listed 11/13/2026, checked 2026-11-28",
-    "sources": [{ "label": "StreetEasy", "url": "https://streeteasy.com/building/68-greenwich-avenue-new_york/1" }],
-    "flags": ["Mixed-use building - likely retail on ground floor", "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"],
-    "concerns": ["Most expensive option", "One flight up over Greenwich Ave - street noise"],
+    "statusEvidence": "StreetEasy listing active, 'Available now', $6,500 base rent, 16 days on market, no price change, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/68-greenwich-avenue-new_york/1"
+      }
+    ],
+    "flags": [
+      "Mixed-use building - likely retail on ground floor",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Most expensive option",
+      "One flight up over Greenwich Ave - street noise"
+    ],
     "fit": "Splurge option: brand-new renovation, central air and a big private terrace in a 2-unit prewar building.",
-    "scores": { "loft": 4, "laundry": 10, "light": 6, "cats": 4, "price": 1, "bedroom": 6, "location": 9, "amenities": 5 },
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 6,
+      "cats": 4,
+      "price": 1,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 5
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 6500 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 6500
+      }
+    ]
+  },
+  {
+    "id": "m-apt-46-e-1st-st-2-1",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Junior 1BR with exposed brick, courtyard-facing bedroom and in-unit W/D, East Village",
+    "address": "46 E 1st St",
+    "unit": "2/1",
+    "neighborhood": "East Village",
+    "rent": 3495,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (per listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "Junior 1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Bedroom has two large windows facing a quiet garden courtyard",
+    "bedroomWindow": "Yes",
+    "loftEvidence": "1910 tenement; exposed brick walls, refinished hardwood floors",
+    "buildingType": "Prewar walk-up rental (5 stories, 24 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2026-12-11",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, available 12/11/2026, $3,495, 13 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/46-east-1-street-new_york/21"
+      }
+    ],
+    "flags": [
+      "Junior 1BR, but listing says separate bedroom with two windows",
+      "Only 2 rooms listed - compact",
+      "Pets allowed explicitly; three cats not addressed"
+    ],
+    "concerns": [
+      "2nd floor walk-up likely",
+      "Size unknown"
+    ],
+    "fit": "Ties for cheapest option: separate windowed bedroom, exposed brick and in-unit W/D for $3,495, no fee.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 6,
+      "cats": 5,
+      "price": 10,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 2
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 3495
+      }
+    ]
+  },
+  {
+    "id": "m-apt-195-e-4th-st-15",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Light-filled renovated 1BR, 2 months free, East Village",
+    "address": "195 E 4th St",
+    "unit": "15",
+    "neighborhood": "East Village",
+    "rent": 3700,
+    "netEffective": 3289,
+    "concession": "2 months free on 18-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Listing claims 'light-filled'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1913 tenement; modern renovation (quartz, stainless)",
+    "buildingType": "Prewar walk-up rental (5 stories, 18 units), virtual doorman, on-site laundry",
+    "yearBuilt": 1913,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,700 base / $3,289 net effective (2 months free, 18-mo), 13 days on market, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/195-east-4-street-new_york/15"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "Net effective assumes 18-month lease"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Brighton Management boilerplate copy"
+    ],
+    "fit": "Lowest net-effective rent found ($3,289); laundry is in the building, not the unit.",
+    "scores": {
+      "loft": 3,
+      "laundry": 5,
+      "light": 6,
+      "cats": 3,
+      "price": 10,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 3
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 3700
+      }
+    ]
+  },
+  {
+    "id": "m-apt-413-e-9th-st-b5",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Bright renovated 1BR near Tompkins Square with roof access",
+    "address": "413 E 9th St",
+    "unit": "B5",
+    "neighborhood": "East Village",
+    "rent": 3695,
+    "netEffective": 3618,
+    "concession": "0.25 months free on 12-month lease",
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Listing claims 'great natural light'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 tenement; renovated, no specific prewar details",
+    "buildingType": "Prewar walk-up rental (5 stories, 24 units), virtual doorman, courtyard, bike room",
+    "yearBuilt": 1900,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,695 base / $3,618 net effective, 6 days on market, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/413-east-9-street-new_york/b5"
+      }
+    ],
+    "flags": [
+      "Unit 'B5' - confirm this is not a basement/below-grade unit",
+      "'Loft' listed as home feature - likely a sleeping loft, not loft character",
+      "Boilerplate views (City, Garden, Park, Skyline, Water)",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Floor unknown"
+    ],
+    "fit": "Very cheap near Tompkins Square, but the 'B' unit label and laundry-in-building make it a fallback.",
+    "scores": {
+      "loft": 3,
+      "laundry": 5,
+      "light": 5,
+      "cats": 3,
+      "price": 9,
+      "bedroom": 5,
+      "location": 8,
+      "amenities": 4
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 3695
+      }
+    ]
+  },
+  {
+    "id": "m-apt-249-broome-st-10",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "True 1BR with in-unit W/D and sunny windowed bedroom, Lower East Side",
+    "address": "249 Broome St",
+    "unit": "10",
+    "neighborhood": "Lower East Side",
+    "rent": 3950,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Listing claims 'sun-filled' bedroom with windows; city view",
+    "bedroomWindow": "Yes",
+    "loftEvidence": "1920 building; renovated",
+    "buildingType": "Prewar rental (7 stories, 33 units), live-in super, virtual doorman, laundry in building",
+    "yearBuilt": 1920,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,950 total monthly price, 44 days on market, last price drop 11/19/2026, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/249-broome-street-new_york/10"
+      }
+    ],
+    "flags": [
+      "Shown as 'total monthly price' - may include required fees; confirm base rent",
+      "Went into contract 11/5/2026 and came back - ask why",
+      "Listing says 'Pet Friendly Bldg'; specific policy not shown"
+    ],
+    "concerns": [
+      "Elevator not listed",
+      "44 days on market"
+    ],
+    "fit": "Real 1BR with W/D and a sunny windowed bedroom under $4K; price has been dropping.",
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 7,
+      "cats": 5,
+      "price": 9,
+      "bedroom": 8,
+      "location": 8,
+      "amenities": 4
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 3950
+      }
+    ]
+  },
+  {
+    "id": "m-apt-110-9th-ave-3z",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated Chelsea 1BR with W/D and high ceilings, price cut to $4,000",
+    "address": "110 9th Ave",
+    "unit": "3Z",
+    "neighborhood": "Chelsea",
+    "rent": 4000,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 building, high ceilings; modern renovation (quartz)",
+    "buildingType": "Prewar walk-up rental (5 stories, 17 units), virtual doorman",
+    "yearBuilt": 1910,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,000 (cut from $4,500 on 11/17/2026), 23 days on market, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/110-9-avenue-new_york/3z"
+      }
+    ],
+    "flags": [
+      "Same Brighton Management boilerplate as 225 E 14th St #D3",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "9th Avenue frontage - street noise",
+      "Likely walk-up"
+    ],
+    "fit": "Prime Chelsea with W/D and high ceilings at $4,000 after an 11% cut.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 5,
+      "cats": 3,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 3
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4000
+      }
+    ]
+  },
+  {
+    "id": "m-apt-322-w-14th-st-4a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Bright 1BR on the West Village/Chelsea border, laundry in building",
+    "address": "322 W 14th St",
+    "unit": "4A",
+    "neighborhood": "West Village",
+    "rent": 4400,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Listing claims 'bright'; city view",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1920 building; updated kitchen, no specific prewar details",
+    "buildingType": "Prewar walk-up rental (5 stories, 19 units), live-in super",
+    "yearBuilt": 1920,
+    "availableDate": "2026-12-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, available 12/1/2026, $4,400 (down from $5,000 in Oct), 42 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/322-west-14-street-new_york/4a"
+      }
+    ],
+    "flags": [
+      "Price dropped 4 times since 10/18 - room to negotiate",
+      "Rented at $4,000 in Nov 2024"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "4th floor walk-up likely",
+      "14th Street noise"
+    ],
+    "fit": "Explicitly pet-friendly, bright and cheap for the area; laundry is in the building.",
+    "scores": {
+      "loft": 3,
+      "laundry": 5,
+      "light": 6,
+      "cats": 5,
+      "price": 8,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 3
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4400
+      }
+    ]
+  },
+  {
+    "id": "m-apt-226-w-4th-st-3",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Cats-only West Village 1BR with exposed brick and private outdoor space",
+    "address": "226 W 4th St",
+    "unit": "3",
+    "neighborhood": "West Village",
+    "rent": 4300,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "Unknown",
+    "pets": "Cats allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; city/garden/skyline views listed",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1905 building; exposed brick",
+    "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
+    "yearBuilt": 1905,
+    "availableDate": "2026-12-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, available 12/1/2026, $4,300, 2 days on market, policy 'Cats only (no dogs)', checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/226-west-4-street-new_york/3"
+      }
+    ],
+    "flags": [
+      "Listed as 'Furnished' - confirm unfurnished option",
+      "No laundry listed",
+      "Private outdoor space (terrace) listed - verify"
+    ],
+    "concerns": [
+      "No laundry information",
+      "Walk-up likely"
+    ],
+    "fit": "Only new listing with an explicit cats policy; brick, private outdoor space and central air at $4,300, but laundry is unclear.",
+    "scores": {
+      "loft": 6,
+      "laundry": 0,
+      "light": 5,
+      "cats": 7,
+      "price": 8,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4300
+      }
+    ]
+  },
+  {
+    "id": "m-apt-126-macdougal-st-1d",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Gut-renovated large 1BR with garden access and W/D, Greenwich Village",
+    "address": "126 MacDougal St",
+    "unit": "1D",
+    "neighborhood": "Greenwich Village",
+    "rent": 4590,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; ground-level garden unit",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1930 building; gut renovated",
+    "buildingType": "Prewar walk-up rental (5 stories, 20 units), roof deck, storage",
+    "yearBuilt": 1930,
+    "availableDate": "2027-01-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, $4,590, 9 days on market, open house 11/30; listing says move-in Jan 1 no sooner, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/126-mac-dougal-street-new_york/1d"
+      }
+    ],
+    "flags": [
+      "Available Jan 1 only",
+      "'Semi private' garden access - confirm",
+      "Bedroom fits king bed per listing",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Likely ground floor - light and security",
+      "Rent up from $3,890 (2025)"
+    ],
+    "fit": "Big bedroom, W/D and outdoor space on MacDougal for under $4,600.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 4,
+      "cats": 3,
+      "price": 7,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 5
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4590
+      }
+    ]
+  },
+  {
+    "id": "m-apt-75-thompson-st-3",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Gut-renovated SoHo 1BR with private backyard and W/D",
+    "address": "75 Thompson St",
+    "unit": "3",
+    "neighborhood": "SoHo",
+    "rent": 4995,
+    "netEffective": 4787,
+    "concession": "0.5 months free on 12-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Rear first-floor unit facing a garden (per listing) - likely limited light",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 prewar building (The Beatriz), fully renovated; white oak kitchen",
+    "buildingType": "Prewar walk-up rental (6 stories, 22 units), virtual doorman",
+    "yearBuilt": 1900,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base / $4,787 net effective, 16 days on market, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/the-beatriz/3"
+      }
+    ],
+    "flags": [
+      "Description is nearly word-for-word identical to 448 W 19th St #1D (same REAL New York agents) - confirm details",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "First floor rear - light and privacy",
+      "Only 2 rooms listed"
+    ],
+    "fit": "Rare private backyard and W/D in SoHo under $5K; light is the question.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 4,
+      "cats": 3,
+      "price": 6,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 5
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-57-thompson-st-2a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "SoHo prewar co-op 1BR with exposed brick, elevator and W/D; cats and dogs allowed",
+    "address": "57 Thompson St",
+    "unit": "2A",
+    "neighborhood": "SoHo",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Cats allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; city view",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1920 prewar co-op; exposed brick, hardwood floors",
+    "buildingType": "Prewar elevator co-op (6 stories, 40 units), virtual doorman",
+    "yearBuilt": 1920,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 12 days on market, policy 'Cats and dogs allowed', checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/57-thompson-street-new_york/2a"
+      }
+    ],
+    "flags": [
+      "May be the same apartment as the Centennial '57 Thompson St #1BR' listing at the same price",
+      "Co-op sublet - confirm board requirements"
+    ],
+    "concerns": [
+      "2nd floor - light unknown"
+    ],
+    "fit": "Explicit cats-and-dogs policy, exposed brick, elevator and W/D in SoHo at $4,995.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "cats": 6,
+      "price": 6,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 6
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-324-w-14th-st-2d",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Gut-renovated 1BR with exposed brick, private patio, central air and W/D",
+    "address": "324 W 14th St",
+    "unit": "2D",
+    "neighborhood": "West Village",
+    "rent": 5000,
+    "netEffective": 4958,
+    "concession": "0.1 months free on 12-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 building; exposed brick walls",
+    "buildingType": "Prewar walk-up rental (5 stories, 8 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,000 base / $4,958 net effective, 16 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/324-west-14-street-new_york/2d"
+      }
+    ],
+    "flags": [
+      "Only 1 room listed - may be compact",
+      "Private patio listed - verify"
+    ],
+    "concerns": [
+      "14th Street noise",
+      "Walk-up"
+    ],
+    "fit": "Exposed brick, private patio, central air and W/D with explicit pets-allowed in a small 8-unit building.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 6,
+      "bedroom": 5,
+      "location": 9,
+      "amenities": 4
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 5000
+      }
+    ]
+  },
+  {
+    "id": "m-apt-135-w-24th-st-1a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Chelsea 1BR duplex with vaulted ceilings, exposed stone, terrace and W/D",
+    "address": "135 W 24th St",
+    "unit": "1A",
+    "neighborhood": "Chelsea",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR duplex",
+    "baths": 2,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Listing claims 'bright' living area",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1901 building; vaulted ceilings, exposed stone walls, built-ins",
+    "buildingType": "Prewar elevator rental (6 stories, 23 units), virtual doorman",
+    "yearBuilt": 1901,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 11 days on market, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/135-west-24-street-new_york/1a"
+      }
+    ],
+    "flags": [
+      "Duplex unit 1A - lower level may be below grade; confirm bedroom window",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Rented for $4,795 in June 2026, relisted"
+    ],
+    "fit": "Most character among new finds (vaulted ceilings, stone walls) plus 1.5 baths, terrace and W/D under $5K.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 5,
+      "cats": 3,
+      "price": 6,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 6
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-448-w-19th-st-1d",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Gut-renovated 1BR with private backyard and W/D in prewar elevator building, West Chelsea",
+    "address": "448 W 19th St",
+    "unit": "1D",
+    "neighborhood": "Chelsea",
+    "rent": 5195,
+    "netEffective": 4995,
+    "concession": "0.5 months free on 13-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "First-floor rear unit - likely limited light",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 prewar elevator building; gut renovated",
+    "buildingType": "Prewar elevator rental (6 stories, 38 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2026-11-29",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,195 base / $4,995 net effective, 16 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/448-west-19-street-new_york/1d"
+      }
+    ],
+    "flags": [
+      "Description nearly identical to 75 Thompson St #3 (same agents)",
+      "Unit 2G in same building also listed at $5,200"
+    ],
+    "concerns": [
+      "First floor rear",
+      "Only 2 rooms listed"
+    ],
+    "fit": "Explicit pets-allowed, elevator and private backyard near the High Line; pricier and probably dim.",
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 4,
+      "cats": 5,
+      "price": 5,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 5
+    },
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 5195
+      }
+    ]
   }
 ]

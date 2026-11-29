@@ -28,18 +28,44 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, 36 days on market, listed 10/23/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,895, 37 days on market, no price changes; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/30-washington-street-brooklyn/6e" },
-      { "label": "StreetEasy building", "url": "https://streeteasy.com/building/30-washington-street-brooklyn" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/30-washington-street-brooklyn/6e"
+      },
+      {
+        "label": "StreetEasy building",
+        "url": "https://streeteasy.com/building/30-washington-street-brooklyn"
+      }
     ],
-    "flags": ["Square footage not listed", "Interior loft details (ceiling height, brick, columns) not described"],
-    "concerns": ["Agent asks for email-only contact", "Hurricane evacuation zone 1"],
+    "flags": [
+      "Square footage not listed",
+      "Interior loft details (ceiling height, brick, columns) not described"
+    ],
+    "concerns": [
+      "Agent asks for email-only contact",
+      "Hurricane evacuation zone 1"
+    ],
     "fit": "Lowest-priced genuine DUMBO loft found with in-unit washer/dryer and pet-friendly building; unit-level loft detail and size need confirming at viewing.",
-    "scores": { "loft": 7, "laundry": 10, "light": 5, "cats": 6, "price": 6, "bedroom": 8, "location": 9, "amenities": 6 },
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 5,
+      "cats": 6,
+      "price": 6,
+      "bedroom": 8,
+      "location": 9,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4895 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4895
+      }
+    ]
   },
   {
     "id": "b-loft-30-washington-st-4q",
@@ -70,17 +96,40 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 12/1/2026, listed 11/12/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available 12/1/2026, $5,750, 17 days on market, no price changes; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/30-washington-street-brooklyn/4q" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/30-washington-street-brooklyn/4q"
+      }
     ],
-    "flags": ["Home office may be interior/windowless — confirm", "Washer/dryer from StreetEasy home-features tag; confirm in-unit"],
-    "concerns": ["Description oddly calls building 'a spectacular new residence' — boilerplate copy", "Only 1 bath"],
+    "flags": [
+      "Home office may be interior/windowless — confirm",
+      "Washer/dryer from StreetEasy home-features tag; confirm in-unit"
+    ],
+    "concerns": [
+      "Description oddly calls building 'a spectacular new residence' — boilerplate copy",
+      "Only 1 bath"
+    ],
     "fit": "Same authentic DUMBO conversion as 6E with an extra office room; good value for a 1BR+office loft with W/D if the office has a window.",
-    "scores": { "loft": 7, "laundry": 9, "light": 6, "cats": 6, "price": 5, "bedroom": 9, "location": 9, "amenities": 6 },
+    "scores": {
+      "loft": 7,
+      "laundry": 9,
+      "light": 6,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 9,
+      "location": 9,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5750 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5750
+      }
+    ]
   },
   {
     "id": "b-loft-239-banker-st-1e",
@@ -111,18 +160,44 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, listed 11/18/2026 (10 days on market); Linecity also active; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $5,400, 11 days on market, no price changes; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/239-banker-street-brooklyn/1e" },
-      { "label": "Linecity", "url": "https://www.linecity.com/listing/3936264/Sweater-Factory-Lofts-239-Banker-Street-Greenpoint-Brooklyn-NY-Rent" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/239-banker-street-brooklyn/1e"
+      },
+      {
+        "label": "Linecity",
+        "url": "https://www.linecity.com/listing/3936264/Sweater-Factory-Lofts-239-Banker-Street-Greenpoint-Brooklyn-NY-Rent"
+      }
     ],
-    "flags": ["StreetEasy shows 2012 as building year (likely conversion date); original factory 1915"],
-    "concerns": ["No in-unit laundry", "Ground/1st floor unit", "Pet policy from Linecity only; StreetEasy policy section blank"],
+    "flags": [
+      "StreetEasy shows 2012 as building year (likely conversion date); original factory 1915"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Ground/1st floor unit",
+      "Pet policy from Linecity only; StreetEasy policy section blank"
+    ],
     "fit": "Authentic Greenpoint factory loft with brick, beams and skylights; strong character but shared laundry and a $5,400 ask.",
-    "scores": { "loft": 8, "laundry": 5, "light": 8, "cats": 6, "price": 5, "bedroom": 7, "location": 7, "amenities": 4 },
+    "scores": {
+      "loft": 8,
+      "laundry": 5,
+      "light": 8,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 7,
+      "location": 7,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5400 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5400
+      }
+    ]
   },
   {
     "id": "b-loft-239-banker-st-3j",
@@ -153,19 +228,48 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, 78 days on market, price cut to $4,500 on 10/21/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,500, 79 days on market (last cut 10/21/2026); checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/239-banker-street-brooklyn/3j" },
-      { "label": "Linecity", "url": "https://www.linecity.com/listing/3912526/Sweater-Factory-Lofts-239-Banker-Street-Greenpoint-Brooklyn-NY-Rent" },
-      { "label": "Zillow", "url": "https://www.zillow.com/homedetails/239-Banker-St-APT-3J-Brooklyn-NY-11222/2120661349_zpid/" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/239-banker-street-brooklyn/3j"
+      },
+      {
+        "label": "Linecity",
+        "url": "https://www.linecity.com/listing/3912526/Sweater-Factory-Lofts-239-Banker-Street-Greenpoint-Brooklyn-NY-Rent"
+      },
+      {
+        "label": "Zillow",
+        "url": "https://www.zillow.com/homedetails/239-Banker-St-APT-3J-Brooklyn-NY-11222/2120661349_zpid/"
+      }
     ],
-    "flags": ["Layout conflict: StreetEasy/Zillow say 1 bed, Linecity description says studio", "StreetEasy lists 1 room"],
-    "concerns": ["No in-unit laundry", "Long time on market (78 days)"],
+    "flags": [
+      "Layout conflict: StreetEasy/Zillow say 1 bed, Linecity description says studio",
+      "StreetEasy lists 1 room"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Long time on market (78 days)"
+    ],
     "fit": "Cheaper unit in the same genuine factory conversion; confirm whether it has a real separate bedroom before treating it as a 1BR.",
-    "scores": { "loft": 8, "laundry": 5, "light": 6, "cats": 6, "price": 7, "bedroom": 5, "location": 7, "amenities": 4 },
+    "scores": {
+      "loft": 8,
+      "laundry": 5,
+      "light": 6,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 5,
+      "location": 7,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4500 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4500
+      }
+    ]
   },
   {
     "id": "b-loft-239-banker-st-1i",
@@ -196,17 +300,42 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, relisted 10/29/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,450, 31 days on market, studio with flex wall on request; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/239-banker-street-brooklyn/1i" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/239-banker-street-brooklyn/1i"
+      }
     ],
-    "flags": ["Studio — flex wall bedroom on request", "Flex-wall bedroom window not confirmed", "Pet policy inferred from building's other listings (Linecity)"],
-    "concerns": ["No in-unit laundry", "Studio rather than 1BR", "Listing history shows off/on market churn"],
+    "flags": [
+      "Studio — flex wall bedroom on request",
+      "Flex-wall bedroom window not confirmed",
+      "Pet policy inferred from building's other listings (Linecity)"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Studio rather than 1BR",
+      "Listing history shows off/on market churn"
+    ],
     "fit": "Only worth it if the flex-wall layout keeps a window in the sleeping area; 1E or 3J in the same building are better fits.",
-    "scores": { "loft": 7, "laundry": 5, "light": 6, "cats": 5, "price": 7, "bedroom": 3, "location": 7, "amenities": 4 },
+    "scores": {
+      "loft": 7,
+      "laundry": 5,
+      "light": 6,
+      "cats": 5,
+      "price": 7,
+      "bedroom": 3,
+      "location": 7,
+      "amenities": 4
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4450 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4450
+      }
+    ]
   },
   {
     "id": "b-loft-275-park-ave-2o",
@@ -237,17 +366,41 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, 25 days on market, listed 11/3/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $5,295 base / $4,707 net effective (2 months free on 18-mo lease), 26 days on market; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/275-park-avenue-brooklyn/2o" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/275-park-avenue-brooklyn/2o"
+      }
     ],
-    "flags": ["Net-effective $4,707 — base rent is $5,295", "Listing says 'Laundry'; StreetEasy tags washer/dryer — confirm in-unit", "Den may be windowless"],
-    "concerns": ["Far from subway (G ~0.5 mi, C ~0.75 mi)", "Low floor"],
+    "flags": [
+      "Net-effective $4,707 — base rent is $5,295",
+      "Listing says 'Laundry'; StreetEasy tags washer/dryer — confirm in-unit",
+      "Den may be windowless"
+    ],
+    "concerns": [
+      "Far from subway (G ~0.5 mi, C ~0.75 mi)",
+      "Low floor"
+    ],
     "fit": "Very large authentic factory loft with beams, 12' ceilings and laundry at a strong net price; transit is the main trade-off.",
-    "scores": { "loft": 8, "laundry": 9, "light": 5, "cats": 6, "price": 7, "bedroom": 8, "location": 5, "amenities": 6 },
+    "scores": {
+      "loft": 8,
+      "laundry": 9,
+      "light": 5,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 8,
+      "location": 5,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5295 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5295
+      }
+    ]
   },
   {
     "id": "b-loft-275-park-ave-5f",
@@ -278,17 +431,40 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, 31 days on market, listed 10/28/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $6,050 base / $5,378 net effective (2 months free on 18-mo lease), 32 days on market; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/275-park-avenue-brooklyn/5f" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/275-park-avenue-brooklyn/5f"
+      }
     ],
-    "flags": ["Net-effective $5,378 — base rent is $6,050", "Laundry from StreetEasy washer/dryer tag — confirm in-unit"],
-    "concerns": ["Smaller than unit 2O despite extra bedroom", "Far from subway"],
+    "flags": [
+      "Net-effective $5,378 — base rent is $6,050",
+      "Laundry from StreetEasy washer/dryer tag — confirm in-unit"
+    ],
+    "concerns": [
+      "Smaller than unit 2O despite extra bedroom",
+      "Far from subway"
+    ],
     "fit": "Higher-floor 2BR/2BA option in the same genuine conversion; useful if a second room/office matters more than size.",
-    "scores": { "loft": 8, "laundry": 9, "light": 6, "cats": 6, "price": 4, "bedroom": 9, "location": 5, "amenities": 6 },
+    "scores": {
+      "loft": 8,
+      "laundry": 9,
+      "light": 6,
+      "cats": 6,
+      "price": 4,
+      "bedroom": 9,
+      "location": 5,
+      "amenities": 6
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 6050 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 6050
+      }
+    ]
   },
   {
     "id": "b-loft-65-s-11th-st-2f",
@@ -319,17 +495,41 @@
     "availableDate": "2027-01-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, listed 11/18/2026, price cut to $3,900 on 11/23/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $3,900 (cut 11/23/2026), 11 days on market, open house Mon 11/30 6-6:30 PM; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/456-berry-street-brooklyn/2f" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/456-berry-street-brooklyn/2f"
+      }
     ],
-    "flags": ["StreetEasy lists only 2 rooms — confirm separate bedroom", "Pet policy not shown; another unit in building was 'case by case' (EXR)"],
-    "concerns": ["No in-unit laundry", "Few interior details/photos", "Not available until Jan 1"],
+    "flags": [
+      "StreetEasy lists only 2 rooms — confirm separate bedroom",
+      "Pet policy not shown; another unit in building was 'case by case' (EXR)"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Few interior details/photos",
+      "Not available until Jan 1"
+    ],
     "fit": "Cheapest real loft found in prime South Williamsburg near the ferry; verify bedroom layout and cat approval.",
-    "scores": { "loft": 7, "laundry": 5, "light": 8, "cats": 4, "price": 9, "bedroom": 6, "location": 8, "amenities": 3 },
+    "scores": {
+      "loft": 7,
+      "laundry": 5,
+      "light": 8,
+      "cats": 4,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3900 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3900
+      }
+    ]
   },
   {
     "id": "b-loft-93-underhill-ave-2e",
@@ -360,18 +560,44 @@
     "availableDate": "2026-12-18",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 12/18/2026, listed 11/27/2026, open house 11/29; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available 12/18/2026, $4,800, 2 days on market, open house Sun 11/29 10:45-11:30 AM; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/93-underhill-avenue-brooklyn/2e" },
-      { "label": "RentHop", "url": "https://www.renthop.com/listings/93-underhill-avenue/2e/77496314" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/93-underhill-avenue-brooklyn/2e"
+      },
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/93-underhill-avenue/2e/77496314"
+      }
     ],
-    "flags": ["RentHop shows $4,608–$4,964 range and Feb 1 move-in — differs from StreetEasy", "Pets 'welcome' per RentHop; StreetEasy policy blank"],
-    "concerns": ["No in-unit laundry (W/D on every floor)", "Only 700 sf"],
+    "flags": [
+      "RentHop shows $4,608–$4,964 range and Feb 1 move-in — differs from StreetEasy",
+      "Pets 'welcome' per RentHop; StreetEasy policy blank"
+    ],
+    "concerns": [
+      "No in-unit laundry (W/D on every floor)",
+      "Only 700 sf"
+    ],
     "fit": "Genuine factory conversion with timber ceilings and a well-windowed bedroom near Prospect Park at a mid price.",
-    "scores": { "loft": 8, "laundry": 5, "light": 8, "cats": 6, "price": 6, "bedroom": 8, "location": 8, "amenities": 3 },
+    "scores": {
+      "loft": 8,
+      "laundry": 5,
+      "light": 8,
+      "cats": 6,
+      "price": 6,
+      "bedroom": 8,
+      "location": 8,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 4800 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 4800
+      }
+    ]
   },
   {
     "id": "b-loft-99-gold-st-3c",
@@ -402,18 +628,46 @@
     "availableDate": "2026-12-07",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 12/7/2026, listed 11/19/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available 12/7/2026, $5,450, 10 days on market, no price changes; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/99-gold/3c" },
-      { "label": "Building site", "url": "https://99goldbk.com/" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/99-gold/3c"
+      },
+      {
+        "label": "Building site",
+        "url": "https://99goldbk.com/"
+      }
     ],
-    "flags": ["Studio", "Unit description uses 'loft-style' language", "Vinegar Hill is just outside the target list (adjacent to DUMBO)", "Rented for $3,529 in 2018 — big jump"],
-    "concerns": ["Pricey for a studio", "Long walk to A/C"],
+    "flags": [
+      "Studio",
+      "Unit description uses 'loft-style' language",
+      "Vinegar Hill is just outside the target list (adjacent to DUMBO)",
+      "Rented for $3,529 in 2018 — big jump"
+    ],
+    "concerns": [
+      "Pricey for a studio",
+      "Long walk to A/C"
+    ],
     "fit": "Large studio in a real conversion with in-unit laundry and outdoor space; only a fit if a studio is acceptable.",
-    "scores": { "loft": 6, "laundry": 10, "light": 8, "cats": 6, "price": 5, "bedroom": 3, "location": 7, "amenities": 7 },
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 8,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 3,
+      "location": 7,
+      "amenities": 7
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 5450 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 5450
+      }
+    ]
   },
   {
     "id": "b-loft-184-kent-ave-d505",
@@ -428,7 +682,7 @@
     "netEffective": null,
     "concession": null,
     "brokerFee": "Unknown",
-    "monthlyFees": null,
+    "monthlyFees": "StreetEasy now shows $6,000 as total monthly price including required fees (breakdown not shown)",
     "beds": 1,
     "bedLabel": "1 BR",
     "baths": 1,
@@ -444,18 +698,45 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, 50 days on market, cut to $6,000 on 11/17/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $6,000 (now labeled total monthly price incl. required fees), 51 days on market, last cut 11/17/2026; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/austin-nichols-house/d505" },
-      { "label": "Zillow", "url": "https://www.zillow.com/homedetails/184-Kent-Ave-APT-D505-Brooklyn-NY-11249/300080260_zpid/" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/austin-nichols-house/d505"
+      },
+      {
+        "label": "Zillow",
+        "url": "https://www.zillow.com/homedetails/184-Kent-Ave-APT-D505-Brooklyn-NY-11249/300080260_zpid/"
+      }
     ],
-    "flags": ["$6,000 is StreetEasy 'total monthly price' (includes required fees)", "Condo rental — board approval and fees likely", "Pet policy for this unit not stated"],
-    "concerns": ["Pricier", "Unit sqft not listed"],
+    "flags": [
+      "$6,000 is StreetEasy 'total monthly price' (includes required fees)",
+      "Condo rental — board approval and fees likely",
+      "Pet policy for this unit not stated"
+    ],
+    "concerns": [
+      "Pricier",
+      "Unit sqft not listed"
+    ],
     "fit": "Iconic waterfront warehouse conversion with in-unit laundry and full amenities; pets and condo fees need confirming.",
-    "scores": { "loft": 7, "laundry": 10, "light": 7, "cats": 3, "price": 4, "bedroom": 8, "location": 9, "amenities": 9 },
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 7,
+      "cats": 3,
+      "price": 4,
+      "bedroom": 8,
+      "location": 9,
+      "amenities": 9
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 6000 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 6000
+      }
+    ]
   },
   {
     "id": "b-loft-360-furman-st-445",
@@ -484,19 +765,44 @@
     "buildingType": "Warehouse conversion (full-service condo)",
     "yearBuilt": 1928,
     "availableDate": "2027-01-01",
-    "status": "Available",
+    "status": "In Contract",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, listed 11/21/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows 'In contract 11/28/2026' at $6,350 (listed 11/21/2026); checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/one-brooklyn-bridge-park/445" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/one-brooklyn-bridge-park/445"
+      }
     ],
-    "flags": ["Duplex — bedroom may be a lofted/upper level; confirm full walls and window", "Condo rental — board fees likely", "Pet policy not shown on unit page"],
-    "concerns": ["Pricey", "Hurricane evacuation zone 1"],
+    "flags": [
+      "Duplex — bedroom may be a lofted/upper level; confirm full walls and window",
+      "Condo rental — board fees likely",
+      "Pet policy not shown on unit page"
+    ],
+    "concerns": [
+      "Pricey",
+      "Hurricane evacuation zone 1",
+      "Went into contract 11/28/2026"
+    ],
     "fit": "Duplex loft in a landmark-scale warehouse with in-unit W/D and big amenity package; pricier and bedroom configuration needs checking.",
-    "scores": { "loft": 7, "laundry": 10, "light": 7, "cats": 3, "price": 3, "bedroom": 6, "location": 8, "amenities": 9 },
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 7,
+      "cats": 3,
+      "price": 3,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 9
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 6350 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 6350
+      }
+    ]
   },
   {
     "id": "b-loft-360-furman-st-703",
@@ -527,17 +833,41 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, listed by owner 11/17/2026 ('available as soon as possible after Dec 1'); checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now (owner listing, 'as soon as possible after Dec 1'), $6,000, 12 days on market; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/one-brooklyn-bridge-park/703" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/one-brooklyn-bridge-park/703"
+      }
     ],
-    "flags": ["Layout conflict: StreetEasy header 'Studio', description '1 bed'", "2-year lease to start", "Owner-direct listing — verify identity before paying anything"],
-    "concerns": ["Pricey for 828 sf", "Condo board fees likely"],
+    "flags": [
+      "Layout conflict: StreetEasy header 'Studio', description '1 bed'",
+      "2-year lease to start",
+      "Owner-direct listing — verify identity before paying anything"
+    ],
+    "concerns": [
+      "Pricey for 828 sf",
+      "Condo board fees likely"
+    ],
     "fit": "Pets-OK, no-fee owner listing in a true warehouse conversion with W/D; confirm it is a real 1BR.",
-    "scores": { "loft": 6, "laundry": 10, "light": 6, "cats": 6, "price": 4, "bedroom": 6, "location": 8, "amenities": 9 },
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 4,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 9
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 6000 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 6000
+      }
+    ]
   },
   {
     "id": "b-loft-125-green-st-3e",
@@ -568,19 +898,50 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, price cut to $3,850 on 11/17/2026; Linecity/Corcoran also active; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $3,850 (cut 11/17/2026), 22 days on market; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/127-green-street-brooklyn/3e" },
-      { "label": "Linecity", "url": "https://www.linecity.com/listing/3927715/125-Green-Street-Greenpoint-Brooklyn-NY-Rent" },
-      { "label": "Corcoran", "url": "https://www.corcoran.com/listing/for-rent/125-green-street-3e-brooklyn-ny-11222/24066044/regionId/1" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/127-green-street-brooklyn/3e"
+      },
+      {
+        "label": "Linecity",
+        "url": "https://www.linecity.com/listing/3927715/125-Green-Street-Greenpoint-Brooklyn-NY-Rent"
+      },
+      {
+        "label": "Corcoran",
+        "url": "https://www.corcoran.com/listing/for-rent/125-green-street-3e-brooklyn-ny-11222/24066044/regionId/1"
+      }
     ],
-    "flags": ["Photos are AI-generated renderings of planned renovation — not the actual unit", "Studio / open layout, no bedroom", "Renovation status unclear (was slated for Nov 1)"],
-    "concerns": ["No in-unit laundry", "North-facing", "Through-wall A/C"],
+    "flags": [
+      "Photos are AI-generated renderings of planned renovation — not the actual unit",
+      "Studio / open layout, no bedroom",
+      "Renovation status unclear (was slated for Nov 1)"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "North-facing",
+      "Through-wall A/C"
+    ],
     "fit": "Cheapest genuine loft space found, with utilities included, but it's an open studio and the listing photos are AI renderings.",
-    "scores": { "loft": 6, "laundry": 5, "light": 5, "cats": 6, "price": 9, "bedroom": 3, "location": 7, "amenities": 3 },
+    "scores": {
+      "loft": 6,
+      "laundry": 5,
+      "light": 5,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 3,
+      "location": 7,
+      "amenities": 3
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 3850 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 3850
+      }
+    ]
   },
   {
     "id": "b-loft-163-n-6th-st-b13",
@@ -611,18 +972,45 @@
     "availableDate": "2027-01-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, listed 11/16/2026, open house 11/30; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $6,250 (cut 11/19/2026), 13 days on market, open house Mon 11/30 5-6 PM; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/the-school/b13" },
-      { "label": "Homi video", "url": "https://itshomi.com/v/se-the-school-b13" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/the-school/b13"
+      },
+      {
+        "label": "Homi video",
+        "url": "https://itshomi.com/v/se-the-school-b13"
+      }
     ],
-    "flags": ["Church conversion, not warehouse", "Duplex/mezzanine layouts common — confirm bedroom has walls and a window", "Pet policy from building profile (CityRealty/NYBits), not unit page"],
-    "concerns": ["Pricey", "Unit sqft not listed"],
+    "flags": [
+      "Church conversion, not warehouse",
+      "Duplex/mezzanine layouts common — confirm bedroom has walls and a window",
+      "Pet policy from building profile (CityRealty/NYBits), not unit page"
+    ],
+    "concerns": [
+      "Pricey",
+      "Unit sqft not listed"
+    ],
     "fit": "Highly characterful historic conversion one block from the Bedford L with in-unit laundry; pricier than the warehouse options.",
-    "scores": { "loft": 7, "laundry": 10, "light": 6, "cats": 5, "price": 3, "bedroom": 6, "location": 9, "amenities": 5 },
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 6,
+      "cats": 5,
+      "price": 3,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 5
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 6250 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 6250
+      }
+    ]
   },
   {
     "id": "b-loft-475-kent-ave-306",
@@ -653,17 +1041,430 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, 142 days on market, cut to $7,850 on 11/20/2026; checked 2026-11-28",
+    "statusEvidence": "StreetEasy unit page shows Available now, $7,850 (cut 11/20/2026), 143 days on market; checked 2026-11-29",
     "sources": [
-      { "label": "StreetEasy", "url": "https://streeteasy.com/building/475-kent-williamsburg-lofts/306" },
-      { "label": "Homefinder", "url": "https://homefinder.com/rentals/details/475-Kent-Ave-Apt-306_Brooklyn_NY_11249_M95343-87377" }
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/475-kent-williamsburg-lofts/306"
+      },
+      {
+        "label": "Homefinder",
+        "url": "https://homefinder.com/rentals/details/475-Kent-Ave-Apt-306_Brooklyn_NY_11249_M95343-87377"
+      }
     ],
-    "flags": ["2BR — larger than needed", "Long time on market; price may drop further"],
-    "concerns": ["Expensive", "Hurricane-zone waterfront block"],
+    "flags": [
+      "2BR — larger than needed",
+      "Long time on market; price may drop further"
+    ],
+    "concerns": [
+      "Expensive",
+      "Hurricane-zone waterfront block"
+    ],
     "fit": "Authentic industrial finishes, in-unit laundry and cats allowed, but well above budget for a 2BR; include as a stretch option.",
-    "scores": { "loft": 8, "laundry": 10, "light": 6, "cats": 6, "price": 1, "bedroom": 9, "location": 8, "amenities": 7 },
+    "scores": {
+      "loft": 8,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 1,
+      "bedroom": 9,
+      "location": 8,
+      "amenities": 7
+    },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-28",
-    "priceHistory": [{ "date": "2026-11-28", "rent": 7850 }]
+    "lastChecked": "2026-11-29",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 7850
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "monthlyFees": null,
+    "sqft": null,
+    "verified": true,
+    "status": "Available",
+    "flags": [
+      "Description is the same boilerplate the agent uses for 30 Washington #6E",
+      "Only 3 listing photos; square footage not listed"
+    ],
+    "concerns": [
+      "Agent asks for email-only contact",
+      "Hurricane evacuation zone 1 (DUMBO waterfront)"
+    ],
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-loft-25-washington-st-5l",
+    "title": "DUMBO 1BR loft in 1902 Two Trees warehouse, in-unit W/D",
+    "address": "25 Washington St",
+    "unit": "5L",
+    "neighborhood": "DUMBO",
+    "rent": 4663,
+    "brokerFee": "Unknown (FARE Act notice on listing; agent is Find What's Rare)",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown exposure",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1902 warehouse building (25 Washington, Two Trees) on cobblestone Washington St; listing calls it a 1BR LOFT with king-size bedroom",
+    "buildingType": "Converted warehouse loft building (rental)",
+    "yearBuilt": 1902,
+    "availableDate": "2026-12-15",
+    "statusEvidence": "StreetEasy unit page shows Available 12/15/2026, listed today 11/29/2026, open house Sun 11/29 12-2 PM; checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/25-washington/5l"
+      }
+    ],
+    "fit": "Cheapest genuine DUMBO warehouse loft found so far with in-unit washer/dryer and a pet-friendly building; unit-level loft details need confirming at viewing.",
+    "scores": {
+      "loft": 8,
+      "laundry": 10,
+      "light": 5,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 8,
+      "location": 9,
+      "amenities": 6
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4663
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "monthlyFees": null,
+    "sqft": 695,
+    "verified": true,
+    "status": "Available",
+    "flags": [
+      "Pet policy not stated on listing",
+      "Window AC units (no central air)"
+    ],
+    "concerns": [
+      "Laundry is a common room on the floor, not in-unit",
+      "Listing agent not ID-verified on RentHop"
+    ],
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-loft-350-manhattan-ave-307",
+    "title": "East Williamsburg 1BR in 1910 factory loft, exposed brick and original factory windows",
+    "address": "350 Manhattan Ave",
+    "unit": "307",
+    "neighborhood": "Williamsburg (East Williamsburg, Manhattan Ave & Skillman Ave)",
+    "rent": 4000,
+    "brokerFee": "Unknown (exclusive; not marked no-fee)",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In building",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Oversized original factory windows; exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 six-story factory gutted into 26 lofts; exposed brick and piping, oversized original factory windows, beveled concrete ceilings, wide-plank oak floors",
+    "buildingType": "Converted factory loft building",
+    "yearBuilt": 1910,
+    "availableDate": "2026-12-01",
+    "statusEvidence": "RentHop listing active, posted ~12 hours before check, Dec 1 move-in (MLS RLS20127414, Brick & Mortar LLC); not found on StreetEasy; checked 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/350-manhattan-avenue/307/77482790"
+      }
+    ],
+    "fit": "Lowest-priced genuine factory 1BR found today, with strong original industrial detail near the Lorimer L/G; pet policy must be confirmed before it's a real candidate.",
+    "scores": {
+      "loft": 9,
+      "laundry": 5,
+      "light": 7,
+      "cats": 3,
+      "price": 9,
+      "bedroom": 7,
+      "location": 8,
+      "amenities": 6
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4000
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": 4933,
+    "concession": "2 months free on 18-month lease",
+    "monthlyFees": null,
+    "sqft": null,
+    "verified": true,
+    "status": "Available",
+    "flags": [
+      "Listing says 'loft-like' ceilings; interior is fully renovated, little original detail visible",
+      "2BR (larger than needed)"
+    ],
+    "concerns": [
+      "A former-tenant review on Openigloo alleges pests, noise and some windowless rooms; confirm this unit's bedroom windows",
+      "Far from subway (G about 0.6 mi)"
+    ],
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-loft-10-grand-ave-707",
+    "title": "Clinton Hill 2BR/2BA corner loft in 1935 former factory (Grand Avenue Lofts), in-unit W/D",
+    "address": "10 Grand Ave",
+    "unit": "707",
+    "neighborhood": "Clinton Hill",
+    "rent": 5550,
+    "brokerFee": "Unknown (Compass listing)",
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 2,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Corner unit, oversized windows, views",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1935 former factory renovated 2024 into Grand Avenue Lofts; high ceilings (past listings cite 12 ft), oversized windows",
+    "buildingType": "Converted factory loft building (rental)",
+    "yearBuilt": 1935,
+    "availableDate": "Now",
+    "statusEvidence": "StreetEasy unit page shows Available now, $5,550 base / $4,933 net effective, 19 days on market; checked 2026-11-29. Pet policy from CityRealty/RentHop building records (cats and dogs allowed)",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/10-grand-avenue-brooklyn/707"
+      },
+      {
+        "label": "CityRealty building",
+        "url": "https://www.cityrealty.com/nyc/clinton-hill/grand-avenue-lofts-10-grand-avenue/188058"
+      }
+    ],
+    "fit": "Real former-factory building with in-unit laundry and pets allowed; net effective under $5K for a corner 2BR, but loft character is mostly renovated away.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 7,
+      "cats": 6,
+      "price": 6,
+      "bedroom": 7,
+      "location": 6,
+      "amenities": 5
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 5550
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": 4304,
+    "concession": "1 month free on 12-month lease",
+    "monthlyFees": null,
+    "sqft": null,
+    "verified": true,
+    "status": "Available",
+    "flags": [
+      "Unit label 'G1' may mean ground floor; confirm light and floor level",
+      "2BR (larger than needed)"
+    ],
+    "concerns": [
+      "Laundry in building only",
+      "Listing broker based in Lakewood, NJ"
+    ],
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-loft-70-wyckoff-ave-g1",
+    "title": "Bushwick 2BR loft in 1931 factory building, 18-ft ceilings, steps from L",
+    "address": "70 Wyckoff Ave",
+    "unit": "LOFT G1",
+    "neighborhood": "Bushwick",
+    "rent": 4695,
+    "brokerFee": "Unknown (Urban Choice LLC)",
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1,
+    "laundry": "In building",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Oversized windows, 'sun-drenched', Manhattan skyline views",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "70 Wyckoff Avenue Lofts, 1931 building; listing cites 18-ft ceilings and oversized windows",
+    "buildingType": "Converted industrial loft building (rental)",
+    "yearBuilt": 1931,
+    "availableDate": "Now",
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,695 base / $4,304 net effective, listed 11/25/2026; checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/70-wyckoff-avenue-brooklyn/loft-g1"
+      }
+    ],
+    "fit": "Genuine Bushwick factory loft with big ceilings next to the DeKalb Av L, pets allowed, net effective about $4,300; laundry is in the building and floor level needs checking.",
+    "scores": {
+      "loft": 8,
+      "laundry": 5,
+      "light": 6,
+      "cats": 6,
+      "price": 8,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 5
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 4695
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "monthlyFees": null,
+    "sqft": null,
+    "verified": true,
+    "status": "Available",
+    "flags": [
+      "Listing says 'similar photos being used while renovations are completed', so photos may not show this unit",
+      "Not currently on StreetEasy"
+    ],
+    "concerns": [
+      "Pricey for laundry-in-building",
+      "Unit under renovation"
+    ],
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-loft-337-kent-ave-2e",
+    "title": "South Williamsburg 1BR industrial loft, exposed brick and beams, no fee",
+    "address": "337 Kent Ave",
+    "unit": "2E",
+    "neighborhood": "Williamsburg",
+    "rent": 5999,
+    "brokerFee": "No fee",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "laundry": "In building",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Converted 1900 industrial loft building on Kent Ave; exposed brick throughout, pine plank floors, beams",
+    "buildingType": "Converted industrial loft building (rental)",
+    "yearBuilt": 1900,
+    "availableDate": "Now",
+    "statusEvidence": "RentHop listing active, posted 4 days ago, immediate move-in (Real Street); StreetEasy unit page only shows a 2018 rental; checked 2026-11-29",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/337-kent-avenue/2e/77434429"
+      }
+    ],
+    "fit": "Authentic Kent Ave industrial loft with pets allowed, but $6K with no in-unit laundry and stand-in photos makes it a weaker value.",
+    "scores": {
+      "loft": 8,
+      "laundry": 5,
+      "light": 5,
+      "cats": 6,
+      "price": 4,
+      "bedroom": 7,
+      "location": 8,
+      "amenities": 3
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 5999
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "monthlyFees": null,
+    "sqft": 1515,
+    "verified": true,
+    "status": "Available",
+    "flags": [
+      "2BR, well above budget"
+    ],
+    "concerns": [
+      "Very expensive",
+      "Waterfront flood zone"
+    ],
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-11-29",
+    "id": "b-loft-475-kent-ave-608",
+    "title": "Williamsburg waterfront 2BR/2BA loft in 1911 factory (475 Kent), in-unit W/D",
+    "address": "475 Kent Ave",
+    "unit": "608",
+    "neighborhood": "Williamsburg",
+    "rent": 9500,
+    "brokerFee": "Unknown (management listing, Tenere)",
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 2,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown exposure; waterfront building",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1911 factory building (475 Kent Lofts); exposed ducts and pipes, concrete ceilings and accent walls, wide-plank oak floors",
+    "buildingType": "Converted factory loft building (rental)",
+    "yearBuilt": 1911,
+    "availableDate": "2026-12-01",
+    "statusEvidence": "StreetEasy unit page shows Available 12/1/2026, $9,500, 19 days on market, no price changes; checked 2026-11-29",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/475-kent-williamsburg-lofts/608"
+      }
+    ],
+    "fit": "Genuine full-service factory loft with in-unit laundry and pets allowed, but at $9,500 it is only worth it if budget stretches far.",
+    "scores": {
+      "loft": 8,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 1,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 9
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 9500
+      }
+    ]
   }
 ]
