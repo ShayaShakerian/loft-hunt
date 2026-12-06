@@ -65,6 +65,10 @@ h3 { font-family: Fraunces, Georgia, serif; font-weight: 600; font-size: 19px; m
 .borough-tabs button.active { background: var(--iron); color: #fff; border-color: var(--iron); }
 .list-tabs button.active { background: var(--brick); color: #fff; border-color: var(--brick); }
 .list-tabs .count { opacity: .75; font-weight: 500; margin-left: 6px; }
+.list-tabs .unicorn-tab { border-color: #c9a5e8; background: #f6effc; }
+.list-tabs .unicorn-tab.active { background: linear-gradient(135deg, #7b4fc4, #c2477d); border-color: transparent; color: #fff; }
+.unicorn-rules { border-color: #d9c4ef; background: linear-gradient(180deg, #fbf7ff, var(--paper)); }
+.unicorn-rules p { margin: 0 0 10px; }
 
 .borough-stats { display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); gap: 12px; margin-bottom: 14px; }
 .stat { background: var(--paper); border: 1px solid var(--line); border-radius: 12px; padding: 12px 16px; }

@@ -69,7 +69,8 @@
           "date": "2026-11-28",
           "rent": 11000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-146-reade-st-2",
@@ -140,7 +141,8 @@
           "date": "2026-11-28",
           "rent": 9000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-666-greenwich-st-ph19",
@@ -211,7 +213,8 @@
           "date": "2026-11-28",
           "rent": 14250
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-666-greenwich-st-739",
@@ -281,7 +284,8 @@
           "date": "2026-11-28",
           "rent": 9425
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-666-greenwich-st-408",
@@ -352,7 +356,8 @@
           "date": "2026-11-28",
           "rent": 8350
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-666-greenwich-st-538",
@@ -425,7 +430,8 @@
           "date": "2026-11-28",
           "rent": 7895
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-354-broome-st-3c",
@@ -499,7 +505,8 @@
           "date": "2026-12-06",
           "rent": 8850
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-40-e-12th-st-5b",
@@ -570,7 +577,8 @@
           "date": "2026-11-28",
           "rent": 3950
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-73-worth-st-5d",
@@ -638,7 +646,8 @@
           "date": "2026-11-28",
           "rent": 18000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-21-w-19th-st-fl3",
@@ -703,7 +712,8 @@
           "date": "2026-11-28",
           "rent": 10500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-132-w-22nd-st-9",
@@ -772,7 +782,8 @@
           "date": "2026-11-28",
           "rent": 15000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-457-broome-st-7",
@@ -840,7 +851,8 @@
           "date": "2026-11-28",
           "rent": 28000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-112-prince-st-3",
@@ -910,7 +922,8 @@
           "date": "2026-11-28",
           "rent": 19500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-100-w-15th-st-1a",
@@ -981,7 +994,8 @@
           "date": "2026-11-28",
           "rent": 7250
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-236-w-26th-st-10se",
@@ -1048,7 +1062,8 @@
           "date": "2026-11-28",
           "rent": 9995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-140-w-22nd-st-3d",
@@ -1117,7 +1132,8 @@
           "date": "2026-11-28",
           "rent": 7250
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-275-broome-st-3b",
@@ -1181,7 +1197,8 @@
           "date": "2026-11-28",
           "rent": 3495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-225-e-14th-st-d3",
@@ -1245,7 +1262,8 @@
           "date": "2026-11-28",
           "rent": 3875
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-515-e-12th-st-3",
@@ -1310,7 +1328,8 @@
           "date": "2026-11-28",
           "rent": 3995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-438-e-13th-st-4a",
@@ -1374,7 +1393,8 @@
           "date": "2026-11-28",
           "rent": 4095
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-188-6th-ave-4rn",
@@ -1438,7 +1458,8 @@
           "date": "2026-11-28",
           "rent": 4400
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-161-prince-st-11",
@@ -1503,7 +1524,8 @@
           "date": "2026-11-28",
           "rent": 4495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-195-stanton-st-a4",
@@ -1566,7 +1588,8 @@
           "date": "2026-11-28",
           "rent": 4495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-62-avenue-b-5b",
@@ -1630,7 +1653,8 @@
           "date": "2026-11-28",
           "rent": 4800
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-57-thompson-st-1br",
@@ -1694,7 +1718,8 @@
           "date": "2026-11-28",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-west-14th-st-corcoran-23851709",
@@ -1762,7 +1787,8 @@
           "date": "2026-11-28",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-248-mott-st-8",
@@ -1827,7 +1853,8 @@
           "date": "2026-11-28",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-252-mott-st-14",
@@ -1890,7 +1917,8 @@
           "date": "2026-11-28",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-52-barrow-st-2w",
@@ -1953,7 +1981,8 @@
           "date": "2026-11-28",
           "rent": 5295
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-101-charles-st-1fw",
@@ -2015,7 +2044,8 @@
           "date": "2026-11-28",
           "rent": 5450
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-52-barrow-st-rw1",
@@ -2079,7 +2109,8 @@
           "date": "2026-11-28",
           "rent": 5495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-47-jane-st-3b",
@@ -2142,7 +2173,8 @@
           "date": "2026-11-28",
           "rent": 5495
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "id": "m-apt-535-hudson-st-3",
@@ -2205,7 +2237,8 @@
           "date": "2026-11-28",
           "rent": 5500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-560-hudson-st-3",
@@ -2270,7 +2303,8 @@
           "date": "2026-11-28",
           "rent": 5995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-566-hudson-st-5",
@@ -2334,7 +2368,8 @@
           "date": "2026-11-28",
           "rent": 5995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-68-greenwich-ave-1",
@@ -2398,7 +2433,8 @@
           "date": "2026-11-28",
           "rent": 6500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-30-washington-st-6e",
@@ -2466,7 +2502,8 @@
           "date": "2026-11-28",
           "rent": 4895
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-30-washington-st-4q",
@@ -2530,7 +2567,8 @@
           "date": "2026-11-28",
           "rent": 5750
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-239-banker-st-1e",
@@ -2599,7 +2637,8 @@
           "date": "2026-11-28",
           "rent": 5400
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-239-banker-st-3j",
@@ -2671,7 +2710,8 @@
           "date": "2026-11-28",
           "rent": 4500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-239-banker-st-1i",
@@ -2737,7 +2777,8 @@
           "date": "2026-11-28",
           "rent": 4450
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-275-park-ave-2o",
@@ -2802,7 +2843,8 @@
           "date": "2026-11-28",
           "rent": 5295
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-275-park-ave-5f",
@@ -2866,7 +2908,8 @@
           "date": "2026-11-28",
           "rent": 6050
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-65-s-11th-st-2f",
@@ -2931,7 +2974,8 @@
           "date": "2026-11-28",
           "rent": 3900
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-93-underhill-ave-2e",
@@ -3000,7 +3044,8 @@
           "date": "2026-11-28",
           "rent": 4800
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-99-gold-st-3c",
@@ -3075,7 +3120,8 @@
           "date": "2026-12-06",
           "rent": 5800
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-184-kent-ave-d505",
@@ -3145,7 +3191,8 @@
           "date": "2026-11-28",
           "rent": 6000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-360-furman-st-445",
@@ -3211,7 +3258,8 @@
           "date": "2026-11-28",
           "rent": 6350
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-360-furman-st-703",
@@ -3277,7 +3325,8 @@
           "date": "2026-11-28",
           "rent": 6000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-125-green-st-3e",
@@ -3351,7 +3400,8 @@
           "date": "2026-11-28",
           "rent": 3850
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-163-n-6th-st-b13",
@@ -3425,7 +3475,8 @@
           "date": "2026-12-06",
           "rent": 6000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-loft-475-kent-ave-306",
@@ -3493,7 +3544,8 @@
           "date": "2026-11-28",
           "rent": 7850
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-1571-broadway-8",
@@ -3558,7 +3610,8 @@
           "date": "2026-11-28",
           "rent": 3000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-503-4th-ave-1",
@@ -3622,7 +3675,8 @@
           "date": "2026-11-28",
           "rent": 3300
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-117-nelson-st-2",
@@ -3689,7 +3743,8 @@
           "date": "2026-11-28",
           "rent": 3050
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-74-st-marks-pl-2",
@@ -3753,7 +3808,8 @@
           "date": "2026-11-28",
           "rent": 4150
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-93-2nd-pl-1a",
@@ -3821,7 +3877,8 @@
           "date": "2026-11-28",
           "rent": 3950
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-630-grand-st-6c",
@@ -3884,7 +3941,8 @@
           "date": "2026-11-28",
           "rent": 4000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-440-pacific-st",
@@ -3948,7 +4006,8 @@
           "date": "2026-11-28",
           "rent": 4200
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-141-amity-st-1",
@@ -4011,7 +4070,8 @@
           "date": "2026-11-28",
           "rent": 4200
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-columbia-heights-8a",
@@ -4079,7 +4139,8 @@
           "date": "2026-12-06",
           "rent": 4800
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-20-rockwell-pl-1406",
@@ -4142,7 +4203,9 @@
           "date": "2026-11-28",
           "rent": 4400
         }
-      ]
+      ],
+      "renovated": "Yes",
+      "unicornBlocker": "In-unit washer/dryer not confirmed (listing says 'laundry options')"
     },
     {
       "id": "b-apt-president-st-740",
@@ -4205,7 +4268,8 @@
           "date": "2026-11-28",
           "rent": 4400
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-8th-ave-park-slope-8230",
@@ -4269,7 +4333,8 @@
           "date": "2026-11-28",
           "rent": 4745
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-223-n-8th-st-s-2e",
@@ -4332,7 +4397,9 @@
           "date": "2026-11-28",
           "rent": 4883
         }
-      ]
+      ],
+      "renovated": "Unknown",
+      "unicornBlocker": "Building details conflict across sources; renovation unconfirmed"
     },
     {
       "id": "b-apt-595-dean-st-434",
@@ -4400,7 +4467,8 @@
           "date": "2026-12-06",
           "rent": 5221
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-180-ashland-pl-ph3",
@@ -4461,7 +4529,8 @@
           "date": "2026-11-28",
           "rent": 5575
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "id": "b-apt-229-wythe-ave-202",
@@ -4524,7 +4593,8 @@
           "date": "2026-11-28",
           "rent": 5800
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-223-van-brunt-st-1r",
@@ -4588,7 +4658,8 @@
           "date": "2026-11-28",
           "rent": 2600
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "b-apt-pineapple-st-5r",
@@ -4652,7 +4723,8 @@
           "date": "2026-11-28",
           "rent": 4350
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -4720,7 +4792,8 @@
           "date": "2026-11-29",
           "rent": 5500
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "manhattan-loft",
@@ -4784,7 +4857,8 @@
           "date": "2026-11-29",
           "rent": 8200
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -4853,7 +4927,8 @@
           "date": "2026-11-29",
           "rent": 8250
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -4922,7 +4997,8 @@
           "date": "2026-11-29",
           "rent": 9995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -4988,7 +5064,8 @@
           "date": "2026-11-29",
           "rent": 4000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -5054,7 +5131,8 @@
           "date": "2026-11-29",
           "rent": 3950
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -5124,7 +5202,8 @@
           "date": "2026-11-29",
           "rent": 8900
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -5189,7 +5268,8 @@
           "date": "2026-11-29",
           "rent": 15500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "manhattan-loft",
@@ -5254,7 +5334,8 @@
           "date": "2026-11-29",
           "rent": 12950
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-46-e-1st-st-2-1",
@@ -5319,7 +5400,8 @@
           "date": "2026-11-29",
           "rent": 3495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-195-e-4th-st-15",
@@ -5383,7 +5465,8 @@
           "date": "2026-11-29",
           "rent": 3700
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-413-e-9th-st-b5",
@@ -5449,7 +5532,8 @@
           "date": "2026-11-29",
           "rent": 3695
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-249-broome-st-10",
@@ -5519,7 +5603,8 @@
           "date": "2026-11-29",
           "rent": 3950
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "id": "m-apt-110-9th-ave-3z",
@@ -5583,7 +5668,8 @@
           "date": "2026-11-29",
           "rent": 4000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-322-w-14th-st-4a",
@@ -5648,7 +5734,8 @@
           "date": "2026-11-29",
           "rent": 4400
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-226-w-4th-st-3",
@@ -5714,7 +5801,8 @@
           "date": "2026-11-29",
           "rent": 4300
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-126-macdougal-st-1d",
@@ -5784,7 +5872,8 @@
           "date": "2026-12-06",
           "rent": 4480
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-75-thompson-st-3",
@@ -5848,7 +5937,8 @@
           "date": "2026-11-29",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-57-thompson-st-2a",
@@ -5911,7 +6001,8 @@
           "date": "2026-11-29",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-324-w-14th-st-2d",
@@ -5975,7 +6066,8 @@
           "date": "2026-11-29",
           "rent": 5000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-135-w-24th-st-1a",
@@ -6038,7 +6130,8 @@
           "date": "2026-11-29",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-448-w-19th-st-1d",
@@ -6102,7 +6195,8 @@
           "date": "2026-11-29",
           "rent": 5195
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -6167,7 +6261,8 @@
           "date": "2026-11-29",
           "rent": 4663
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -6232,7 +6327,8 @@
           "date": "2026-11-29",
           "rent": 4000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -6300,7 +6396,9 @@
           "date": "2026-11-29",
           "rent": 5550
         }
-      ]
+      ],
+      "renovated": "Yes",
+      "unicornBlocker": "Former-tenant review alleges pests and windowless rooms; 2BR"
     },
     {
       "list": "brooklyn-loft",
@@ -6364,7 +6462,8 @@
           "date": "2026-11-29",
           "rent": 4695
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -6433,7 +6532,8 @@
           "date": "2026-12-06",
           "rent": 5750
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -6496,7 +6596,8 @@
           "date": "2026-11-29",
           "rent": 9500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -6560,7 +6661,8 @@
           "date": "2026-11-29",
           "rent": 3950
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -6626,7 +6728,8 @@
           "date": "2026-11-29",
           "rent": 3600
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -6691,7 +6794,8 @@
           "date": "2026-11-29",
           "rent": 4500
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -6757,7 +6861,8 @@
           "date": "2026-11-29",
           "rent": 4215
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -6822,7 +6927,8 @@
           "date": "2026-11-29",
           "rent": 4195
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -6887,7 +6993,8 @@
           "date": "2026-11-29",
           "rent": 4450
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -6949,7 +7056,8 @@
           "date": "2026-11-29",
           "rent": 4500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -7015,7 +7123,8 @@
           "date": "2026-11-29",
           "rent": 5510
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "id": "m-loft-143-w-21st-st-5",
@@ -7080,7 +7189,8 @@
           "date": "2026-12-06",
           "rent": 6650
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-43-e-30th-st-9b",
@@ -7148,7 +7258,8 @@
           "date": "2026-12-06",
           "rent": 7250
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-420-w-25th-st-2d",
@@ -7212,7 +7323,8 @@
           "date": "2026-12-06",
           "rent": 9495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-252-seventh-ave-8v",
@@ -7276,7 +7388,8 @@
           "date": "2026-12-06",
           "rent": 10500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-640-broadway-7b",
@@ -7339,7 +7452,8 @@
           "date": "2026-12-06",
           "rent": 11000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-52-bond-st-garden",
@@ -7404,7 +7518,8 @@
           "date": "2026-12-06",
           "rent": 11995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-296-elizabeth-st-5r",
@@ -7470,7 +7585,8 @@
           "date": "2026-12-06",
           "rent": 5500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-108-wooster-st-2b",
@@ -7539,7 +7655,8 @@
           "date": "2026-12-06",
           "rent": 9000
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-loft-110-w-32nd-st-7k",
@@ -7604,7 +7721,8 @@
           "date": "2026-12-06",
           "rent": 4500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-543-e-5th-st-2",
@@ -7669,7 +7787,8 @@
           "date": "2026-12-06",
           "rent": 3300
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-438-e-13th-st-apta4",
@@ -7733,7 +7852,8 @@
           "date": "2026-12-06",
           "rent": 3995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-751-e-6th-st-5b",
@@ -7796,7 +7916,8 @@
           "date": "2026-12-06",
           "rent": 4350
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-132-eldridge-st-5a",
@@ -7861,7 +7982,8 @@
           "date": "2026-12-06",
           "rent": 4495
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "id": "m-apt-251-e-2nd-st-8b",
@@ -7930,7 +8052,8 @@
           "date": "2026-12-06",
           "rent": 5595
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "id": "m-apt-35-essex-st-7b",
@@ -7997,7 +8120,8 @@
           "date": "2026-12-06",
           "rent": 4200
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-223-w-16th-st-2v",
@@ -8061,7 +8185,8 @@
           "date": "2026-12-06",
           "rent": 4325
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-253-w-15th-st-28",
@@ -8124,7 +8249,8 @@
           "date": "2026-12-06",
           "rent": 4495
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-43-w-16th-st-10a",
@@ -8186,7 +8312,8 @@
           "date": "2026-12-06",
           "rent": 4700
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-246-mott-st-8",
@@ -8250,7 +8377,8 @@
           "date": "2026-12-06",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-250-mott-st-8",
@@ -8313,7 +8441,8 @@
           "date": "2026-12-06",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-252-mott-st-15",
@@ -8377,7 +8506,8 @@
           "date": "2026-12-06",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-252-mott-st-12",
@@ -8440,7 +8570,8 @@
           "date": "2026-12-06",
           "rent": 4995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "id": "m-apt-7-platt-st-19b",
@@ -8503,7 +8634,8 @@
           "date": "2026-12-06",
           "rent": 4661
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8570,7 +8702,8 @@
           "date": "2026-12-06",
           "rent": 5350
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8634,7 +8767,8 @@
           "date": "2026-12-06",
           "rent": 6500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8703,7 +8837,8 @@
           "date": "2026-12-06",
           "rent": 7500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8772,7 +8907,8 @@
           "date": "2026-12-06",
           "rent": 6600
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8838,7 +8974,8 @@
           "date": "2026-12-06",
           "rent": 4700
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8903,7 +9040,8 @@
           "date": "2026-12-06",
           "rent": 8500
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-loft",
@@ -8968,7 +9106,8 @@
           "date": "2026-12-06",
           "rent": 4300
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9033,7 +9172,8 @@
           "date": "2026-12-06",
           "rent": 3421
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9098,7 +9238,8 @@
           "date": "2026-12-06",
           "rent": 3850
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -9162,7 +9303,8 @@
           "date": "2026-12-06",
           "rent": 3850
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -9226,7 +9368,8 @@
           "date": "2026-12-06",
           "rent": 2870
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9289,7 +9432,8 @@
           "date": "2026-12-06",
           "rent": 3819
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9350,7 +9494,8 @@
           "date": "2026-12-06",
           "rent": 3995
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -9412,7 +9557,8 @@
           "date": "2026-12-06",
           "rent": 3995
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9476,7 +9622,8 @@
           "date": "2026-12-06",
           "rent": 3800
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9539,7 +9686,8 @@
           "date": "2026-12-06",
           "rent": 4750
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -9600,7 +9748,8 @@
           "date": "2026-12-06",
           "rent": 4475
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9664,7 +9813,8 @@
           "date": "2026-12-06",
           "rent": 4850
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -9728,7 +9878,8 @@
           "date": "2026-12-06",
           "rent": 4900
         }
-      ]
+      ],
+      "renovated": "Unknown"
     },
     {
       "list": "brooklyn-apartment",
@@ -9789,7 +9940,8 @@
           "date": "2026-12-06",
           "rent": 5195
         }
-      ]
+      ],
+      "renovated": "Yes"
     },
     {
       "list": "brooklyn-apartment",
@@ -9853,7 +10005,9 @@
           "date": "2026-12-06",
           "rent": 4800
         }
-      ]
+      ],
+      "renovated": "Yes",
+      "unicornBlocker": "Layout unclear — header says 1BR, description says 2BR"
     }
   ],
   "searchDate": "2026-12-06",

@@ -50,7 +50,14 @@
   const needsPetCheck = (l) => l.threeCats !== "Explicitly allowed";
   const needsWindowCheck = (l) => l.bedroomWindow !== "Yes" || (l.flags || []).some((f) => /flex|window|legal|alcove|sleep/i.test(f));
   const statusBadge = (s) => `<span class="badge ${STATUS_CLASS[s] || "s-unverified"}">${esc(s || "Status Unverified")}</span>`;
-  const listLabel = (b, c) => `${b} ${c === "loft" ? "Lofts" : "Apartments"}`;
+  const MAX_RENT = 6000;
+  const TAB_NAMES = { loft: "Lofts", apartment: "Apartments", unicorn: "🦄 Unicorns", premium: "Above $6K" };
+  const listLabel = (b, c) => `${b} ${TAB_NAMES[c] || "Apartments"}`;
+  const isStudio = (l) => (Number(l.beds) || 0) < 1 || /studio/i.test(l.bedLabel || "");
+  const isPremium = (l) => Number(l.rent) > MAX_RENT;
+  const passesHard = (l) => ACTIVE.has(l.status) && !isStudio(l) && l.rent && !isPremium(l) && l.laundry === "In-unit" && (Number(l.scores?.light) || 0) >= 7;
+  const isUnicorn = (l) => passesHard(l) && l.renovated === "Yes" && !l.unicornBlocker;
+  const nearMissReason = (l) => l.unicornBlocker || (l.renovated !== "Yes" ? "Renovation not confirmed in the listing" : "");
 
   const laundryChip = (v) => {
     const cls = v === "In-unit" ? "good" : v === "In building" ? "warn" : v === "None" ? "bad" : "";
@@ -67,7 +74,13 @@
     return h;
   };
 
-  const inScope = (b, c) => inv.listings.filter((l) => l.borough === b && (!c || l.category === c));
+  const inScope = (b, c) => inv.listings.filter((l) => {
+    if (l.borough !== b || isStudio(l)) return false;
+    if (!c) return true;
+    if (c === "premium") return isPremium(l);
+    if (c === "unicorn") return isUnicorn(l);
+    return l.category === c && !isPremium(l);
+  });
 
   // ---------- Header / summary ----------
   function renderMeta() {
@@ -88,6 +101,7 @@
         const ls = inScope(b, c).filter((l) => ACTIVE.has(l.status));
         return `${ls.length} ${c === "loft" ? "lofts" : "apartments"} (${ls.filter((l) => l.status === "Available").length} verified)`;
       });
+      parts.push(`<b>${inScope(b, "unicorn").length} 🦄 unicorns</b>`, `${inScope(b, "premium").filter((l) => ACTIVE.has(l.status)).length} above $6K`);
       return `<b>${b}:</b> ${parts.join(", ")}`;
     };
     $("#summary").innerHTML = `
@@ -109,11 +123,12 @@
       [ls.filter((l) => l.status === "Status Unverified").length, "Needs reverification"],
       [ls.filter((l) => ARCHIVED.has(l.status)).length, "Archived"],
       [ls.filter((l) => saved.has(l.id)).length, "♥ Saved"],
+      [inScope(state.borough, "unicorn").length, "🦄 Unicorns"],
     ];
     $("#boroughStats").innerHTML = stats.map(([n, l]) => `<div class="stat"><div class="n">${n}</div><div class="l">${esc(l)}</div></div>`).join("");
     document.querySelectorAll("#listTabs button").forEach((b) => {
       const n = inScope(state.borough, b.dataset.category).filter((l) => ACTIVE.has(l.status)).length;
-      b.innerHTML = `${b.dataset.category === "loft" ? "Lofts" : "Apartments"}<span class="count">${n}</span>`;
+      b.innerHTML = `${TAB_NAMES[b.dataset.category]}<span class="count">${n}</span>`;
     });
   }
 
@@ -132,14 +147,18 @@
     </article>`;
   }
 
-  function newCard(l, rank, total) {
+  function newCard(l, rank, total, tag = "New") {
     const s = score(l), sc = l.scores || {};
     const verdict = s >= 75 ? "Strong match" : s >= 55 ? "Good match" : "Weaker match";
+    const name = `${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""}`;
+    const title = tag === "New"
+      ? `<a href="#row-${esc(l.id)}" data-open="${esc(l.id)}">${name}</a>`
+      : link((l.sources || [])[0]?.url, `${l.address}${l.unit ? " #" + l.unit : ""}`);
     return `<article class="newcard">
       <div class="newcard-score ${scoreClass(s)}"><div class="big">${s}</div><div class="of">/100</div><div class="verdict">${verdict}</div></div>
       <div class="newcard-body">
-        <div class="pick-top"><span class="rank">New · ranks #${rank} of ${total} current</span>${heart(l)}</div>
-        <h3><a href="#row-${esc(l.id)}" data-open="${esc(l.id)}">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""}</a></h3>
+        <div class="pick-top"><span class="rank">${esc(tag)} · ranks #${rank} of ${total}</span>${heart(l)}</div>
+        <h3>${title}</h3>
         <div class="addr">${esc(l.neighborhood)} · ${esc(l.bedLabel || "?")}${l.sqft ? " · " + esc(l.sqft) + " ft²" : ""}</div>
         <div class="price">${priceBlock(l)}</div>
         <div class="chips">${statusBadge(l.status)} ${laundryChip(l.laundry)} ${catChip(l)}</div>
@@ -237,7 +256,7 @@
       return `<tr class="row ${isNew(l) ? "is-new" : ""}" id="row-${esc(l.id)}" data-id="${esc(l.id)}">
         <td>${heart(l)}</td>
         <td><span class="score ${scoreClass(s)}">${s}</span></td>
-        <td><div class="t">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""} ${isNew(l) ? '<span class="chip good">New</span>' : ""}</div><div class="a">${esc(l.title)}</div></td>
+        <td><div class="t">${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""} ${isNew(l) ? '<span class="chip good">New</span>' : ""}</div><div class="a">${state.category === "premium" ? (l.category === "loft" ? "Loft · " : "Apartment · ") : ""}${esc(l.title)}</div></td>
         <td>${esc(l.neighborhood)}</td>
         <td class="num">${rent}</td>
         <td>${esc(l.bedLabel)}${l.sqft ? `<div class="a">${esc(l.sqft)} ft²</div>` : ""}${(l.flags || []).length ? `<div class="a">⚑ ${l.flags.length} flag${l.flags.length > 1 ? "s" : ""}</div>` : ""}</td>
@@ -263,7 +282,43 @@
     }).join("")}</tbody></table></div>`;
   }
 
+  function renderUnicorns() {
+    const b = state.borough;
+    const pool = inv.listings.filter((l) => l.borough === b && passesHard(l));
+    const unicorns = pool.filter(isUnicorn).sort((x, y) => score(y) - score(x));
+    const near = pool.filter((l) => !isUnicorn(l)).sort((x, y) => score(y) - score(x));
+    const group = (c, title) => {
+      const ls = unicorns.filter((l) => l.category === c);
+      return `<div class="section-head"><h2>${esc(title)} <span class="count-pill">${ls.length}</span></h2><span class="sub">highest score first</span></div>
+        ${ls.length ? `<div class="newcards">${ls.map((l, i) => newCard(l, i + 1, ls.length, "🦄 Unicorn")).join("")}</div>`
+          : `<div class="card empty-state">No ${esc(title.toLowerCase())} pass every rule right now.</div>`}`;
+    };
+    $("#listView").innerHTML = `
+      <div class="card unicorn-rules">
+        <h2>🦄 ${esc(b)} Unicorn Shortlist <span class="count-pill">${unicorns.length}</span></h2>
+        <p>Only current listings that pass <b>every</b> rule:</p>
+        <div class="chips">
+          <span class="chip good">1 bedroom or more — no studios</span>
+          <span class="chip good">Base rent ≤ $6,000</span>
+          <span class="chip good">Washer/dryer in the unit</span>
+          <span class="chip good">Bright — light score 7+/10</span>
+          <span class="chip good">Renovated or new finishes</span>
+          <span class="chip good">Good, safe neighborhood</span>
+          <span class="chip good">Pet-friendly</span>
+        </div>
+        <p class="muted" style="margin-top:10px">Three-cat approval is still never explicit, so confirm with the broker before applying.</p>
+      </div>
+      ${group("loft", `${b} unicorn lofts`)}
+      ${group("apartment", `${b} unicorn apartments`)}
+      ${miniTable("Almost unicorns", `${b} · pass the hard rules but miss one check`, near, [
+        ["", heart], ["Score", (l) => `<span class="score ${scoreClass(score(l))}">${score(l)}</span>`], ["Listing", (l) => `${esc(l.address)}${l.unit ? " #" + esc(l.unit) : ""}<div class="a">${esc(l.neighborhood)} · ${l.category === "loft" ? "Loft" : "Apartment"}</div>`],
+        ["Rent", (l) => money(l.rent)], ["What's missing", (l) => esc(nearMissReason(l))], ["Link", (l) => (l.sources || []).slice(0, 1).map((x) => link(x.url, "View ↗")).join("")],
+      ])}
+    `;
+  }
+
   function renderList() {
+    if (state.category === "unicorn") return renderUnicorns();
     const { borough: b, category: c } = state;
     const label = listLabel(b, c);
     const all = inScope(b, c);
@@ -348,7 +403,8 @@
       persistSaved();
       const l = inv.listings.find((x) => x.id === id);
       document.querySelectorAll(`[data-heart="${CSS.escape(id)}"]`).forEach((btn) => { btn.outerHTML = heart(l); });
-      $("#savedHost").innerHTML = savedHtml();
+      const host = document.getElementById("savedHost");
+      if (host) host.innerHTML = savedHtml();
       if (state.saved === "saved") refreshTable();
       renderBoroughStats();
       return;
@@ -379,7 +435,7 @@
 
   function setHash() { history.replaceState(null, "", `#${state.borough.toLowerCase()}-${state.category}`); }
   function readHash() {
-    const m = location.hash.match(/^#(manhattan|brooklyn)-(loft|apartment)$/);
+    const m = location.hash.match(/^#(manhattan|brooklyn)-(loft|apartment|unicorn|premium)$/);
     if (m) { state.borough = m[1] === "manhattan" ? "Manhattan" : "Brooklyn"; state.category = m[2]; }
   }
   function syncTabs() {

@@ -27,6 +27,16 @@ The public site (`index.html`) renders everything from `data/inventory.json`.
 - **Budget:** flexible. Lowest-priced strong matches first. Do not exclude just for being above $4,500–$5,500.
 - **Lofts list:** real loft character only (exposed brick, original wood/concrete floors, cast-iron columns, high ceilings, oversized windows, warehouse conversion). Misleading "loft-style" listings go in the apartment list (or are flagged) — never in the loft list.
 
+### Site rules (applied automatically by `app.js`)
+- **Studios are hidden everywhere.** Keep collecting them only if unusually strong; they won't be shown.
+- **Rent above $6,000 base** moves to the separate "Above $6K" tab; Lofts/Apartments tabs only show ≤ $6,000.
+- **🦄 Unicorn shortlist** = Available/Unverified, 1BR+, base rent ≤ $6,000, in-unit W/D, `scores.light` ≥ 7,
+  `renovated: "Yes"`, and no `unicornBlocker`. For every listing that meets the hard rules, set:
+  - `renovated`: `"Yes"` (renovated or new-construction finishes stated), `"No"`, or `"Unknown"`.
+  - `unicornBlocker`: a short reason string if it should NOT be a unicorn despite passing (e.g. unsafe/remote block,
+    pest reports, W/D or layout unconfirmed, conflicting data). Omit when there is no blocker.
+  Neighborhood must be good and safe — use `unicornBlocker` for any block you would not recommend.
+
 ### Sources
 StreetEasy, Apartments.com, Zillow, RentHop, Compass, Corcoran, Brown Harris Stevens, Douglas Elliman, building leasing sites, other reputable sources.
 Prefer direct listing pages / building leasing sites over aggregator duplicates.
@@ -82,6 +92,7 @@ Do this separately for each of the four lists. Never hand-edit `data/inventory.j
   "light": "South-facing, 3 oversized windows",
   "bedroomWindow": "Yes",
   "loftEvidence": "Cast-iron building (1880), 12' ceilings, exposed brick",
+  "renovated": "Yes",
   "buildingType": "Cast-iron loft building",
   "yearBuilt": 1880,
   "availableDate": "2026-12-15",
