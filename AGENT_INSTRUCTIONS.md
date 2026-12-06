@@ -27,6 +27,29 @@ The public site (`index.html`) renders everything from `data/inventory.json`.
 - **Budget:** flexible. Lowest-priced strong matches first. Do not exclude just for being above $4,500–$5,500.
 - **Lofts list:** real loft character only (exposed brick, original wood/concrete floors, cast-iron columns, high ceilings, oversized windows, warehouse conversion). Misleading "loft-style" listings go in the apartment list (or are flagged) — never in the loft list.
 
+### Exclusions
+- **No furnished listings.** Skip furnished-only units when searching; when reverifying, set an existing furnished-only
+  listing to `"Delisted"` with `statusEvidence` "Removed — furnished". (Furnished-optional units are OK; flag them.)
+
+### ⭐ Watchlist buildings — check EVERY run, report anything available
+Search each building directly (StreetEasy building page, building leasing site, brokers) every run. Report every
+available **1BR or 2BR** unit (1BR only where noted), even if it breaks other filters (price, laundry, etc.) — never
+exclude a watchlist hit; flag its shortcomings instead. Set `"watchBuilding": "<building name>"` on the listing, add
+`"⭐ Watchlist building"` to `flags`, and lead the summary with a **WATCHLIST ALERT** line naming each hit
+(or "No watchlist units available today").
+
+| Building | Borough | Units to report | Priority |
+|---|---|---|---|
+| 611 West 56th Street | Manhattan | 1BR | 🚨 Flag immediately |
+| 529 West 42nd Street | Manhattan | 1BR or 2BR | 🚨 Flag immediately |
+| 150 Nassau Street (American Tract Society Building) | Manhattan | 1BR | Watch |
+| 111 Fourth Avenue (International Tailoring Company Building) | Manhattan | 1BR or 2BR | Watch |
+| 215 Bowery | Manhattan | 1BR or 2BR | Watch |
+| The Houston — 280 East Houston Street, NY 10009 | Manhattan | 1BR or 2BR | Watch |
+| 448 West 37th Street (Glass Farmhouse) | Manhattan | 1BR or 2BR | Watch |
+
+These buildings are outside the usual neighborhood list in some cases (Hell's Kitchen / Hudson Yards) — include them anyway.
+
 ### Site rules (applied automatically by `app.js`)
 - **Studios are hidden everywhere.** Keep collecting them only if unusually strong; they won't be shown.
 - **Rent above $6,000 base** moves to the separate "Above $6K" tab; Lofts/Apartments tabs only show ≤ $6,000.
