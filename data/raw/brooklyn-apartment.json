@@ -28,7 +28,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $3,000 ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $3,000 ('Posted 3 days ago, Immediate Move-In', no fee, in-unit W/D, cats & dogs allowed), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -56,7 +56,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -93,7 +93,7 @@
     "availableDate": null,
     "status": "Rented",
     "verified": true,
-    "statusEvidence": "RentHop listing page now shows 'LEASED / EXPIRED' (was $3,300), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing still shows 'LEASED / EXPIRED' (last ask $3,300), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -120,7 +120,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -157,7 +157,7 @@
     "availableDate": "2026-11-03",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $3,050 ('Posted 10 hours ago, Immediate Move-In'; RLS data updated 7 hours ago), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $3,050 ('Posted 20 hours ago, Immediate Move-In'); Brownstone Real Estate page also live at $3,050 no fee, pet policy 'Case By Case'; fetched 2026-12-06",
     "sources": [
       {
         "label": "Brownstone Real Estate",
@@ -187,7 +187,7 @@
       "amenities": 2
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -224,7 +224,7 @@
     "availableDate": "2026-11-30",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $3,900 net ('Posted 1 day ago, Nov 30 Move-In'; agent states gross $4,150, 1 month free on 18-month lease), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active, headline $3,900 net; text says 'Gross $4150, 1 months free, 18 month lease' ('Posted 3 days ago'), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -251,7 +251,7 @@
       "amenities": 8
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -286,9 +286,9 @@
     "buildingType": "4-unit brownstone",
     "yearBuilt": 1900,
     "availableDate": "2026-09-01",
-    "status": "Available",
-    "verified": true,
-    "statusEvidence": "Brownstone Real Estate listing page still live at $3,950, no fee, pet policy 'Case By Case', fetched 2026-11-29",
+    "status": "Status Unverified",
+    "verified": false,
+    "statusEvidence": "Mixed signals on 2026-12-06: Brownstone Real Estate page still live at $3,950 no fee and Apartment List (updated 2026-12-06) shows 1 unit available at $3,950, but the Coldwell Banker MLS page (RLS20109437) now returns 'Property Not Found' and a RealtyMX syndication 404s. Listed since Aug with Sept 1 availability — confirm with Brownstone (Angela Aiello) before visiting",
     "sources": [
       {
         "label": "Brownstone Real Estate",
@@ -319,7 +319,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -354,9 +354,9 @@
     "buildingType": "New-construction elevator building (gym, roof terrace)",
     "yearBuilt": null,
     "availableDate": "2026-12-01",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $4,000 ('Posted 15 hours ago'; description says available Dec 1), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing now shows 'LEASED / EXPIRED' (was $4,000 Available on 2026-11-29), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -382,7 +382,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -419,7 +419,7 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "realestate.com.au (MLS feed, Compass) shows 'Listing Status Active' at $4,200, last updated 29 Nov 2026; description says available Dec 1, fetched 2026-11-29",
+    "statusEvidence": "realestate.com.au international listing at USD $4,200, 'Published on 20 Nov 2026, Last updated on 06 Dec 2026', fetched 2026-12-06 (aggregator — confirm with listing broker)",
     "sources": [
       {
         "label": "realestate.com.au (Compass via MLS)",
@@ -446,7 +446,7 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -483,7 +483,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $4,200 ('Posted 19 hours ago, Immediate Move-In', featured), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $4,200 no fee ('Posted 20 hours ago, Immediate Move-In', cats allowed, no dogs), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -509,7 +509,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -526,9 +526,9 @@
     "address": "Columbia Heights (Clover House)",
     "unit": "8A",
     "neighborhood": "Brooklyn Heights",
-    "rent": 4750,
-    "netEffective": 4222,
-    "concession": "2 months free on 18-month lease (advertised net $4,222; gross $4,750)",
+    "rent": 4800,
+    "netEffective": 4267,
+    "concession": "2 months free on 18-month lease (landlord qualifies on gross $4,800)",
     "brokerFee": "No fee",
     "monthlyFees": "No amenity fee stated; $500 move-in and $500 move-out fees",
     "beds": 1,
@@ -546,7 +546,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $4,222 net / $4,750 gross, 2 months free on 18-month lease ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active: net $4,267 based on 2 months free on 18-month lease; 'The GROSS is $4800.00' ('Posted 4 days ago'), fetched 2026-12-06. Gross rose from $4,750 to $4,800 since 2026-11-29",
     "sources": [
       {
         "label": "RentHop",
@@ -573,7 +573,7 @@
       "amenities": 8
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -610,7 +610,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $4,400 ('Posted 2 days ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $4,400 no fee ('Posted 2 days ago, Immediate Move-In'), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -636,7 +636,7 @@
       "amenities": 8
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -671,9 +671,9 @@
     "buildingType": "New-construction doorman building with pool",
     "yearBuilt": null,
     "availableDate": null,
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $4,400 ('Posted 4 days ago, Immediate Move-In'; reduced security deposit still offered), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing now shows 'LEASED / EXPIRED' (was $4,400 Available on 2026-11-29), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -699,7 +699,7 @@
       "amenities": 9
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -736,7 +736,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Brownstone Real Estate listing page live at $4,745 no fee and still on homepage featured listings, fetched 2026-11-29",
+    "statusEvidence": "Brownstone Real Estate listing page still live at $4,745 no fee (1.5 beds, W/D in unit, cats and small dogs on approval), fetched 2026-12-06",
     "sources": [
       {
         "label": "Brownstone Real Estate",
@@ -763,7 +763,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -800,7 +800,7 @@
     "availableDate": "2026-12-14",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Sidewalk listing active at $4,883 (listed Nov 13, 2026; available Dec 14, TF Cornerstone), fetched 2026-11-29",
+    "statusEvidence": "Sidewalk listing active at $4,883 (TF Cornerstone, available Dec 14, no broker fee), fetched 2026-12-06",
     "sources": [
       {
         "label": "Sidewalk",
@@ -826,7 +826,7 @@
       "amenities": 7
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -843,9 +843,9 @@
     "address": "595 Dean St",
     "unit": "434",
     "neighborhood": "Prospect Heights",
-    "rent": 5363,
+    "rent": 5221,
     "netEffective": null,
-    "concession": null,
+    "concession": "Sidewalk lists 'One Month Free'; TF Cornerstone site price ($5,221) appears to be net of concession — gross per Sidewalk $5,850 (confirm)",
     "brokerFee": "Unknown (direct via TF Cornerstone leasing office)",
     "monthlyFees": null,
     "beds": 1,
@@ -863,7 +863,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "TF Cornerstone site lists #434 at $5,363 under 'Current Residential Availabilities' with open house Nov 30 (12-5p), fetched 2026-11-29",
+    "statusEvidence": "TF Cornerstone building page lists #434 at $5,221 (1 Bed/1 Bath, open house Dec 7 12-5p) under 'Current Residential Availabilities', fetched 2026-12-06 — down from $5,363 on 2026-11-29. Sidewalk shows #434 at $5,850 with 'One Month Free' (listed Oct 9 at $5,710, raised Oct 16), so TFC's figure is likely net-effective; gross may be ~$5,700-5,850",
     "sources": [
       {
         "label": "TF Cornerstone",
@@ -871,7 +871,8 @@
       }
     ],
     "flags": [
-      "In-unit W/D only in 'select apartments' — confirm for #434"
+      "In-unit W/D only in 'select apartments' — confirm for #434",
+      "Rent tracked from TF Cornerstone site, likely net-effective; Sidewalk gross $5,850"
     ],
     "concerns": [
       "Pricey for a modern 1BR",
@@ -889,7 +890,7 @@
       "amenities": 10
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -926,7 +927,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Rockrose listing page live at $5,575 ('1 Month OP') with open houses Nov 29 - Dec 5, 2026, fetched 2026-11-29",
+    "statusEvidence": "Rockrose listing page shows #PH3 at $5,575, '1 Month OP', open houses daily Dec 6–12 (3–5pm), fetched 2026-12-06",
     "sources": [
       {
         "label": "Rockrose",
@@ -950,7 +951,7 @@
       "amenities": 10
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -987,7 +988,7 @@
     "availableDate": null,
     "status": "Available",
     "verified": true,
-    "statusEvidence": "RentHop listing active at $5,800 ('Posted 15 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $5,800 no fee ('Posted 4 days ago, Immediate Move-In'), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1013,7 +1014,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1048,9 +1049,9 @@
     "buildingType": "4-story, 8-unit prewar walk-up",
     "yearBuilt": 1900,
     "availableDate": "2026-08-06",
-    "status": "Status Unverified",
-    "verified": false,
-    "statusEvidence": "Compass blocked fetch again (406) on 2026-11-29; search shows Zumper building page 'Updated 20 Hours Ago' at $2,600 and Coldwell Banker 'Active', but the MLS record was last updated 08/06/2026 — no direct current confirmation",
+    "status": "Rented",
+    "verified": true,
+    "statusEvidence": "Checked 2026-12-06: NYStateMLS #11902224 shows 'Rented on 9/02/2026' for $2,550; Realty Collective's own page says 'RENTED'; Keller Williams shows 'Leased'; Zumper building page shows 0 units available. Compass still blocks fetch (406)",
     "sources": [
       {
         "label": "Compass",
@@ -1077,7 +1078,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1114,7 +1115,7 @@
     "availableDate": null,
     "status": "Status Unverified",
     "verified": false,
-    "statusEvidence": "Zumper page loads but shows 'Updated 5+ Days Ago' and no monthly rent displayed (title still says $4,350), fetched 2026-11-29",
+    "statusEvidence": "Zumper page still loads but shows 'Updated 5+ Days Ago' and monthly rent '-' (title still $4,350), fetched 2026-12-06 — no current confirmation",
     "sources": [
       {
         "label": "Zumper",
@@ -1141,7 +1142,7 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1160,9 +1161,9 @@
     "netEffective": null,
     "concession": null,
     "verified": true,
-    "status": "Available",
+    "status": "Delisted",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-93-1st-pl-3r",
     "title": "Prewar Carroll Gardens townhouse 1BR with stacked W/D and 10' ceilings",
     "address": "93 1st Place",
@@ -1180,7 +1181,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "Prewar (1900) 4-story townhouse; 10'+ ceilings, sunken living room, hardwood floors",
     "buildingType": "Prewar townhouse walk-up (4 floors / 6 units)",
-    "statusEvidence": "Linecity listing (Compass, Yosef Amresh) shows $3,950, 'Available Now', 'Updated 3 days ago', schema availability InStock, fetched 2026-11-29",
+    "statusEvidence": "Linecity now shows 'Off Market'; Sidewalk rental history shows 'Dec 1, 2026 Off market', status 'Leased or off market', 'No longer available', fetched 2026-12-06. Likely rented but not confirmed",
     "sources": [
       {
         "label": "Linecity (Compass)",
@@ -1226,7 +1227,7 @@
     "verified": true,
     "status": "Available",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-sixth-ave-park-slope-3b",
     "title": "Cheap Park Slope limestone 1BR two blocks from Prospect Park",
     "address": "Sixth Avenue (exact number withheld)",
@@ -1244,7 +1245,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "Charming limestone row house; hardwood floors",
     "buildingType": "Limestone walk-up",
-    "statusEvidence": "RentHop listing active at $3,600 ('Posted 1 day ago, Dec 15 Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $3,600 no fee ('Posted 1 day ago, Dec 15 Move-In'), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1292,7 +1293,7 @@
     "verified": true,
     "status": "Available",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-184-eagle-st",
     "title": "Greenpoint 1BR with in-unit W/D, floor-to-ceiling windows, 2 months free",
     "address": "184 Eagle Street",
@@ -1310,7 +1311,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "None — renovated elevator building; high ceilings",
     "buildingType": "Elevator rental building",
-    "statusEvidence": "RentHop listing active at $3,750 net / $4,500 gross ('Posted 17 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active: $3,750 net effective, $4,500 gross, 2 months free on 12-month lease ('Posted 17 hours ago'), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1357,7 +1358,7 @@
     "verified": true,
     "status": "Available",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-dean-st-451",
     "title": "Prospect Heights 1BR with in-home W/D in full-service Pacific Park tower",
     "address": "Dean St (exact number withheld)",
@@ -1375,7 +1376,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "None — new-construction tower; high ceilings",
     "buildingType": "New-construction doorman/elevator rental",
-    "statusEvidence": "RentHop listing active at $4,069 net ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active: $4,069 net, gross $4,215 (1 month OP + 1 month free on select 1BRs) ('Posted 4 days ago'), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1423,7 +1424,7 @@
     "verified": true,
     "status": "Available",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-vanderbilt-ave-27g",
     "title": "High-floor 1BR on Vanderbilt Ave with gym and roof deck",
     "address": "Vanderbilt Avenue (exact number withheld)",
@@ -1441,7 +1442,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "None — modern high-rise",
     "buildingType": "Modern elevator rental high-rise",
-    "statusEvidence": "RentHop listing active at $4,195 ('Posted 6 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $4,195 no fee ('Posted 2 hours ago'); Sidewalk also lists 545 Vanderbilt Ave #27G at $4,195, fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1488,7 +1489,7 @@
     "verified": true,
     "status": "Available",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-52-4th-ave-803",
     "title": "New Boerum Hill 1BR with in-unit W/D and private balcony at The Eleanor",
     "address": "52 4th Avenue",
@@ -1506,7 +1507,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "None — brand-new development",
     "buildingType": "New-construction elevator rental (The Eleanor)",
-    "statusEvidence": "RentHop listing active at $4,450 ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active, headline $4,450 no fee ('Posted 1 day ago, Immediate Move-In'), but description now says 'Rent $4,300' — confirm which is current, fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1515,7 +1516,8 @@
     ],
     "flags": [
       "Price conflict: header says $4,450 but description says 'Rent $4,300' — confirm",
-      "Listing says no management, amenity or pet fees"
+      "Listing says no management, amenity or pet fees",
+      "Headline $4,450 vs description 'Rent $4,300' — confirm"
     ],
     "concerns": [
       "On busy 4th Ave near Atlantic",
@@ -1550,9 +1552,9 @@
     "netEffective": null,
     "concession": null,
     "verified": true,
-    "status": "Available",
+    "status": "Rented",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-210-greenpoint-ave-6i",
     "title": "New Greenpoint 1BR with in-unit W/D and floor-to-ceiling windows",
     "address": "210 Greenpoint Avenue",
@@ -1570,7 +1572,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "None — new luxury building",
     "buildingType": "New-construction elevator rental",
-    "statusEvidence": "RentHop listing active at $4,500 ('Posted 2 days ago, Jan 1 Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing now shows 'LEASED / EXPIRED' (was $4,500 Available on 2026-11-29), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1614,7 +1616,7 @@
     "verified": true,
     "status": "Available",
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "id": "b-apt-blue-slip-33e",
     "title": "High-floor Greenpoint Landing 1BR with in-unit W/D and pool",
     "address": "Blue Slip (exact number withheld)",
@@ -1632,7 +1634,7 @@
     "bedroomWindow": "Unknown",
     "loftEvidence": "None — waterfront high-rise",
     "buildingType": "Full-service waterfront high-rise",
-    "statusEvidence": "RentHop listing active at $5,510 ('Posted 5 hours ago, Immediate Move-In'), fetched 2026-11-29",
+    "statusEvidence": "RentHop listing active at $5,510 no fee ('Posted 6 hours ago', 647 sf, in-unit W/D, cats & dogs welcome), fetched 2026-12-06",
     "sources": [
       {
         "label": "RentHop",
@@ -1664,6 +1666,891 @@
       {
         "date": "2026-11-29",
         "rent": 5510
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Exact address withheld on listing",
+      "Mass-posted by Hillel Realty — confirm unit price is real and not net"
+    ],
+    "concerns": [
+      "No prewar character",
+      "Bedroom window/exposure not stated",
+      "Gowanus canal-side construction zone"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-sackett-st-society-604",
+    "title": "Society Brooklyn 1BR with in-unit LG W/D — cheapest new-dev in Gowanus",
+    "address": "Sackett Street (Society Brooklyn; exact number withheld)",
+    "unit": "604",
+    "neighborhood": "Gowanus",
+    "rent": 3421,
+    "laundry": "In-unit",
+    "pets": "Cats allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Oversized windows, 'beautiful views' — exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — new waterfront luxury building",
+    "buildingType": "New luxury elevator rental (doorman, pool, gym)",
+    "statusEvidence": "RentHop listing active at $3,421 no fee ('Posted 3 days ago, Immediate Move-In'), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/sackett-street/604/77538202"
+      }
+    ],
+    "fit": "Lowest-priced in-unit W/D, cat-friendly 1BR in a core target neighborhood; pure modern value play with resort amenities.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 10,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 9
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3421
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Photos may not be of actual unit",
+      "Same unit posted twice at $3,850 and $3,875",
+      "Amenity access may be an optional paid fee"
+    ],
+    "concerns": [
+      "No prewar character",
+      "Pet policy shown via 'Pet Spa' only — confirm cats"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-336-douglass-st-5d",
+    "title": "336 Douglass 5D — east-facing 1BR with W/D near Boerum Hill/Park Slope",
+    "address": "336 Douglass St",
+    "unit": "5D",
+    "neighborhood": "Gowanus / Boerum Hill",
+    "rent": 3850,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Direct east views (Downtown Brooklyn & Prospect Park), sunrise light",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — new development",
+    "buildingType": "New luxury elevator rental (gym, squash, roof deck, pet spa)",
+    "statusEvidence": "RentHop listing active at $3,850 no fee ('Posted 3 days ago, Immediate Move-In'); building named as 336 Douglass Street in text, fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/douglass-street/5-d/77538125"
+      }
+    ],
+    "fit": "Strong value: in-unit W/D, east light, walkable to Park Slope/Boerum Hill, under $4K.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 7,
+      "cats": 5,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 9
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3850
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 647,
+    "yearBuilt": 2012,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Photos virtually staged",
+      "Can be delivered furnished or unfurnished"
+    ],
+    "concerns": [
+      "Condo rental — board approval for pets/3 cats",
+      "2nd floor, near BQE/York St traffic"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-185-york-st-2a",
+    "title": "Vinegar Hill corner 1BR with balcony, floor-to-ceiling windows, W/D",
+    "address": "185 York St",
+    "unit": "2-A",
+    "neighborhood": "Vinegar Hill",
+    "rent": 3850,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Sun-drenched corner unit, floor-to-ceiling windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — 2012 boutique condo",
+    "buildingType": "Boutique 6-story elevator condo (16 units), roof deck",
+    "statusEvidence": "Sidewalk listing active at $3,850 no fee (Compass), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/185-york-street-2-a"
+      }
+    ],
+    "fit": "Excellent value next to DUMBO: corner light, private balcony, in-unit W/D, under $4K.",
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 8,
+      "cats": 5,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 6
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3850
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": "$1,000 gift card for leases starting before Dec 15",
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": 1910,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Unit '4' in a building Sidewalk records as 2 units — confirm",
+      "Pets only via Sidewalk 'Pets OK' tag"
+    ],
+    "concerns": [
+      "Far east Bushwick (Halsey L)",
+      "No light detail"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-1401-hancock-st-4",
+    "title": "Budget Bushwick 1BR in 1910 house — exposed brick, W/D, balcony",
+    "address": "1401 Hancock St",
+    "unit": "4",
+    "neighborhood": "Bushwick",
+    "rent": 2870,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown — listing doesn't state exposure",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Exposed brick in renovated 1910 two-family house (not a loft)",
+    "buildingType": "1910 two-family house, renovated (Freestone Property Group)",
+    "statusEvidence": "Sidewalk listing active at $2,870 no fee, fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/1401-hancock-street-4"
+      }
+    ],
+    "fit": "Cheapest find this week with in-unit W/D, central air, balcony and some prewar character.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 4,
+      "cats": 5,
+      "price": 10,
+      "bedroom": 6,
+      "location": 5,
+      "amenities": 4
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 2870
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": "$250 one-time per pet; storage $125/mo optional",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": 2014,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Says each home features 'laundry' — confirm whether in-unit W/D",
+      "Pet fee charged per pet ($750 for 3 cats)"
+    ],
+    "concerns": [
+      "South Williamsburg near Williamsburg Bridge approach"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-282-s-5th-st-7b",
+    "title": "The Williams (Morris Adjmi) 1BR in South Williamsburg under $3,900",
+    "address": "282 S 5th St",
+    "unit": "7-B",
+    "neighborhood": "Williamsburg",
+    "rent": 3819,
+    "laundry": "Unknown",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "'Bright, airy' layouts with high ceilings — exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "'Rustic, industrial, modern' design marketing — new construction, not a loft",
+    "buildingType": "Newer elevator rental (former Spilke's Bakery site)",
+    "statusEvidence": "Sidewalk listing active at $3,819 no fee (listed Dec 2), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/282-south-fifth-street-7-b"
+      }
+    ],
+    "fit": "Low price for Williamsburg with architect-designed building; laundry type needs confirmation.",
+    "scores": {
+      "loft": 3,
+      "laundry": 6,
+      "light": 6,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 6
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3819
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 717,
+    "yearBuilt": null,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [],
+    "concerns": [
+      "4th Ave traffic",
+      "Condo board pet approval"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-500-4th-ave-8d",
+    "title": "Doorman condo 1BR with east-facing balcony, Viking kitchen, W/D",
+    "address": "500 4th Ave",
+    "unit": "8-D",
+    "neighborhood": "Park Slope (South Slope/Gowanus)",
+    "rent": 3995,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Eastern exposure, floor-to-ceiling windows, skyline views",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — modern condo",
+    "buildingType": "Full-service condo (24-hr doorman, gym, terrace)",
+    "statusEvidence": "Sidewalk listing active at $3,995 no fee (Compass), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/500-fourth-avenue-8-d"
+      }
+    ],
+    "fit": "Bright, generously sized 717 sf 1BR with balcony and in-unit W/D at under $4K in a doorman building.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 8,
+      "cats": 5,
+      "price": 9,
+      "bedroom": 7,
+      "location": 7,
+      "amenities": 8
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3995
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": 2014,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [],
+    "concerns": [
+      "On market since Oct 28",
+      "No light detail",
+      "Large building"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-365-bond-st-b422",
+    "title": "365 Bond 1BR with in-unit W/D and dining room on the Gowanus Canal",
+    "address": "365 Bond St",
+    "unit": "B422",
+    "neighborhood": "Gowanus",
+    "rent": 3995,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — 2014 rental tower",
+    "buildingType": "Large doorman rental (429 units, courtyard, roof deck)",
+    "statusEvidence": "Sidewalk listing active at $3,995 no fee (listed Oct 28 by 365 Bond), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/365-bond-street-b422"
+      }
+    ],
+    "fit": "Solid mid-priced in-unit-laundry option between Carroll Gardens and Park Slope.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 5,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 8
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3995
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": null,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Photos are of a similar unit",
+      "'Nearly every home' has W/D — confirm for 5-C",
+      "Sidewalk building data (3-unit walk-up) conflicts with doorman description"
+    ],
+    "concerns": [
+      "Laundry unconfirmed"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-267-6th-st-5c",
+    "title": "The Landmark Park Slope 1BR — doorman, floor-to-ceiling windows",
+    "address": "267 6th St",
+    "unit": "5-C",
+    "neighborhood": "Park Slope",
+    "rent": 3800,
+    "laundry": "Unknown",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Floor-to-ceiling living-room windows; 'nearly every home features sweeping views'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — modern doorman building",
+    "buildingType": "Doorman elevator building (roof deck, gym, lounge)",
+    "statusEvidence": "Sidewalk listing active at $3,800 no fee (Compass, listed Nov 4), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/267-sixth-street-5-c"
+      }
+    ],
+    "fit": "Prime Park Slope location at $3,800, 24% under neighborhood median; confirm W/D.",
+    "scores": {
+      "loft": 1,
+      "laundry": 6,
+      "light": 7,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3800
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": 1928,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "W/D is a combo unit in the bathroom"
+    ],
+    "concerns": [
+      "4th-floor walk-up (three flights)",
+      "Pets case by case"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-123-guernsey-st-4c",
+    "title": "Top-floor prewar Greenpoint 1BR — skylight, arched bedroom windows, W/D",
+    "address": "123 Guernsey St",
+    "unit": "4-C",
+    "neighborhood": "Greenpoint",
+    "rent": 4750,
+    "laundry": "In-unit",
+    "pets": "Case by case",
+    "threeCats": "Confirm with broker",
+    "light": "Top floor, oversized remote skylight, tree-canopy views; all-new windows",
+    "bedroomWindow": "Yes",
+    "loftEvidence": "1928 prewar walk-up; high ceilings (not a loft)",
+    "buildingType": "1928 4-story walk-up (8 units)",
+    "statusEvidence": "Sidewalk listing active at $4,750 no fee (Compass), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/123-guernsey-street-4-c"
+      }
+    ],
+    "fit": "Best character find: renovated prewar top floor with skylight, French-door bedroom with two arched windows, HVAC and in-unit W/D on a leafy block by McCarren Park.",
+    "scores": {
+      "loft": 6,
+      "laundry": 9,
+      "light": 9,
+      "cats": 5,
+      "price": 6,
+      "bedroom": 8,
+      "location": 8,
+      "amenities": 3
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4750
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": 4131,
+    "concession": "1 month free on 13-month lease (or 2 months free on 26); gross rent advertised",
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 666,
+    "yearBuilt": 2016,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [],
+    "concerns": [
+      "Downtown-edge Boerum Hill",
+      "Repeated on/off market since Oct"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-45-hoyt-st-11l",
+    "title": "Boerum Hill doorman 1BR with W/D — 1 month free",
+    "address": "45 Hoyt St",
+    "unit": "11L",
+    "neighborhood": "Boerum Hill",
+    "rent": 4475,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Oversized windows — exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — 2016 tower",
+    "buildingType": "25-story doorman condo/rental (Rose Associates)",
+    "statusEvidence": "Sidewalk listing active at $4,475 gross, 'Available Now', fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/45-hoyt-street-11l"
+      }
+    ],
+    "fit": "Good net price (~$4,131) for in-unit W/D and full amenities on the Boerum Hill/Downtown border.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 6,
+      "cats": 6,
+      "price": 7,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 9
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4475
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 713,
+    "yearBuilt": 2009,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Photos are representative",
+      "W/D is a combo unit",
+      "Inquiries by email only"
+    ],
+    "concerns": [
+      "South Williamsburg (Bedford & S 8th area)"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-424-bedford-ave-9d",
+    "title": "Williamsburg corner 1BR with oversized windows and W/D",
+    "address": "424 Bedford Ave",
+    "unit": "9-D",
+    "neighborhood": "Williamsburg",
+    "rent": 4850,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Corner unit, 'great light, oversized windows', river/bridge views from roof",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — 2009 tower",
+    "buildingType": "20-story elevator building (attended lobby, gym, dog run)",
+    "statusEvidence": "Sidewalk listing active at $4,850 no fee (Compass, listed Nov 23), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/424-bedford-avenue-9-d"
+      }
+    ],
+    "fit": "Bright corner 1BR with in-unit laundry, 10% under Williamsburg median.",
+    "scores": {
+      "loft": 1,
+      "laundry": 9,
+      "light": 8,
+      "cats": 6,
+      "price": 6,
+      "bedroom": 7,
+      "location": 7,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4850
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR duplex + flex",
+    "baths": 1.5,
+    "sqft": 800,
+    "yearBuilt": null,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Headline $4,900 vs text 'Rent: $5,495' — confirm",
+      "Sleeping area is on lower (garden/basement) level — confirm bedroom windows"
+    ],
+    "concerns": [
+      "Possibly below-grade bedroom",
+      "No in-unit laundry"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-466-6th-st-1",
+    "title": "Park Slope townhouse garden duplex 1BR + office, 500 sf private garden",
+    "address": "466 6th St",
+    "unit": "1",
+    "neighborhood": "Park Slope",
+    "rent": 4900,
+    "laundry": "In building",
+    "pets": "Cats allowed",
+    "threeCats": "Confirm with broker",
+    "light": "South-facing private garden; upper level light",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Townhouse with hardwood floors (prewar townhouse character, not a loft)",
+    "buildingType": "Park Slope townhouse with live-in super",
+    "statusEvidence": "RentHop listing active, headline $4,900 no fee ('Posted 4 days ago'), but text says 'Rent: $5,495/month', fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/466-6th-street/1/77487144"
+      }
+    ],
+    "fit": "Rare brownstone-style garden duplex with home-office space and cats allowed; price and bedroom light need confirming.",
+    "scores": {
+      "loft": 6,
+      "laundry": 5,
+      "light": 6,
+      "cats": 6,
+      "price": 5,
+      "bedroom": 5,
+      "location": 9,
+      "amenities": 4
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4900
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 802,
+    "yearBuilt": 2006,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [],
+    "concerns": [
+      "Pricier",
+      "Condo pet approval"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-133-water-st-10d",
+    "title": "DUMBO high-floor corner 1BR — SW light, bridge views, W/D",
+    "address": "133 Water St",
+    "unit": "10-D",
+    "neighborhood": "DUMBO",
+    "rent": 5195,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "High-floor corner, southwestern exposure, partial bridge/water views, quadruple-pane windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — 2006 condo (cobblestone DUMBO setting)",
+    "buildingType": "12-story condo, part-time doorman, gym, roof deck",
+    "statusEvidence": "Sidewalk listing active at $5,195 no fee (Compass, listed Nov 20), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/133-water-street-10-d"
+      }
+    ],
+    "fit": "Large (800+ sf), very bright DUMBO corner 1BR with in-unit W/D; strong but above the value tier.",
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 9,
+      "cats": 5,
+      "price": 4,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 5195
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-apartment",
+    "borough": "Brooklyn",
+    "category": "apartment",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": "$50/mo pet fee",
+    "beds": 1,
+    "bedLabel": "1 BR (text says 2 BR)",
+    "baths": 1,
+    "sqft": null,
+    "yearBuilt": 2005,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "flags": [
+      "Header says 1 Bed but description says 2 bedroom — confirm layout",
+      "Misleading 'loft-style' marketing"
+    ],
+    "concerns": [
+      "Layout uncertainty",
+      "Pet fee likely per pet"
+    ],
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "id": "b-apt-97-grand-ave-d6",
+    "title": "Rent-stabilized Clinton Hill unit with 2 terraces, W/D (1BR vs 2BR unclear)",
+    "address": "97 Grand Ave",
+    "unit": "D6",
+    "neighborhood": "Clinton Hill",
+    "rent": 4800,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "'Abundance of natural light', oversized windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "'Loft-style' ceiling height marketing in a 2005 building — not a loft",
+    "buildingType": "6-story elevator building (36 units), virtual doorman, roof deck",
+    "statusEvidence": "Sidewalk listing active at $4,800 no fee (RealNY, listed Nov 26), fetched 2026-12-06",
+    "sources": [
+      {
+        "label": "Sidewalk",
+        "url": "https://hellosidewalk.com/listings/97-grand-avenue-d6"
+      }
+    ],
+    "fit": "If it's really 2BR with two terraces and rent stabilization at $4,800 it's exceptional; confirm before visiting.",
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 7,
+      "cats": 5,
+      "price": 6,
+      "bedroom": 7,
+      "location": 8,
+      "amenities": 6
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4800
       }
     ]
   }

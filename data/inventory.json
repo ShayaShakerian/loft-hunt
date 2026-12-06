@@ -26,10 +26,10 @@
       "loftEvidence": "Exposed brick throughout, high ceilings, open loft layout in a 7-story prewar loft building; StreetEasy tags unit as Loft",
       "buildingType": "14-unit, 7-story rental building with elevator and part-time doorman; no board",
       "yearBuilt": null,
-      "availableDate": "2026-12-01",
+      "availableDate": "2026-12-06",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $11,000 base rent, available 12/1/2026, 27 days on market, no price changes; StreetEasy Tribeca loft search also shows it",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $11,000 base rent, 'Available now', 34 days on market, no price changes; also appears in StreetEasy Tribeca loft+pets search",
       "sources": [
         {
           "label": "StreetEasy",
@@ -63,7 +63,7 @@
         "amenities": 7
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -98,9 +98,9 @@
       "buildingType": "4-story prewar walk-up (likely) with voice intercom",
       "yearBuilt": 1915,
       "availableDate": "2026-12-01",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $9,000 (cut $1,000 on 11/27; $10,900 at listing 10/15, $10,000 on 11/10), available 12/1/2026, open house Sun 11/29 1:30-2:30 PM, 45 days on market",
+      "statusEvidence": "StreetEasy on 2026-12-06 shows 'Rented 12/1/2026' at $9,000 (in contract and rented same day, Corcoran); building shows 0 units for rent",
       "sources": [
         {
           "label": "StreetEasy",
@@ -134,7 +134,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -171,7 +171,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Rockrose listing page active on 2026-11-29: $14,250, 'No Fee! Available for an immediate move-in!'; $85/mo amenity fee, $40/mo pet fee",
+      "statusEvidence": "Rockrose listing page active on 2026-12-06: $14,250, 'No Fee! Available for an immediate move-in!', open houses Dec 10 & Dec 12, 2026; $85/mo amenity fee, $40/mo pet fee",
       "sources": [
         {
           "label": "Rockrose",
@@ -205,7 +205,7 @@
         "amenities": 10
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -242,7 +242,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Rockrose listing page active on 2026-11-29: $9,425, 'No Fee! Available Now!'",
+      "statusEvidence": "Rockrose listing page active on 2026-12-06: $9,425, 'No Fee! Available Now!', open houses Dec 10 & Dec 12, 2026",
       "sources": [
         {
           "label": "Rockrose",
@@ -275,7 +275,7 @@
         "amenities": 10
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -312,7 +312,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Rockrose listing page active on 2026-11-29: $8,350, 'No Fee! Available Now!'; page notes photos are not of the actual home",
+      "statusEvidence": "Rockrose listing page active on 2026-12-06: $8,350, 'No Fee! Available Now!', open houses Dec 10 & Dec 12, 2026; page still notes photos are not of the actual home",
       "sources": [
         {
           "label": "Rockrose",
@@ -346,7 +346,7 @@
         "amenities": 10
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -383,7 +383,7 @@
       "availableDate": "2026-12-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Rockrose listing page active on 2026-11-29: $7,895, 'No Fee! Currently Under Renovation'",
+      "statusEvidence": "Rockrose listing page active on 2026-12-06: $7,895, 'No Fee! Currently Under Renovation', open houses Dec 10 & Dec 12, 2026",
       "sources": [
         {
           "label": "Rockrose",
@@ -419,7 +419,7 @@
         "amenities": 10
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -436,7 +436,7 @@
       "address": "354 Broome Street (The Ice House)",
       "unit": "3C",
       "neighborhood": "Nolita / Little Italy",
-      "rent": 8995,
+      "rent": 8850,
       "netEffective": null,
       "concession": null,
       "brokerFee": "Unknown",
@@ -456,7 +456,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $8,995 (cut from $10,000 on 9/9 to $9,500 on 10/15 to $8,995 on 11/2), available now, 81 days on market; StreetEasy now lists 'Pets allowed — cats and dogs allowed' and 'Furnished'",
+      "statusEvidence": "2026-12-06: Linecity listing shows a rent drop to $8,850 on 12/4/2026 (Compass, 'Updated 14 hours ago', available now, InStock); StreetEasy unit page still shows $8,995, available now, 88 days on market, cats and dogs allowed",
       "sources": [
         {
           "label": "Linecity",
@@ -489,11 +489,15 @@
         "amenities": 8
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
           "rent": 8995
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 8850
         }
       ]
     },
@@ -526,7 +530,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $3,950, available now, 110 days on market, no price changes",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $3,950, available now, 117 days on market, no price changes; also in StreetEasy Greenwich Village loft search",
       "sources": [
         {
           "label": "StreetEasy",
@@ -560,7 +564,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -595,9 +599,9 @@
       "buildingType": "Prewar loft condo",
       "yearBuilt": 1860,
       "availableDate": null,
-      "status": "Available",
+      "status": "In Contract",
       "verified": true,
-      "statusEvidence": "Linecity rental listing active on 2026-11-29 ('Updated 3 days ago', available now, $18,000, schema InStock); StreetEasy building page shows 1 unit for rent at 73 Worth; the separate sale listing went temporarily off market 11/24",
+      "statusEvidence": "2026-12-06: Linecity rental listing now labeled 'Application' (listing history: Applications by Tinnie Sassano, Compass, 9/18/2026; 'Updated 2 days ago'); StreetEasy unit page shows only the sale listing (temporarily off market 11/24). Treat as application pending",
       "sources": [
         {
           "label": "Linecity",
@@ -628,7 +632,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -665,7 +669,7 @@
       "availableDate": "2026-11-15",
       "status": "Status Unverified",
       "verified": false,
-      "statusEvidence": "2026-11-29: Realtor.com page blocked (region restriction); StreetEasy building page shows 'no available units'; ApartmentList (last updated 11/13) still shows Unit 3 at $10,500 — cannot confirm current availability",
+      "statusEvidence": "2026-12-06: StreetEasy building page for 21 West 19th Street shows 'no available units'; no current rental listing for Floor 3 found anywhere — likely off market but not confirmed",
       "sources": [
         {
           "label": "Realtor.com",
@@ -693,7 +697,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -730,7 +734,7 @@
       "availableDate": null,
       "status": "Status Unverified",
       "verified": false,
-      "statusEvidence": "2026-11-29: Susan Penzner broker page still lists 9th-floor loft at $15,000, 'Occupancy immediate', but page is undated; no StreetEasy listing found",
+      "statusEvidence": "2026-12-06: Susan Penzner broker page still lists 9th-floor loft at $15,000, 'Occupancy immediate', but the page is undated; no StreetEasy rental listing found",
       "sources": [
         {
           "label": "Susan Penzner",
@@ -762,7 +766,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -799,7 +803,7 @@
       "availableDate": null,
       "status": "Rented",
       "verified": true,
-      "statusEvidence": "2026-11-29: StreetEasy shows 'Rented 9/9/2026' (listed 8/19 at $28,000, SERHANT.); SERHANT. site shows 'Leased'; Coldwell Banker page now returns 404",
+      "statusEvidence": "StreetEasy on 2026-12-06 still shows 'Rented 9/9/2026' at $28,000 (SERHANT.); building shows 0 units for rent",
       "sources": [
         {
           "label": "Coldwell Banker",
@@ -830,7 +834,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -867,7 +871,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Linecity rental listing active on 2026-11-29 ('Updated 2 days ago', available now, $19,500 furnished/unfurnished, schema InStock, Douglas Elliman); StreetEasy still shows only the sale listing",
+      "statusEvidence": "Linecity rental listing active on 2026-12-06 ('Updated 3 days ago', available now, $19,500 furnished/unfurnished, InStock, Douglas Elliman; 'Pets are welcome with board approval'); StreetEasy shows only the $4.5M sale listing",
       "sources": [
         {
           "label": "Linecity",
@@ -900,7 +904,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -937,7 +941,7 @@
       "availableDate": "2026-12-01",
       "status": "In Contract",
       "verified": true,
-      "statusEvidence": "StreetEasy on 2026-11-29 still shows 'In contract 11/15/2026' at $7,250",
+      "statusEvidence": "StreetEasy on 2026-12-06 still shows 'In contract 11/15/2026' at $7,250",
       "sources": [
         {
           "label": "StreetEasy",
@@ -971,7 +975,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1006,9 +1010,9 @@
       "buildingType": "12-story prewar co-op with elevator, roof deck",
       "yearBuilt": 1925,
       "availableDate": "2026-12-09",
-      "status": "In Contract",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy on 2026-11-29 still shows 'In contract 11/6/2026' at $9,995",
+      "statusEvidence": "Linecity on 2026-12-06 shows 'Rented' 12/01/2026 by Marianna Dimentman (Compass), schema SoldOut; was in contract since 11/6",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1038,7 +1042,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1075,7 +1079,7 @@
       "availableDate": "2026-11-28",
       "status": "In Contract",
       "verified": true,
-      "statusEvidence": "StreetEasy on 2026-11-29 still shows 'In contract 11/5/2026' at $7,250",
+      "statusEvidence": "StreetEasy on 2026-12-06 still shows 'In contract 11/5/2026' at $7,250; Linecity labels it 'Application'",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1107,7 +1111,7 @@
         "amenities": 7
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1142,9 +1146,9 @@
       "buildingType": "Prewar walk-up rental (6 stories, 25 units)",
       "yearBuilt": 1900,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Delisted",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $3,495 base rent, 4 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Temporarily off market 12/3/2026' at $3,495 after 8 days on market; building shows 0 available units, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1171,7 +1175,7 @@
         "amenities": 2
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1208,7 +1212,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $3,875 base rent, 9 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $3,875 base rent, 16 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1235,7 +1239,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1272,7 +1276,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $3,995 base rent, 6 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $3,995 base rent, 13 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1300,7 +1304,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1335,9 +1339,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
       "yearBuilt": 1900,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Delisted",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,095 base rent, 1 month free on 12-month lease (net effective $3,754), 5 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Delisted 12/2/2026' at $4,095 (1 month free, $3,754 net) after 8 days. Same broker (Urban Choice) now advertises a 1BR labelled '#APTA4' at $3,995 in this building - tracked separately as m-apt-438-e-13th-st-apta4 because StreetEasy history shows A4 as a distinct first-floor unit; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1364,7 +1368,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1401,7 +1405,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,400 base rent, 1 month free on 12-month lease (net effective $4,033), 5 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,400 base / $4,033 net effective (1 month free, 12-mo), 12 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1428,7 +1432,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1465,7 +1469,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 32 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 39 days on market, no price change, open house Sun 12/6 11AM-12PM, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1493,7 +1497,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1528,9 +1532,9 @@
       "buildingType": "Prewar elevator rental (6 stories, 61 units), virtual doorman, courtyard, roof deck",
       "yearBuilt": 1932,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 11 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/2/2026' at $4,495 after 14 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1556,7 +1560,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1593,7 +1597,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,800 base rent, 10 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,800 base rent, 17 days on market, no price change, 'Pets allowed' in policies, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1620,7 +1624,7 @@
         "amenities": 9
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1657,7 +1661,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 12 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 19 days on market, no price change, 'Cats and dogs allowed' in policies, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1684,7 +1688,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1721,7 +1725,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Corcoran listing page (Web ID 23851709) still shows $4,995 and 'Available Immediately', checked 2026-11-29",
+      "statusEvidence": "Corcoran Web ID 23851709 still shows $4,995 'Available Immediately'; matching StreetEasy 234 W 14th St #5CRP listing active, 'Available now', $4,995, 18 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "Corcoran",
@@ -1752,7 +1756,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1789,7 +1793,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 16 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 23 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1817,7 +1821,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1852,9 +1856,9 @@
       "buildingType": "Rental building, virtual doorman, package room",
       "yearBuilt": null,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 5 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/6/2026' at $4,995 after 12 days on market (same building has new listings #12 and #15), checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1880,7 +1884,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1915,9 +1919,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
       "yearBuilt": 1910,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $5,295 base rent, 89 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/3/2026' at $5,295 after 93 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -1943,7 +1947,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -1980,7 +1984,7 @@
       "availableDate": "2026-12-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, available 12/1/2026, $5,450 base rent, 26 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $5,450 base rent, 33 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2005,7 +2009,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2040,9 +2044,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
       "yearBuilt": 1910,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 16 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/2/2026' at $5,495 after 19 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2069,7 +2073,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2106,7 +2110,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 11 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 18 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2132,7 +2136,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2167,9 +2171,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 30 units), live-in super",
       "yearBuilt": 1910,
       "availableDate": "2026-11-30",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, available 11/30/2026, $5,500 base rent, 15 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/1/2026' at $5,500 after 17 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2195,7 +2199,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2230,9 +2234,9 @@
       "buildingType": "Prewar walk-up rental (4 stories, 8 units), live-in super",
       "yearBuilt": 1900,
       "availableDate": "2026-11-28",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $5,995 base rent, 11 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/6/2026' at $5,995 after 18 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2260,7 +2264,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2297,7 +2301,7 @@
       "availableDate": "2026-12-06",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, available 12/6/2026, $5,995 base rent, 17 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $5,995 base rent, 24 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2324,7 +2328,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2361,7 +2365,7 @@
       "availableDate": "2026-11-28",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $6,500 base rent, 16 days on market, no price change, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $6,500 base rent, 23 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2388,7 +2392,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2425,7 +2429,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $4,895, 37 days on market, no price changes; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $4,895, 44 days on market, no price changes; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2456,7 +2460,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2493,7 +2497,7 @@
       "availableDate": "2026-12-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available 12/1/2026, $5,750, 17 days on market, no price changes; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $5,750, 24 days on market, no price changes; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2520,7 +2524,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2555,9 +2559,9 @@
       "buildingType": "Converted factory loft building (rental)",
       "yearBuilt": 1915,
       "availableDate": "Now",
-      "status": "Available",
+      "status": "In Contract",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $5,400, 11 days on market, no price changes; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows 'In contract 12/3/2026' at $5,400 (listed 11/18/2026); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2569,7 +2573,8 @@
         }
       ],
       "flags": [
-        "StreetEasy shows 2012 as building year (likely conversion date); original factory 1915"
+        "StreetEasy shows 2012 as building year (likely conversion date); original factory 1915",
+        "In contract as of 12/3/2026"
       ],
       "concerns": [
         "No in-unit laundry",
@@ -2588,7 +2593,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2625,7 +2630,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $4,500, 79 days on market (last cut 10/21/2026); checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $4,500, 86 days on market (last change -$100 on 10/21/26); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2660,7 +2665,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2697,7 +2702,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $4,450, 31 days on market, studio with flex wall on request; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $4,450, 38 days on market, no price changes; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2726,7 +2731,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2763,7 +2768,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $5,295 base / $4,707 net effective (2 months free on 18-mo lease), 26 days on market; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $5,295 base / $4,707 net effective (2 months free, 18-mo lease), 33 days on market; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2791,7 +2796,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2828,7 +2833,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $6,050 base / $5,378 net effective (2 months free on 18-mo lease), 32 days on market; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $6,050 base / $5,378 net effective (2 months free, 18-mo lease), 39 days on market; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2855,7 +2860,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2892,7 +2897,7 @@
       "availableDate": "2027-01-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $3,900 (cut 11/23/2026), 11 days on market, open house Mon 11/30 6-6:30 PM; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $3,900 (dropped $100 on 11/23/26), 18 days on market; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2920,7 +2925,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -2955,9 +2960,9 @@
       "buildingType": "Converted factory loft building (rental)",
       "yearBuilt": 1930,
       "availableDate": "2026-12-18",
-      "status": "Available",
+      "status": "In Contract",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available 12/18/2026, $4,800, 2 days on market, open house Sun 11/29 10:45-11:30 AM; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows 'In contract 11/30/2026' at $4,800 (listed 11/27/2026); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -2970,7 +2975,8 @@
       ],
       "flags": [
         "RentHop shows $4,608–$4,964 range and Feb 1 move-in — differs from StreetEasy",
-        "Pets 'welcome' per RentHop; StreetEasy policy blank"
+        "Pets 'welcome' per RentHop; StreetEasy policy blank",
+        "In contract as of 11/30/2026"
       ],
       "concerns": [
         "No in-unit laundry (W/D on every floor)",
@@ -2988,7 +2994,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3005,7 +3011,7 @@
       "address": "99 Gold St",
       "unit": "3C",
       "neighborhood": "Vinegar Hill (DUMBO edge)",
-      "rent": 5450,
+      "rent": 5800,
       "netEffective": null,
       "concession": null,
       "brokerFee": "Unknown",
@@ -3023,9 +3029,9 @@
       "buildingType": "Converted prewar industrial loft building (rental)",
       "yearBuilt": 1919,
       "availableDate": "2026-12-07",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available 12/7/2026, $5,450, 10 days on market, no price changes; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows 'Rented 12/2/2026' at $5,800 (in contract 12/1 at $5,450, price raised +$350 on rental day); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3040,7 +3046,8 @@
         "Studio",
         "Unit description uses 'loft-style' language",
         "Vinegar Hill is just outside the target list (adjacent to DUMBO)",
-        "Rented for $3,529 in 2018 — big jump"
+        "Rented for $3,529 in 2018 — big jump",
+        "Rented 12/2/2026 at $5,800"
       ],
       "concerns": [
         "Pricey for a studio",
@@ -3058,11 +3065,15 @@
         "amenities": 7
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
           "rent": 5450
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 5800
         }
       ]
     },
@@ -3093,9 +3104,9 @@
       "buildingType": "Landmarked warehouse conversion (condo)",
       "yearBuilt": 1915,
       "availableDate": "Now",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $6,000 (now labeled total monthly price incl. required fees), 51 days on market, last cut 11/17/2026; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows 'Rented 11/30/2026' at $6,000; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3109,7 +3120,8 @@
       "flags": [
         "$6,000 is StreetEasy 'total monthly price' (includes required fees)",
         "Condo rental — board approval and fees likely",
-        "Pet policy for this unit not stated"
+        "Pet policy for this unit not stated",
+        "Rented 11/30/2026"
       ],
       "concerns": [
         "Pricier",
@@ -3127,7 +3139,7 @@
         "amenities": 9
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3164,7 +3176,7 @@
       "availableDate": "2027-01-01",
       "status": "In Contract",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows 'In contract 11/28/2026' at $6,350 (listed 11/21/2026); checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page still shows 'In contract 11/28/2026' at $6,350; Linecity building page shows 'Applications'; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3193,7 +3205,7 @@
         "amenities": 9
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3228,9 +3240,9 @@
       "buildingType": "Warehouse conversion (full-service condo)",
       "yearBuilt": 1928,
       "availableDate": "2026-12-01",
-      "status": "Available",
+      "status": "Delisted",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now (owner listing, 'as soon as possible after Dec 1'), $6,000, 12 days on market; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows 'No longer available 12/2/2026' (owner listing, $6,000); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3240,7 +3252,8 @@
       "flags": [
         "Layout conflict: StreetEasy header 'Studio', description '1 bed'",
         "2-year lease to start",
-        "Owner-direct listing — verify identity before paying anything"
+        "Owner-direct listing — verify identity before paying anything",
+        "Off market 12/2/2026"
       ],
       "concerns": [
         "Pricey for 828 sf",
@@ -3258,7 +3271,7 @@
         "amenities": 9
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3295,7 +3308,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $3,850 (cut 11/17/2026), 22 days on market; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $3,850, 29 days on market (last change -$145 on 11/17/26); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3332,7 +3345,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3349,7 +3362,7 @@
       "address": "163 North 6th St",
       "unit": "B13",
       "neighborhood": "Williamsburg",
-      "rent": 6250,
+      "rent": 6000,
       "netEffective": null,
       "concession": null,
       "brokerFee": "Unknown",
@@ -3369,7 +3382,7 @@
       "availableDate": "2027-01-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $6,250 (cut 11/19/2026), 13 days on market, open house Mon 11/30 5-6 PM; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $6,000 after a $250 drop on 12/3/26 (was $6,250), 20 days on market; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3383,7 +3396,8 @@
       "flags": [
         "Church conversion, not warehouse",
         "Duplex/mezzanine layouts common — confirm bedroom has walls and a window",
-        "Pet policy from building profile (CityRealty/NYBits), not unit page"
+        "Pet policy from building profile (CityRealty/NYBits), not unit page",
+        "Second price cut in 3 weeks ($6,500 -> $6,250 -> $6,000)"
       ],
       "concerns": [
         "Pricey",
@@ -3401,11 +3415,15 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
           "rent": 6250
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 6000
         }
       ]
     },
@@ -3438,7 +3456,7 @@
       "availableDate": "Now",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy unit page shows Available now, $7,850 (cut 11/20/2026), 143 days on market; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $7,850, 150 days on market (last change -$250 on 11/20/26); checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -3469,7 +3487,7 @@
         "amenities": 7
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3506,7 +3524,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $3,000 ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $3,000 ('Posted 3 days ago, Immediate Move-In', no fee, in-unit W/D, cats & dogs allowed), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -3534,7 +3552,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3571,7 +3589,7 @@
       "availableDate": null,
       "status": "Rented",
       "verified": true,
-      "statusEvidence": "RentHop listing page now shows 'LEASED / EXPIRED' (was $3,300), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing still shows 'LEASED / EXPIRED' (last ask $3,300), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -3598,7 +3616,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3635,7 +3653,7 @@
       "availableDate": "2026-11-03",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $3,050 ('Posted 10 hours ago, Immediate Move-In'; RLS data updated 7 hours ago), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $3,050 ('Posted 20 hours ago, Immediate Move-In'); Brownstone Real Estate page also live at $3,050 no fee, pet policy 'Case By Case'; fetched 2026-12-06",
       "sources": [
         {
           "label": "Brownstone Real Estate",
@@ -3665,7 +3683,7 @@
         "amenities": 2
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3702,7 +3720,7 @@
       "availableDate": "2026-11-30",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $3,900 net ('Posted 1 day ago, Nov 30 Move-In'; agent states gross $4,150, 1 month free on 18-month lease), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active, headline $3,900 net; text says 'Gross $4150, 1 months free, 18 month lease' ('Posted 3 days ago'), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -3729,7 +3747,7 @@
         "amenities": 8
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3764,9 +3782,9 @@
       "buildingType": "4-unit brownstone",
       "yearBuilt": 1900,
       "availableDate": "2026-09-01",
-      "status": "Available",
-      "verified": true,
-      "statusEvidence": "Brownstone Real Estate listing page still live at $3,950, no fee, pet policy 'Case By Case', fetched 2026-11-29",
+      "status": "Status Unverified",
+      "verified": false,
+      "statusEvidence": "Mixed signals on 2026-12-06: Brownstone Real Estate page still live at $3,950 no fee and Apartment List (updated 2026-12-06) shows 1 unit available at $3,950, but the Coldwell Banker MLS page (RLS20109437) now returns 'Property Not Found' and a RealtyMX syndication 404s. Listed since Aug with Sept 1 availability — confirm with Brownstone (Angela Aiello) before visiting",
       "sources": [
         {
           "label": "Brownstone Real Estate",
@@ -3797,7 +3815,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3832,9 +3850,9 @@
       "buildingType": "New-construction elevator building (gym, roof terrace)",
       "yearBuilt": null,
       "availableDate": "2026-12-01",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $4,000 ('Posted 15 hours ago'; description says available Dec 1), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing now shows 'LEASED / EXPIRED' (was $4,000 Available on 2026-11-29), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -3860,7 +3878,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3897,7 +3915,7 @@
       "availableDate": "2026-12-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "realestate.com.au (MLS feed, Compass) shows 'Listing Status Active' at $4,200, last updated 29 Nov 2026; description says available Dec 1, fetched 2026-11-29",
+      "statusEvidence": "realestate.com.au international listing at USD $4,200, 'Published on 20 Nov 2026, Last updated on 06 Dec 2026', fetched 2026-12-06 (aggregator — confirm with listing broker)",
       "sources": [
         {
           "label": "realestate.com.au (Compass via MLS)",
@@ -3924,7 +3942,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -3961,7 +3979,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $4,200 ('Posted 19 hours ago, Immediate Move-In', featured), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $4,200 no fee ('Posted 20 hours ago, Immediate Move-In', cats allowed, no dogs), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -3987,7 +4005,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4004,9 +4022,9 @@
       "address": "Columbia Heights (Clover House)",
       "unit": "8A",
       "neighborhood": "Brooklyn Heights",
-      "rent": 4750,
-      "netEffective": 4222,
-      "concession": "2 months free on 18-month lease (advertised net $4,222; gross $4,750)",
+      "rent": 4800,
+      "netEffective": 4267,
+      "concession": "2 months free on 18-month lease (landlord qualifies on gross $4,800)",
       "brokerFee": "No fee",
       "monthlyFees": "No amenity fee stated; $500 move-in and $500 move-out fees",
       "beds": 1,
@@ -4024,7 +4042,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $4,222 net / $4,750 gross, 2 months free on 18-month lease ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active: net $4,267 based on 2 months free on 18-month lease; 'The GROSS is $4800.00' ('Posted 4 days ago'), fetched 2026-12-06. Gross rose from $4,750 to $4,800 since 2026-11-29",
       "sources": [
         {
           "label": "RentHop",
@@ -4051,11 +4069,15 @@
         "amenities": 8
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
           "rent": 4750
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 4800
         }
       ]
     },
@@ -4088,7 +4110,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $4,400 ('Posted 2 days ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $4,400 no fee ('Posted 2 days ago, Immediate Move-In'), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -4114,7 +4136,7 @@
         "amenities": 8
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4149,9 +4171,9 @@
       "buildingType": "New-construction doorman building with pool",
       "yearBuilt": null,
       "availableDate": null,
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $4,400 ('Posted 4 days ago, Immediate Move-In'; reduced security deposit still offered), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing now shows 'LEASED / EXPIRED' (was $4,400 Available on 2026-11-29), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -4177,7 +4199,7 @@
         "amenities": 9
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4214,7 +4236,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Brownstone Real Estate listing page live at $4,745 no fee and still on homepage featured listings, fetched 2026-11-29",
+      "statusEvidence": "Brownstone Real Estate listing page still live at $4,745 no fee (1.5 beds, W/D in unit, cats and small dogs on approval), fetched 2026-12-06",
       "sources": [
         {
           "label": "Brownstone Real Estate",
@@ -4241,7 +4263,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4278,7 +4300,7 @@
       "availableDate": "2026-12-14",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Sidewalk listing active at $4,883 (listed Nov 13, 2026; available Dec 14, TF Cornerstone), fetched 2026-11-29",
+      "statusEvidence": "Sidewalk listing active at $4,883 (TF Cornerstone, available Dec 14, no broker fee), fetched 2026-12-06",
       "sources": [
         {
           "label": "Sidewalk",
@@ -4304,7 +4326,7 @@
         "amenities": 7
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4321,9 +4343,9 @@
       "address": "595 Dean St",
       "unit": "434",
       "neighborhood": "Prospect Heights",
-      "rent": 5363,
+      "rent": 5221,
       "netEffective": null,
-      "concession": null,
+      "concession": "Sidewalk lists 'One Month Free'; TF Cornerstone site price ($5,221) appears to be net of concession — gross per Sidewalk $5,850 (confirm)",
       "brokerFee": "Unknown (direct via TF Cornerstone leasing office)",
       "monthlyFees": null,
       "beds": 1,
@@ -4341,7 +4363,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "TF Cornerstone site lists #434 at $5,363 under 'Current Residential Availabilities' with open house Nov 30 (12-5p), fetched 2026-11-29",
+      "statusEvidence": "TF Cornerstone building page lists #434 at $5,221 (1 Bed/1 Bath, open house Dec 7 12-5p) under 'Current Residential Availabilities', fetched 2026-12-06 — down from $5,363 on 2026-11-29. Sidewalk shows #434 at $5,850 with 'One Month Free' (listed Oct 9 at $5,710, raised Oct 16), so TFC's figure is likely net-effective; gross may be ~$5,700-5,850",
       "sources": [
         {
           "label": "TF Cornerstone",
@@ -4349,7 +4371,8 @@
         }
       ],
       "flags": [
-        "In-unit W/D only in 'select apartments' — confirm for #434"
+        "In-unit W/D only in 'select apartments' — confirm for #434",
+        "Rent tracked from TF Cornerstone site, likely net-effective; Sidewalk gross $5,850"
       ],
       "concerns": [
         "Pricey for a modern 1BR",
@@ -4367,11 +4390,15 @@
         "amenities": 10
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
           "rent": 5363
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 5221
         }
       ]
     },
@@ -4404,7 +4431,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Rockrose listing page live at $5,575 ('1 Month OP') with open houses Nov 29 - Dec 5, 2026, fetched 2026-11-29",
+      "statusEvidence": "Rockrose listing page shows #PH3 at $5,575, '1 Month OP', open houses daily Dec 6–12 (3–5pm), fetched 2026-12-06",
       "sources": [
         {
           "label": "Rockrose",
@@ -4428,7 +4455,7 @@
         "amenities": 10
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4465,7 +4492,7 @@
       "availableDate": null,
       "status": "Available",
       "verified": true,
-      "statusEvidence": "RentHop listing active at $5,800 ('Posted 15 hours ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $5,800 no fee ('Posted 4 days ago, Immediate Move-In'), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -4491,7 +4518,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4526,9 +4553,9 @@
       "buildingType": "4-story, 8-unit prewar walk-up",
       "yearBuilt": 1900,
       "availableDate": "2026-08-06",
-      "status": "Status Unverified",
-      "verified": false,
-      "statusEvidence": "Compass blocked fetch again (406) on 2026-11-29; search shows Zumper building page 'Updated 20 Hours Ago' at $2,600 and Coldwell Banker 'Active', but the MLS record was last updated 08/06/2026 — no direct current confirmation",
+      "status": "Rented",
+      "verified": true,
+      "statusEvidence": "Checked 2026-12-06: NYStateMLS #11902224 shows 'Rented on 9/02/2026' for $2,550; Realty Collective's own page says 'RENTED'; Keller Williams shows 'Leased'; Zumper building page shows 0 units available. Compass still blocks fetch (406)",
       "sources": [
         {
           "label": "Compass",
@@ -4555,7 +4582,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4592,7 +4619,7 @@
       "availableDate": null,
       "status": "Status Unverified",
       "verified": false,
-      "statusEvidence": "Zumper page loads but shows 'Updated 5+ Days Ago' and no monthly rent displayed (title still says $4,350), fetched 2026-11-29",
+      "statusEvidence": "Zumper page still loads but shows 'Updated 5+ Days Ago' and monthly rent '-' (title still $4,350), fetched 2026-12-06 — no current confirmation",
       "sources": [
         {
           "label": "Zumper",
@@ -4619,7 +4646,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-28",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-28",
@@ -4637,7 +4664,7 @@
       "yearBuilt": 1895,
       "availableDate": "2026-12-15",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-150-nassau-st-8d",
       "title": "Landmarked 1895 loft condo: corner 1BR with City Hall Park views and in-unit W/D",
       "address": "150 Nassau Street",
@@ -4658,7 +4685,7 @@
       "buildingType": "23-story landmarked prewar loft condominium, full-service (24-hr doorman, gym, roof deck)",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "Linecity listing active on 2026-11-29 ('Updated 3 days ago', $5,500, available 12/15, schema InStock); Zillow updated 11/20 shows 'Cats, dogs OK'",
+      "statusEvidence": "2026-12-06: Zillow listing active ('Zillow last checked 9 hours ago', 26 days on Zillow, available 12/15/2026, 'Cats, dogs OK'); Linecity 'Updated 2 days ago' InStock at $5,500; appears in StreetEasy FiDi loft+pets search",
       "sources": [
         {
           "label": "Linecity",
@@ -4705,7 +4732,7 @@
       "yearBuilt": 1900,
       "availableDate": "2027-01-08",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-264-water-st-5a",
       "title": "Seaport cobblestone-street loft: 2BR/2BA with exposed brick, columns, in-unit W/D",
       "address": "264 Water Street (The Walton)",
@@ -4726,7 +4753,7 @@
       "buildingType": "27-unit, 7-story boutique condo (The Walton) with elevator, virtual doorman, live-in super",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $8,200, available 1/8/2027, 23 days on market; pets allowed",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $8,200, available 1/8/2027, 30 days on market, pets allowed",
       "sources": [
         {
           "label": "StreetEasy",
@@ -4769,7 +4796,7 @@
       "yearBuilt": 1907,
       "availableDate": "2026-12-15",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-225-fifth-ave-3h",
       "title": "NoMad Grand Madison 1BR loft: 10' ceilings, in-unit W/D, full-service, cats OK",
       "address": "225 Fifth Avenue (The Grand Madison)",
@@ -4788,9 +4815,9 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "1907 prewar commercial building converted to loft condos (Linecity building type 'Loft'); 10' ceilings, open kitchen",
       "buildingType": "13-story, ~190-unit full-service prewar condo (24-hr doorman, concierge, gym, housekeeping)",
-      "status": "Available",
+      "status": "In Contract",
       "verified": true,
-      "statusEvidence": "Linecity listing active on 2026-11-29 ('Updated 2 days ago', 'New this week', $8,250, available 12/15, schema InStock); listed 11/19 by Compass",
+      "statusEvidence": "StreetEasy on 2026-12-06 shows 'In contract 11/30/2026' at $8,250; Linecity history shows Applications 11/30/2026",
       "sources": [
         {
           "label": "Linecity",
@@ -4838,7 +4865,7 @@
       "yearBuilt": 1912,
       "availableDate": null,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-420-w-25th-st-6c",
       "title": "West Chelsea Loft25 1BR + den: 11.5' ceilings, oversized windows, in-unit W/D",
       "address": "420 West 25th Street (Loft 25)",
@@ -4859,7 +4886,7 @@
       "buildingType": "9-story, ~79-unit full-service condo (24-hr concierge, gym, 5,000 sq ft roof deck)",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $9,995, available now, 23 days on market, 'Pets allowed — cats and dogs allowed'",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $9,995, available now, 30 days on market, cats and dogs allowed",
       "sources": [
         {
           "label": "StreetEasy",
@@ -4907,7 +4934,7 @@
       "yearBuilt": 1925,
       "availableDate": null,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-248-w-35th-st-400",
       "title": "Garment District 1BR in new conversion of 1925 loft building — $4,000",
       "address": "248 West 35th Street",
@@ -4926,9 +4953,9 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "1925 16-story Garment District commercial loft building (office/commercial class) newly converted; high ceilings, large windows",
       "buildingType": "16-story former commercial loft building, new residential conversion, doorman, elevator",
-      "status": "Available",
+      "status": "Delisted",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $4,000 (cut from $4,100 on 11/28), available now, open house Sun 11/29 11 AM-7 PM",
+      "statusEvidence": "StreetEasy on 2026-12-06 shows 'Temporarily off market 12/4/2026' at $4,000 (7 days on market)",
       "sources": [
         {
           "label": "StreetEasy",
@@ -4973,7 +5000,7 @@
       "yearBuilt": 1925,
       "availableDate": null,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-248-w-35th-st-1005",
       "title": "Garment District 1BR loft conversion, high ceilings, large windows — $3,950",
       "address": "248 West 35th Street",
@@ -4994,7 +5021,7 @@
       "buildingType": "16-story former commercial loft building, new residential conversion, doorman, elevator",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $3,950 (raised from $3,700 on 11/11), available now, 102 days on market",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $3,950, available now, 109 days on market; last change +$250 on 11/11",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5039,7 +5066,7 @@
       "yearBuilt": 1926,
       "availableDate": null,
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-315-seventh-ave-3d",
       "title": "Chelsea Kheel Tower loft: 11'+ concrete ceilings, wall of windows, in-unit W/D",
       "address": "315 Seventh Avenue (Kheel Tower)",
@@ -5060,7 +5087,7 @@
       "buildingType": "21-story prewar loft-conversion condo, live-in super, 4 elevators",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy Chelsea loft+pets search on 2026-11-29 shows #3D active at $8,900 (BHS); BHS listing previously at $9,500 says pet-friendly building",
+      "statusEvidence": "StreetEasy Chelsea loft+pets search on 2026-12-06 shows #3D active at $8,900 (BHS, $600 price-drop badge); BHS page still shows the old $9,500, west-facing wall of windows, pet-friendly building",
       "sources": [
         {
           "label": "Brown Harris Stevens",
@@ -5109,7 +5136,7 @@
       "yearBuilt": 1915,
       "availableDate": "2027-01-04",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-78-franklin-st-4",
       "title": "Tribeca full-floor 2,000 sq ft loft, 1BR + den, in-unit W/D",
       "address": "78 Franklin Street",
@@ -5130,7 +5157,7 @@
       "buildingType": "5-unit, 6-story mixed-use loft building with elevator",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $15,500, available 1/4/2027, 6 days on market",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $15,500, available 1/4/2027, 13 days on market, no price changes",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5174,7 +5201,7 @@
       "yearBuilt": 1910,
       "availableDate": "2026-12-01",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "m-loft-59-crosby-st-2",
       "title": "SoHo cobblestone full-floor prewar loft: pressed-tin ceilings, painted brick, W/D",
       "address": "59 Crosby Street",
@@ -5195,7 +5222,7 @@
       "buildingType": "3-unit, 5-story mixed-use loft building with elevator",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active on 2026-11-29: $12,950 (cut $800 on 11/23 from $13,750), available 12/1/2026",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $12,950 (cut $800 on 11/23), available now, 20 days on market",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5258,7 +5285,7 @@
       "availableDate": "2026-12-11",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, available 12/11/2026, $3,495, 13 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, available 12/11/2026, $3,495, 20 days on market, no price change, 'Pets allowed' in policies, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5286,7 +5313,7 @@
         "amenities": 2
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5321,9 +5348,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 18 units), virtual doorman, on-site laundry",
       "yearBuilt": 1913,
       "availableDate": "2026-11-29",
-      "status": "Available",
+      "status": "Delisted",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $3,700 base / $3,289 net effective (2 months free, 18-mo), 13 days on market, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Delisted 12/2/2026'; landlord bumped the asking price to a placeholder $10,000 on the same day it was pulled. Rent kept at the last real asking price of $3,700 (net $3,289), checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5350,7 +5377,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5385,9 +5412,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 24 units), virtual doorman, courtyard, bike room",
       "yearBuilt": 1900,
       "availableDate": "2026-11-29",
-      "status": "Available",
+      "status": "Delisted",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $3,695 base / $3,618 net effective, 6 days on market, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Delisted 12/1/2026' at $3,695 base / $3,618 net after 8 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5416,7 +5443,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5450,20 +5477,25 @@
       "loftEvidence": "1920 building; renovated",
       "buildingType": "Prewar rental (7 stories, 33 units), live-in super, virtual doorman, laundry in building",
       "yearBuilt": 1920,
-      "availableDate": "2026-11-29",
+      "availableDate": "2026-12-15",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $3,950 total monthly price, 44 days on market, last price drop 11/19/2026, checked 2026-11-29",
+      "statusEvidence": "Old StreetEasy page for #10 shows 'Delisted 11/30/2026', but the same broker (Jonis Realty) relisted it the same day as #10A with identical description and price: $3,950 total monthly price, available 12/15/2026, 6 days on market, checked 2026-12-06",
       "sources": [
         {
-          "label": "StreetEasy",
+          "label": "StreetEasy (#10A relist)",
+          "url": "https://streeteasy.com/building/249-broome-street-new_york/10a"
+        },
+        {
+          "label": "StreetEasy (old #10 page)",
           "url": "https://streeteasy.com/building/249-broome-street-new_york/10"
         }
       ],
       "flags": [
         "Shown as 'total monthly price' - may include required fees; confirm base rent",
         "Went into contract 11/5/2026 and came back - ask why",
-        "Listing says 'Pet Friendly Bldg'; specific policy not shown"
+        "Listing says 'Pet Friendly Bldg'; specific policy not shown",
+        "Relisted 11/30 as unit '#10A' - same description and broker; confirm unit label"
       ],
       "concerns": [
         "Elevator not listed",
@@ -5481,7 +5513,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5516,9 +5548,9 @@
       "buildingType": "Prewar walk-up rental (5 stories, 17 units), virtual doorman",
       "yearBuilt": 1910,
       "availableDate": "2026-11-29",
-      "status": "Available",
+      "status": "Rented",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,000 (cut from $4,500 on 11/17/2026), 23 days on market, checked 2026-11-29",
+      "statusEvidence": "StreetEasy shows 'Rented 12/3/2026' after 27 days on market; asking price was set to a placeholder $10,000 when it was marked rented. Rent kept at the last real asking price of $4,000, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5545,7 +5577,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5582,7 +5614,7 @@
       "availableDate": "2026-12-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, available 12/1/2026, $4,400 (down from $5,000 in Oct), 42 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,400, 49 days on market, last cut 11/16, 'Pets allowed' in policies, open house Sun 12/6 11AM-6PM, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5610,7 +5642,7 @@
         "amenities": 3
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5644,10 +5676,10 @@
       "loftEvidence": "1905 building; exposed brick",
       "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
       "yearBuilt": 1905,
-      "availableDate": "2026-12-01",
+      "availableDate": "2026-12-06",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, available 12/1/2026, $4,300, 2 days on market, policy 'Cats only (no dogs)', checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,300, 9 days on market, policy 'Cats only (no dogs)'; home features now list 'Furnished', checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5657,7 +5689,8 @@
       "flags": [
         "Listed as 'Furnished' - confirm unfurnished option",
         "No laundry listed",
-        "Private outdoor space (terrace) listed - verify"
+        "Private outdoor space (terrace) listed - verify",
+        "StreetEasy now lists 'Furnished' - confirm whether unfurnished is an option"
       ],
       "concerns": [
         "No laundry information",
@@ -5675,7 +5708,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5692,7 +5725,7 @@
       "address": "126 MacDougal St",
       "unit": "1D",
       "neighborhood": "Greenwich Village",
-      "rent": 4590,
+      "rent": 4480,
       "netEffective": null,
       "concession": null,
       "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
@@ -5712,7 +5745,7 @@
       "availableDate": "2027-01-01",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, $4,590, 9 days on market, open house 11/30; listing says move-in Jan 1 no sooner, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, $4,480 (cut $110 from $4,590 on 12/2/2026), 16 days on market; listing still says move-in Jan 1 no sooner, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5741,11 +5774,15 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
           "rent": 4590
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 4480
         }
       ]
     },
@@ -5778,7 +5815,7 @@
       "availableDate": "2026-11-29",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base / $4,787 net effective, 16 days on market, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base / $4,787 net effective (0.5 month free, 12-mo), 23 days on market, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5805,7 +5842,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5842,7 +5879,7 @@
       "availableDate": "2026-11-29",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 12 days on market, policy 'Cats and dogs allowed', checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 19 days on market, policy 'Cats and dogs allowed', checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5868,7 +5905,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5905,7 +5942,7 @@
       "availableDate": "2026-11-29",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $5,000 base / $4,958 net effective, 16 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $5,000 base / $4,958 net effective, 23 days on market, 'Pets allowed' in policies, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5932,7 +5969,7 @@
         "amenities": 4
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -5969,7 +6006,7 @@
       "availableDate": "2026-11-29",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 11 days on market, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 18 days on market, no price change, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -5995,7 +6032,7 @@
         "amenities": 6
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -6032,7 +6069,7 @@
       "availableDate": "2026-11-29",
       "status": "Available",
       "verified": true,
-      "statusEvidence": "StreetEasy listing active, 'Available now', $5,195 base / $4,995 net effective, 16 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+      "statusEvidence": "StreetEasy listing active, 'Available now', $5,195 base / $4,995 net effective (0.5 month free, 13-mo), 23 days on market, 'Pets allowed' in policies, checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -6059,7 +6096,7 @@
         "amenities": 5
       },
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "priceHistory": [
         {
           "date": "2026-11-29",
@@ -6076,17 +6113,18 @@
       "monthlyFees": null,
       "sqft": null,
       "verified": true,
-      "status": "Available",
+      "status": "Rented",
       "flags": [
         "Description is the same boilerplate the agent uses for 30 Washington #6E",
-        "Only 3 listing photos; square footage not listed"
+        "Only 3 listing photos; square footage not listed",
+        "Rented 12/5/2026"
       ],
       "concerns": [
         "Agent asks for email-only contact",
         "Hurricane evacuation zone 1 (DUMBO waterfront)"
       ],
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-loft-25-washington-st-5l",
       "title": "DUMBO 1BR loft in 1902 Two Trees warehouse, in-unit W/D",
       "address": "25 Washington St",
@@ -6106,7 +6144,7 @@
       "buildingType": "Converted warehouse loft building (rental)",
       "yearBuilt": 1902,
       "availableDate": "2026-12-15",
-      "statusEvidence": "StreetEasy unit page shows Available 12/15/2026, listed today 11/29/2026, open house Sun 11/29 12-2 PM; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows 'Rented 12/5/2026' at $4,663 after 6 days on market; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -6140,17 +6178,18 @@
       "monthlyFees": null,
       "sqft": 695,
       "verified": true,
-      "status": "Available",
+      "status": "Delisted",
       "flags": [
         "Pet policy not stated on listing",
-        "Window AC units (no central air)"
+        "Window AC units (no central air)",
+        "RentHop shows LEASED / EXPIRED as of 2026-12-06"
       ],
       "concerns": [
         "Laundry is a common room on the floor, not in-unit",
         "Listing agent not ID-verified on RentHop"
       ],
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-loft-350-manhattan-ave-307",
       "title": "East Williamsburg 1BR in 1910 factory loft, exposed brick and original factory windows",
       "address": "350 Manhattan Ave",
@@ -6170,7 +6209,7 @@
       "buildingType": "Converted factory loft building",
       "yearBuilt": 1910,
       "availableDate": "2026-12-01",
-      "statusEvidence": "RentHop listing active, posted ~12 hours before check, Dec 1 move-in (MLS RLS20127414, Brick & Mortar LLC); not found on StreetEasy; checked 2026-11-29",
+      "statusEvidence": "RentHop listing now labeled 'LEASED / EXPIRED' at $4,000; no StreetEasy unit page (404); checked 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6214,7 +6253,7 @@
         "Far from subway (G about 0.6 mi)"
       ],
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-loft-10-grand-ave-707",
       "title": "Clinton Hill 2BR/2BA corner loft in 1935 former factory (Grand Avenue Lofts), in-unit W/D",
       "address": "10 Grand Ave",
@@ -6234,7 +6273,7 @@
       "buildingType": "Converted factory loft building (rental)",
       "yearBuilt": 1935,
       "availableDate": "Now",
-      "statusEvidence": "StreetEasy unit page shows Available now, $5,550 base / $4,933 net effective, 19 days on market; checked 2026-11-29. Pet policy from CityRealty/RentHop building records (cats and dogs allowed)",
+      "statusEvidence": "StreetEasy unit page shows Available now, $5,550 base / $4,933 net effective (2 months free, 18-mo lease), 26 days on market; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -6282,7 +6321,7 @@
         "Listing broker based in Lakewood, NJ"
       ],
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-loft-70-wyckoff-ave-g1",
       "title": "Bushwick 2BR loft in 1931 factory building, 18-ft ceilings, steps from L",
       "address": "70 Wyckoff Ave",
@@ -6302,7 +6341,7 @@
       "buildingType": "Converted industrial loft building (rental)",
       "yearBuilt": 1931,
       "availableDate": "Now",
-      "statusEvidence": "StreetEasy unit page shows Available now, $4,695 base / $4,304 net effective, listed 11/25/2026; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $4,695 base / $4,304 net effective (1 month free, 12-mo lease), listed 11/25/2026; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -6339,20 +6378,21 @@
       "status": "Available",
       "flags": [
         "Listing says 'similar photos being used while renovations are completed', so photos may not show this unit",
-        "Not currently on StreetEasy"
+        "Not currently on StreetEasy",
+        "Price cut $249 on 12/02/2026"
       ],
       "concerns": [
         "Pricey for laundry-in-building",
         "Unit under renovation"
       ],
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-loft-337-kent-ave-2e",
       "title": "South Williamsburg 1BR industrial loft, exposed brick and beams, no fee",
       "address": "337 Kent Ave",
       "unit": "2E",
       "neighborhood": "Williamsburg",
-      "rent": 5999,
+      "rent": 5750,
       "brokerFee": "No fee",
       "beds": 1,
       "bedLabel": "1 BR",
@@ -6366,7 +6406,7 @@
       "buildingType": "Converted industrial loft building (rental)",
       "yearBuilt": 1900,
       "availableDate": "Now",
-      "statusEvidence": "RentHop listing active, posted 4 days ago, immediate move-in (Real Street); StreetEasy unit page only shows a 2018 rental; checked 2026-11-29",
+      "statusEvidence": "RentHop listing active at $5,750 (no fee, immediate move-in); Linecity shows rent drop from $5,999 to $5,750 on 12/02/2026, available now; checked 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6388,6 +6428,10 @@
         {
           "date": "2026-11-29",
           "rent": 5999
+        },
+        {
+          "date": "2026-12-06",
+          "rent": 5750
         }
       ]
     },
@@ -6409,7 +6453,7 @@
         "Waterfront flood zone"
       ],
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-loft-475-kent-ave-608",
       "title": "Williamsburg waterfront 2BR/2BA loft in 1911 factory (475 Kent), in-unit W/D",
       "address": "475 Kent Ave",
@@ -6429,7 +6473,7 @@
       "buildingType": "Converted factory loft building (rental)",
       "yearBuilt": 1911,
       "availableDate": "2026-12-01",
-      "statusEvidence": "StreetEasy unit page shows Available 12/1/2026, $9,500, 19 days on market, no price changes; checked 2026-11-29",
+      "statusEvidence": "StreetEasy unit page shows Available now, $9,500, 26 days on market, no price changes; checked 2026-12-06",
       "sources": [
         {
           "label": "StreetEasy",
@@ -6465,9 +6509,9 @@
       "netEffective": null,
       "concession": null,
       "verified": true,
-      "status": "Available",
+      "status": "Delisted",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-93-1st-pl-3r",
       "title": "Prewar Carroll Gardens townhouse 1BR with stacked W/D and 10' ceilings",
       "address": "93 1st Place",
@@ -6485,7 +6529,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "Prewar (1900) 4-story townhouse; 10'+ ceilings, sunken living room, hardwood floors",
       "buildingType": "Prewar townhouse walk-up (4 floors / 6 units)",
-      "statusEvidence": "Linecity listing (Compass, Yosef Amresh) shows $3,950, 'Available Now', 'Updated 3 days ago', schema availability InStock, fetched 2026-11-29",
+      "statusEvidence": "Linecity now shows 'Off Market'; Sidewalk rental history shows 'Dec 1, 2026 Off market', status 'Leased or off market', 'No longer available', fetched 2026-12-06. Likely rented but not confirmed",
       "sources": [
         {
           "label": "Linecity (Compass)",
@@ -6531,7 +6575,7 @@
       "verified": true,
       "status": "Available",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-sixth-ave-park-slope-3b",
       "title": "Cheap Park Slope limestone 1BR two blocks from Prospect Park",
       "address": "Sixth Avenue (exact number withheld)",
@@ -6549,7 +6593,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "Charming limestone row house; hardwood floors",
       "buildingType": "Limestone walk-up",
-      "statusEvidence": "RentHop listing active at $3,600 ('Posted 1 day ago, Dec 15 Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $3,600 no fee ('Posted 1 day ago, Dec 15 Move-In'), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6597,7 +6641,7 @@
       "verified": true,
       "status": "Available",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-184-eagle-st",
       "title": "Greenpoint 1BR with in-unit W/D, floor-to-ceiling windows, 2 months free",
       "address": "184 Eagle Street",
@@ -6615,7 +6659,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "None — renovated elevator building; high ceilings",
       "buildingType": "Elevator rental building",
-      "statusEvidence": "RentHop listing active at $3,750 net / $4,500 gross ('Posted 17 hours ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active: $3,750 net effective, $4,500 gross, 2 months free on 12-month lease ('Posted 17 hours ago'), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6662,7 +6706,7 @@
       "verified": true,
       "status": "Available",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-dean-st-451",
       "title": "Prospect Heights 1BR with in-home W/D in full-service Pacific Park tower",
       "address": "Dean St (exact number withheld)",
@@ -6680,7 +6724,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "None — new-construction tower; high ceilings",
       "buildingType": "New-construction doorman/elevator rental",
-      "statusEvidence": "RentHop listing active at $4,069 net ('Posted 4 days ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active: $4,069 net, gross $4,215 (1 month OP + 1 month free on select 1BRs) ('Posted 4 days ago'), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6728,7 +6772,7 @@
       "verified": true,
       "status": "Available",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-vanderbilt-ave-27g",
       "title": "High-floor 1BR on Vanderbilt Ave with gym and roof deck",
       "address": "Vanderbilt Avenue (exact number withheld)",
@@ -6746,7 +6790,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "None — modern high-rise",
       "buildingType": "Modern elevator rental high-rise",
-      "statusEvidence": "RentHop listing active at $4,195 ('Posted 6 hours ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $4,195 no fee ('Posted 2 hours ago'); Sidewalk also lists 545 Vanderbilt Ave #27G at $4,195, fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6793,7 +6837,7 @@
       "verified": true,
       "status": "Available",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-52-4th-ave-803",
       "title": "New Boerum Hill 1BR with in-unit W/D and private balcony at The Eleanor",
       "address": "52 4th Avenue",
@@ -6811,7 +6855,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "None — brand-new development",
       "buildingType": "New-construction elevator rental (The Eleanor)",
-      "statusEvidence": "RentHop listing active at $4,450 ('Posted 1 day ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active, headline $4,450 no fee ('Posted 1 day ago, Immediate Move-In'), but description now says 'Rent $4,300' — confirm which is current, fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6820,7 +6864,8 @@
       ],
       "flags": [
         "Price conflict: header says $4,450 but description says 'Rent $4,300' — confirm",
-        "Listing says no management, amenity or pet fees"
+        "Listing says no management, amenity or pet fees",
+        "Headline $4,450 vs description 'Rent $4,300' — confirm"
       ],
       "concerns": [
         "On busy 4th Ave near Atlantic",
@@ -6855,9 +6900,9 @@
       "netEffective": null,
       "concession": null,
       "verified": true,
-      "status": "Available",
+      "status": "Rented",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-210-greenpoint-ave-6i",
       "title": "New Greenpoint 1BR with in-unit W/D and floor-to-ceiling windows",
       "address": "210 Greenpoint Avenue",
@@ -6875,7 +6920,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "None — new luxury building",
       "buildingType": "New-construction elevator rental",
-      "statusEvidence": "RentHop listing active at $4,500 ('Posted 2 days ago, Jan 1 Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing now shows 'LEASED / EXPIRED' (was $4,500 Available on 2026-11-29), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6919,7 +6964,7 @@
       "verified": true,
       "status": "Available",
       "firstSeen": "2026-11-29",
-      "lastChecked": "2026-11-29",
+      "lastChecked": "2026-12-06",
       "id": "b-apt-blue-slip-33e",
       "title": "High-floor Greenpoint Landing 1BR with in-unit W/D and pool",
       "address": "Blue Slip (exact number withheld)",
@@ -6937,7 +6982,7 @@
       "bedroomWindow": "Unknown",
       "loftEvidence": "None — waterfront high-rise",
       "buildingType": "Full-service waterfront high-rise",
-      "statusEvidence": "RentHop listing active at $5,510 ('Posted 5 hours ago, Immediate Move-In'), fetched 2026-11-29",
+      "statusEvidence": "RentHop listing active at $5,510 no fee ('Posted 6 hours ago', 647 sf, in-unit W/D, cats & dogs welcome), fetched 2026-12-06",
       "sources": [
         {
           "label": "RentHop",
@@ -6971,16 +7016,2854 @@
           "rent": 5510
         }
       ]
+    },
+    {
+      "id": "m-loft-143-w-21st-st-5",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "Original Chelsea loft: exposed brick, wide-plank floors, in-unit W/D, 1BR + office",
+      "address": "143 West 21st Street",
+      "unit": "5",
+      "neighborhood": "Chelsea",
+      "rent": 6650,
+      "beds": 2,
+      "bedLabel": "2 BR (or 1 BR + office)",
+      "baths": 1,
+      "sqft": 1200,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Top-floor unit (5 of 5 stories); exposure not stated",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Listing: 'Oversized Original Loft' with original wide-plank hardwood floors, exposed brick, soaring ceilings; 1910 5-unit loft co-op",
+      "buildingType": "5-unit, 5-story prewar co-op",
+      "yearBuilt": 1910,
+      "availableDate": "2026-12-06",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $6,650, available now, listed 12/1/2026 (Corcoran), 5 days on market; appears in StreetEasy Chelsea loft+pets search",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/143-west-21-street-new_york/5"
+        }
+      ],
+      "flags": [
+        "Private roof deck listed in home features",
+        "Co-op — board approval likely"
+      ],
+      "concerns": [
+        "Pet policy inferred from StreetEasy pets filter only; unit page shows no policy",
+        "Elevator not confirmed — may be a walk-up",
+        "One bath"
+      ],
+      "fit": "Best value genuine loft found today: original brick-and-plank loft in prime Chelsea with in-unit W/D at $6,650, usable as a 1BR + office.",
+      "scores": {
+        "loft": 9,
+        "laundry": 10,
+        "light": 6,
+        "cats": 5,
+        "price": 8,
+        "bedroom": 8,
+        "location": 9,
+        "amenities": 5
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 6650
+        }
+      ]
+    },
+    {
+      "id": "m-loft-43-e-30th-st-9b",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "Park South Lofts corner 1BR with 10.5' ceilings and in-unit W/D",
+      "address": "43 East 30th Street (Park South Lofts)",
+      "unit": "9B",
+      "neighborhood": "NoMad",
+      "rent": 7250,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 840,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "High-floor corner, south and west exposures, deep-set windows with city views",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Pre-war (1922) loft conversion; 10.5' ceilings, deep-set oversized windows, 'industrial loft aesthetic'",
+      "buildingType": "Boutique pre-war condo conversion, doorman, ~34-40 units",
+      "yearBuilt": 1922,
+      "availableDate": "2027-01-01",
+      "statusEvidence": "Corcoran listing active on 2026-12-06: $7,250, new 12/1, open house Sun Dec 6 1-2 PM, available 1/1/2027; also in StreetEasy Flatiron loft+pets search",
+      "sources": [
+        {
+          "label": "Corcoran",
+          "url": "https://www.corcoran.com/listing/for-rent/43-east-30th-street-9b-manhattan-ny-10016/24103512/regionId/1"
+        },
+        {
+          "label": "Samaki (MLS RLS20128504)",
+          "url": "https://www.samaki.com/en/prop/42416009/43-east-30th-street"
+        }
+      ],
+      "flags": [
+        "Some images virtually staged",
+        "Condo fees: $500 move-in, $500 application, $500 refundable deposit"
+      ],
+      "concerns": [
+        "Renovated interior — loft character is mostly volume/windows rather than brick/columns",
+        "Condo board application"
+      ],
+      "fit": "Strong mid-priced match: real pre-war loft volume, corner light, in-unit W/D and a true 1BR at $7,250.",
+      "scores": {
+        "loft": 6,
+        "laundry": 10,
+        "light": 9,
+        "cats": 6,
+        "price": 7,
+        "bedroom": 8,
+        "location": 7,
+        "amenities": 6
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 7250
+        }
+      ]
+    },
+    {
+      "id": "m-loft-420-w-25th-st-2d",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "LOFT25 1BR + bedroom-sized office, 11' ceilings, W/D",
+      "address": "420 West 25th Street (Loft 25)",
+      "unit": "2D",
+      "neighborhood": "West Chelsea",
+      "rent": 9495,
+      "beds": 1,
+      "bedLabel": "1 BR + office",
+      "baths": 2,
+      "sqft": 1339,
+      "laundry": "In-unit",
+      "pets": "Cats allowed",
+      "threeCats": "Confirm with broker",
+      "light": "North-facing, oversized windows overlooking treetops",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1912 warehouse conversion (Loft 25); 11' ceilings, oversized windows",
+      "buildingType": "79-unit full-service condo, doorman, gym, roof deck",
+      "yearBuilt": 1912,
+      "availableDate": "2026-12-06",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $9,495, available now, listed 12/3/2026 (BHS), first open house Mon Dec 7 3:30-4:45 PM; cats and dogs allowed",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/loft-25/2d"
+        }
+      ],
+      "flags": [
+        "Same building as tracked unit 6C",
+        "Low floor (2nd)"
+      ],
+      "concerns": [
+        "North-facing",
+        "Rented 9/2026 at the same price and back already"
+      ],
+      "fit": "Well-sized 1BR + office in a real warehouse conversion with cats allowed and W/D; ~$500 cheaper than 6C upstairs.",
+      "scores": {
+        "loft": 7,
+        "laundry": 10,
+        "light": 5,
+        "cats": 7,
+        "price": 5,
+        "bedroom": 9,
+        "location": 8,
+        "amenities": 8
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 9495
+        }
+      ]
+    },
+    {
+      "id": "m-loft-252-seventh-ave-8v",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "Chelsea Mercantile 1,521 sf 1BR loft with original columns",
+      "address": "252 Seventh Avenue (Chelsea Mercantile)",
+      "unit": "8V",
+      "neighborhood": "Chelsea",
+      "rent": 10500,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 2,
+      "sqft": 1521,
+      "laundry": "In-unit",
+      "pets": "Cats allowed",
+      "threeCats": "Confirm with broker",
+      "light": "South-facing living/dining, oversized windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1908-1910 industrial building conversion; 11' ceilings, two original architectural columns, oversized windows",
+      "buildingType": "352-unit full-service condo (doorman, gym, roof deck, garage)",
+      "yearBuilt": 1910,
+      "availableDate": "2027-03-01",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $10,500, available 3/1/2027, listed 12/3/2026 (Fifth & Forever), cats and dogs allowed",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/chelsea-mercantile/8v"
+        }
+      ],
+      "flags": [
+        "Available March 1 — later than most",
+        "Building has pet fee history ($250/mo on another unit) and heavy condo move-in fees"
+      ],
+      "concerns": [
+        "Pricey",
+        "Big full-service building — less boutique loft feel"
+      ],
+      "fit": "Big, bright 1BR with genuine columns and W/D in a pet-friendly full-service loft condo; strong but expensive and not available until March.",
+      "scores": {
+        "loft": 7,
+        "laundry": 10,
+        "light": 8,
+        "cats": 7,
+        "price": 4,
+        "bedroom": 8,
+        "location": 8,
+        "amenities": 9
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 10500
+        }
+      ]
+    },
+    {
+      "id": "m-loft-640-broadway-7b",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": 10389,
+      "concession": "1 month free on 18-month lease",
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "NoHo cast-iron 1BR loft: 12' barrel-vaulted ceilings, nine arched windows, W/D",
+      "address": "640 Broadway",
+      "unit": "7B",
+      "neighborhood": "NoHo",
+      "rent": 11000,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Unknown",
+      "threeCats": "Confirm with broker",
+      "light": "Nine oversized arched windows, 'beautiful natural light'",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1900 landmark building at Broadway & Bleecker; 12' barrel-vaulted ceilings, nine oversized arched windows, solid oak floors",
+      "buildingType": "21-unit, 9-story condo with elevator, virtual doorman, gym",
+      "yearBuilt": 1900,
+      "availableDate": "2026-12-15",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $11,000 base ($10,389 net effective, 1 month free on 18 months), available 12/15/2026, listed 12/4/2026 (REAL New York)",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/640-broadway-new_york/7b"
+        }
+      ],
+      "flags": [
+        "Net-effective vs base rent differ — base is $11,000"
+      ],
+      "concerns": [
+        "Pet policy not shown",
+        "Rented at $8,500 in 2024 — steep increase"
+      ],
+      "fit": "Architecturally the most striking new 1BR (barrel vaults + arched windows) with W/D, but pricey and pet policy needs confirming.",
+      "scores": {
+        "loft": 9,
+        "laundry": 10,
+        "light": 9,
+        "cats": 3,
+        "price": 3,
+        "bedroom": 7,
+        "location": 10,
+        "amenities": 6
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 11000
+        }
+      ]
+    },
+    {
+      "id": "m-loft-52-bond-st-garden",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "NoHo 1,800 sf garden loft 1BR/2BA with 450 sf outdoor space",
+      "address": "52 Bond Street",
+      "unit": "GARDEN",
+      "neighborhood": "NoHo",
+      "rent": 11995,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 2,
+      "sqft": 1800,
+      "laundry": "In-unit",
+      "pets": "Unknown",
+      "threeCats": "Confirm with broker",
+      "light": "Garden level — light likely limited",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1910 5-unit building; StreetEasy tags as Loft; expansive 1,800+ sf open interior",
+      "buildingType": "5-unit, 3-story rental building",
+      "yearBuilt": 1910,
+      "availableDate": "2026-12-06",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $11,995, available now, 54 days on market, no price changes (Compass)",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/52-bond-street-new_york/garden"
+        }
+      ],
+      "flags": [
+        "Garden/lower level — verify windows and light",
+        "Mixed-use considered case by case"
+      ],
+      "concerns": [
+        "Loft character not described in detail",
+        "Pet policy unknown",
+        "Expensive"
+      ],
+      "fit": "Huge NoHo space with private garden and W/D, but garden-level light and thin loft evidence make it a secondary option.",
+      "scores": {
+        "loft": 5,
+        "laundry": 10,
+        "light": 4,
+        "cats": 3,
+        "price": 3,
+        "bedroom": 7,
+        "location": 10,
+        "amenities": 5
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 11995
+        }
+      ]
+    },
+    {
+      "id": "m-loft-296-elizabeth-st-5r",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "NoHo boutique studio loft with private terrace and in-unit W/D",
+      "address": "296 Elizabeth Street",
+      "unit": "5R",
+      "neighborhood": "NoHo",
+      "rent": 5500,
+      "beds": 0,
+      "bedLabel": "Studio",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Unknown",
+      "threeCats": "Confirm with broker",
+      "light": "Sunny eastern views, skyline",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Marketed as 'loft-style' in a 1900 4-unit elevator building; limited detail on industrial features",
+      "buildingType": "4-unit, 5-story mixed-use elevator building",
+      "yearBuilt": 1900,
+      "availableDate": "2026-12-06",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $5,500, available now, 93 days on market (Weichert)",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/296-elizabeth-street-new_york/5r"
+        }
+      ],
+      "flags": [
+        "'Loft-style' marketing — genuine loft character unconfirmed",
+        "Studio — no separate bedroom",
+        "Private terrace"
+      ],
+      "concerns": [
+        "Studio",
+        "Pet policy unknown",
+        "93 days on market — room to negotiate"
+      ],
+      "fit": "Affordable NoHo unit with terrace and W/D, but it's a studio with only 'loft-style' evidence; include as a budget fallback.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 7,
+        "cats": 3,
+        "price": 7,
+        "bedroom": 2,
+        "location": 10,
+        "amenities": 5
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 5500
+        }
+      ]
+    },
+    {
+      "id": "m-loft-108-wooster-st-2b",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "Classic SoHo artist's loft studio, 1,200 sf, 11.5' ceilings, W/D",
+      "address": "108 Wooster Street",
+      "unit": "2B",
+      "neighborhood": "SoHo",
+      "rent": 9000,
+      "beds": 0,
+      "bedLabel": "Studio (open loft)",
+      "baths": 1,
+      "sqft": 1200,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Three towering west-facing windows (~8') onto Wooster St",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1889 manufacturing building on cobblestone Wooster St; 11.5' ceilings, brick walls, 8' windows — true artist loft",
+      "buildingType": "29-unit, 6-story prewar elevator co-op, virtual doorman",
+      "yearBuilt": 1889,
+      "availableDate": "2027-01-15",
+      "statusEvidence": "2026-12-06: BHS rental (MLS RLS20128528) listed ~12/4 at $9,000, available 1/15/2027, no board approval; appears in StreetEasy SoHo loft+pets search at $9,000; unit is also listed for sale ($2M)",
+      "sources": [
+        {
+          "label": "Samaki (MLS RLS20128528)",
+          "url": "https://www.samaki.com/en/prop/42415990/108-wooster-street"
+        },
+        {
+          "label": "StreetEasy (sale listing, same unit)",
+          "url": "https://streeteasy.com/building/108-wooster-street-new_york/2b"
+        }
+      ],
+      "flags": [
+        "Studio — open sleeping area, no separate bedroom",
+        "Tenants in place — limited showings",
+        "Unit simultaneously for sale"
+      ],
+      "concerns": [
+        "Expensive for a studio",
+        "Sale could affect lease terms"
+      ],
+      "fit": "Textbook SoHo loft with cats allowed and W/D, but $9,000 for an open studio limits it to an 'unusually strong' exception.",
+      "scores": {
+        "loft": 10,
+        "laundry": 10,
+        "light": 8,
+        "cats": 7,
+        "price": 4,
+        "bedroom": 3,
+        "location": 10,
+        "amenities": 4
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 9000
+        }
+      ]
+    },
+    {
+      "id": "m-loft-110-w-32nd-st-7k",
+      "list": "manhattan-loft",
+      "borough": "Manhattan",
+      "category": "loft",
+      "netEffective": 3857,
+      "concession": "2 months free on 14-month lease",
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "status": "Available",
+      "verified": true,
+      "lastChecked": "2026-12-06",
+      "title": "Penn Lofts 1BR conversion with in-unit W/D and 2 months free",
+      "address": "110 West 32nd Street (Penn Lofts)",
+      "unit": "7K",
+      "neighborhood": "Midtown South",
+      "rent": 4500,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Brand-new windows; exposure not stated",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1920 commercial building newly converted to rentals ('Penn Lofts'); StreetEasy tags as Loft but listing gives no exposed brick/column detail",
+      "buildingType": "77-unit, 8-story conversion with part-time doorman, roof deck",
+      "yearBuilt": 1920,
+      "availableDate": "2026-12-06",
+      "statusEvidence": "StreetEasy listing active on 2026-12-06: $4,500 base ($3,857 net effective), cut $200 on 11/30, available now, 54 days on market (Corcoran)",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/110-west-32-street-new_york/7k"
+        }
+      ],
+      "flags": [
+        "Possible 'loft' marketing on a new gut conversion — verify character in person",
+        "Net-effective $3,857 vs base $4,500",
+        "Other lines available: 3J $4,600, 3E $5,000, 7H $6,000"
+      ],
+      "concerns": [
+        "Herald Square location outside priority areas",
+        "Pet policy from StreetEasy pets filter only"
+      ],
+      "fit": "Cheapest 1BR with in-unit W/D found today; loft character is unproven, so treat like 248 W 35th — a budget option to inspect.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 5,
+        "cats": 5,
+        "price": 10,
+        "bedroom": 7,
+        "location": 5,
+        "amenities": 6
+      },
+      "firstSeen": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4500
+        }
+      ]
+    },
+    {
+      "id": "m-apt-543-e-5th-st-2",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Cheap prewar East Village 1BR with combo W/D in unit",
+      "address": "543 E 5th St",
+      "unit": "2",
+      "neighborhood": "East Village",
+      "rent": 3300,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee (direct management)",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1900 tenement walk-up; renovated, no prewar details described",
+      "buildingType": "Prewar walk-up rental (6 stories, 22 units)",
+      "yearBuilt": 1900,
+      "availableDate": "2027-01-01",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, available 1/1/2027, $3,300, listed 12/2/2026 (4 days on market), open houses from Mon 12/7, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/543-east-5-street-new_york/2"
+        }
+      ],
+      "flags": [
+        "Listing says 'Bring your pets! Max 2' - three cats would exceed the stated limit; ask the landlord",
+        "Combo washer/dryer unit (single machine), not a stacked pair"
+      ],
+      "concerns": [
+        "Half-size fridge",
+        "Small (3 rooms), likely walk-up",
+        "Wants a 1/1 start date"
+      ],
+      "fit": "Cheapest W/D-in-unit 1BR found this week in a good East Village block, but the 2-pet cap is a real obstacle for three cats.",
+      "scores": {
+        "loft": 3,
+        "laundry": 9,
+        "light": 4,
+        "cats": 2,
+        "price": 10,
+        "bedroom": 5,
+        "location": 7,
+        "amenities": 1
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3300
+        }
+      ]
+    },
+    {
+      "id": "m-apt-438-e-13th-st-apta4",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "East Village 1BR relisted near Tompkins at $3,995 with 1 month free",
+      "address": "438 E 13th St",
+      "unit": "APTA4",
+      "neighborhood": "East Village",
+      "rent": 3995,
+      "netEffective": 3662,
+      "concession": "1 month free on 12-month lease",
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1900 prewar walk-up; renovated interiors",
+      "buildingType": "Prewar walk-up rental (5 stories, 20 units)",
+      "yearBuilt": 1900,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "Shown as active on StreetEasy search results and the 438 E 13th St building page: '#APTA4', $3,995 base / $3,662 net (1 month free, 12-mo), Urban Choice LLC. Unit page URL did not load, so details are thin; checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy building page",
+          "url": "https://streeteasy.com/building/438-east-13-street-new_york"
+        }
+      ],
+      "flags": [
+        "Possibly the same apartment as previously tracked #4A (same broker, delisted 12/2 at $4,095); StreetEasy history shows an 'A4' as a first-floor unit, so may be different",
+        "Appeared in StreetEasy W/D-in-unit + pets-allowed filter; unit page not loaded"
+      ],
+      "concerns": [
+        "Unit identity unclear",
+        "Walk-up"
+      ],
+      "fit": "Low price with a concession near Tompkins Square; worth a call to confirm which unit it is and the floor.",
+      "scores": {
+        "loft": 3,
+        "laundry": 10,
+        "light": 5,
+        "cats": 4,
+        "price": 9,
+        "bedroom": 6,
+        "location": 8,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3995
+        }
+      ]
+    },
+    {
+      "id": "m-apt-751-e-6th-st-5b",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Niko East Village 1BR with W/D in elevator/doorman building",
+      "address": "751 E 6th St",
+      "unit": "5B",
+      "neighborhood": "East Village",
+      "rent": 4350,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "2016 postwar building; no prewar character",
+      "buildingType": "Postwar elevator rental, doorman, gym, roof deck (12 stories, 110 units)",
+      "yearBuilt": 2016,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,350, 20 days on market, no price change, 'Pets allowed' in policies, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/niko-east-village/5b"
+        }
+      ],
+      "flags": [
+        "Lead from last update - confirmed live"
+      ],
+      "concerns": [
+        "Far east (Ave C/D); 0.6 mi to nearest subway",
+        "New construction, no prewar character"
+      ],
+      "fit": "Explicitly pet-friendly with in-unit W/D and full amenities at a moderate price; the location is the trade-off.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 5,
+        "cats": 5,
+        "price": 8,
+        "bedroom": 7,
+        "location": 5,
+        "amenities": 8
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4350
+        }
+      ]
+    },
+    {
+      "id": "m-apt-132-eldridge-st-5a",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Sun-drenched LES 1BR with 5 windows and W/D in unit",
+      "address": "132 Eldridge St",
+      "unit": "5A",
+      "neighborhood": "Lower East Side",
+      "rent": 4495,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Listing: '5 massive windows', 'sun drenched'",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1900 co-op walk-up; renovated interior, soaker tub",
+      "buildingType": "Prewar co-op walk-up (6 stories, 15 units), live-in super",
+      "yearBuilt": 1900,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,495, 11 days on market, no price change, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/128-eldridge-street-new_york/5a"
+        }
+      ],
+      "flags": [
+        "Lead from last update - confirmed live (separate from #5, which rented 10/21 at $4,795)",
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+        "Co-op - board approval may apply"
+      ],
+      "concerns": [
+        "Walk-up ('only 2 flights up')",
+        "Building has open HPD violations per third-party data"
+      ],
+      "fit": "Strong light and a king-size bedroom with in-unit W/D at a mid price; confirm cat policy with the co-op.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 9,
+        "cats": 4,
+        "price": 7,
+        "bedroom": 8,
+        "location": 7,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4495
+        }
+      ]
+    },
+    {
+      "id": "m-apt-251-e-2nd-st-8b",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Stella LES south-facing 1BR, floor-to-ceiling windows, W/D",
+      "address": "251 E 2nd St",
+      "unit": "8B",
+      "neighborhood": "East Village",
+      "rent": 5595,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown (some listings say no fee)",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 594,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "South-facing, floor-to-ceiling windows (per RentHop/StreetEasy)",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "2020 new construction; no prewar character",
+      "buildingType": "Postwar elevator rental, virtual doorman, gym, roof deck (10 stories, 45 units)",
+      "yearBuilt": 2020,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $5,595, 152 days on market, last cut 9/28/2026, 'Pets allowed' in policies, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/stella-les/8b"
+        },
+        {
+          "label": "RentHop",
+          "url": "https://www.renthop.com/listings/251-east-2nd-street/8b/76754168"
+        }
+      ],
+      "flags": [
+        "Lead from last update - confirmed live",
+        "Conflicting pet info: StreetEasy says pets allowed, a Rentberry syndication says 'No pets'",
+        "152 days on market - strong negotiating position"
+      ],
+      "concerns": [
+        "Pricey for 594 sq ft",
+        "New construction"
+      ],
+      "fit": "Very bright with good amenities, but above budget and stale; worth an offer below asking if cats are confirmed.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 9,
+        "cats": 4,
+        "price": 4,
+        "bedroom": 6,
+        "location": 7,
+        "amenities": 8
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 5595
+        }
+      ]
+    },
+    {
+      "id": "m-apt-35-essex-st-7b",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Delancey Crossing 1BR with western views, oversized windows, W/D",
+      "address": "35 Essex St",
+      "unit": "7B",
+      "neighborhood": "Lower East Side",
+      "rent": 4200,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Cats allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Western views, oversized windows, sunsets",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1910 building; hardwood floors, separate kitchen",
+      "buildingType": "Prewar elevator rental (9 stories, 30 units), live-in super, roof deck",
+      "yearBuilt": 1910,
+      "availableDate": "2027-01-15",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, available 1/15/2027, $4,200, 4 days on market, open house Sun 12/6 3-5PM; BHS syndication says 'Cats allowed; no dogs', checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/delancey-crossing/7b"
+        },
+        {
+          "label": "BHS via Samaki",
+          "url": "https://www.samaki.com/en/prop/42416544/35-essex-street"
+        }
+      ],
+      "flags": [
+        "Cats explicitly allowed (no dogs) per listing text"
+      ],
+      "concerns": [
+        "Jan 15 move-in",
+        "Tenant pays gas heat and electric"
+      ],
+      "fit": "One of the best values: explicitly cat-friendly, elevator, in-unit W/D and good western light for $4,200.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 8,
+        "cats": 7,
+        "price": 9,
+        "bedroom": 7,
+        "location": 7,
+        "amenities": 5
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4200
+        }
+      ]
+    },
+    {
+      "id": "m-apt-223-w-16th-st-2v",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Renovated true 1BR with W/D on tree-lined Chelsea block",
+      "address": "223 W 16th St",
+      "unit": "2V",
+      "neighborhood": "Chelsea",
+      "rent": 4325,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No broker fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown; city view",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1915 walk-up; renovated, no prewar details described",
+      "buildingType": "Prewar walk-up rental (5 stories, 15 units)",
+      "yearBuilt": 1915,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,325 (cut from $4,365 on 12/4), 6 days on market, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/223-west-16-street-new_york/2v"
+        }
+      ],
+      "flags": [
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+        "In-person showings only; no floor plan"
+      ],
+      "concerns": [
+        "No floor plan or video",
+        "Walk-up"
+      ],
+      "fit": "Well-priced true 1BR with in-unit laundry in a great Chelsea location; light unknown.",
+      "scores": {
+        "loft": 3,
+        "laundry": 10,
+        "light": 5,
+        "cats": 4,
+        "price": 8,
+        "bedroom": 7,
+        "location": 9,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4325
+        }
+      ]
+    },
+    {
+      "id": "m-apt-253-w-15th-st-28",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Renovated Chelsea 1BR with Smeg kitchen and in-unit laundry",
+      "address": "253 W 15th St",
+      "unit": "28",
+      "neighborhood": "Chelsea",
+      "rent": 4495,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1901 walk-up; renovated interior",
+      "buildingType": "Prewar walk-up rental (5 stories, 20 units)",
+      "yearBuilt": 1901,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,495, 6 days on market, no price change, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/253-west-15-street-new_york/28"
+        }
+      ],
+      "flags": [
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+      ],
+      "concerns": [
+        "Light unknown",
+        "Walk-up"
+      ],
+      "fit": "Solid Chelsea 1BR with in-unit laundry from Monday Morning Management at a mid price.",
+      "scores": {
+        "loft": 3,
+        "laundry": 10,
+        "light": 5,
+        "cats": 4,
+        "price": 7,
+        "bedroom": 7,
+        "location": 9,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4495
+        }
+      ]
+    },
+    {
+      "id": "m-apt-43-w-16th-st-10a",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "South-facing light-flooded Flatiron 1BR in elevator building",
+      "address": "43 W 16th St",
+      "unit": "10A",
+      "neighborhood": "Flatiron",
+      "rent": 4700,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In building",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "South-facing, 'light-flooded', 10th floor",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1911 building, renovated 2014; high ceilings, plank floors",
+      "buildingType": "Prewar elevator rental, virtual doorman (12 stories, 95 units)",
+      "yearBuilt": 1911,
+      "availableDate": "2026-12-16",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, available 12/16/2026, $4,700, listed 12/5/2026, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/43-west-16-street-new_york/10a"
+        }
+      ],
+      "flags": [
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+      ],
+      "concerns": [
+        "No in-unit laundry"
+      ],
+      "fit": "High-floor, south-facing light in an elevator building; laundry is in the building only.",
+      "scores": {
+        "loft": 4,
+        "laundry": 5,
+        "light": 9,
+        "cats": 4,
+        "price": 7,
+        "bedroom": 6,
+        "location": 9,
+        "amenities": 5
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4700
+        }
+      ]
+    },
+    {
+      "id": "m-apt-246-mott-st-8",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Nolita 1BR with balcony, exposed brick and W/D",
+      "address": "246 Mott St",
+      "unit": "8",
+      "neighborhood": "Nolita",
+      "rent": 4995,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown; city view, private balcony",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1897 building; exposed brick, high ceilings",
+      "buildingType": "Prewar walk-up rental (6 stories, 74 units)",
+      "yearBuilt": 1897,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 total monthly price, 81 days on market, cut $200 on 11/12, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/246-mott-street-new_york/8"
+        }
+      ],
+      "flags": [
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+        "Price shown is total monthly price incl. required fees",
+        "81 days on market - negotiable"
+      ],
+      "concerns": [
+        "Walk-up"
+      ],
+      "fit": "Prewar character plus a private balcony and in-unit laundry in prime Nolita.",
+      "scores": {
+        "loft": 6,
+        "laundry": 10,
+        "light": 5,
+        "cats": 4,
+        "price": 5,
+        "bedroom": 6,
+        "location": 9,
+        "amenities": 3
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4995
+        }
+      ]
+    },
+    {
+      "id": "m-apt-250-mott-st-8",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Nolita 1BR with exposed brick, high ceilings and W/D",
+      "address": "250 Mott St",
+      "unit": "8",
+      "neighborhood": "Nolita",
+      "rent": 4995,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Exposed brick, high ceilings, marble bath",
+      "buildingType": "Prewar walk-up rental",
+      "yearBuilt": null,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 32 days on market, no price change; listing says 'Pet friendly building', checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/250-mott-street-new_york/8"
+        }
+      ],
+      "flags": [
+        "Listing text mentions 'Theatre District' - likely copy-paste error, verify photos are this unit"
+      ],
+      "concerns": [
+        "Walk-up",
+        "Building data sparse"
+      ],
+      "fit": "Prewar Nolita 1BR with brick and in-unit laundry; similar to its 248/252 Mott neighbors.",
+      "scores": {
+        "loft": 6,
+        "laundry": 10,
+        "light": 5,
+        "cats": 5,
+        "price": 5,
+        "bedroom": 6,
+        "location": 9,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4995
+        }
+      ]
+    },
+    {
+      "id": "m-apt-252-mott-st-15",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Renovated Nolita 1BR with W/D and high ceilings",
+      "address": "252 Mott St",
+      "unit": "15",
+      "neighborhood": "Nolita",
+      "rent": 4995,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown; city/garden view",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "High ceilings; no other prewar detail described",
+      "buildingType": "Prewar walk-up rental",
+      "yearBuilt": null,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, listed today 12/6/2026, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/252-mott-street-new_york/15"
+        }
+      ],
+      "flags": [
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+        "Same building as #14, which rented 12/6 in 12 days - units move fast"
+      ],
+      "concerns": [
+        "Small (2 rooms)",
+        "Walk-up"
+      ],
+      "fit": "Fresh Nolita listing with in-unit laundry; DALLAL units here have been renting within two weeks.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 5,
+        "cats": 4,
+        "price": 5,
+        "bedroom": 5,
+        "location": 9,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4995
+        }
+      ]
+    },
+    {
+      "id": "m-apt-252-mott-st-12",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "Renovated Nolita 1BR with W/D, garden view",
+      "address": "252 Mott St",
+      "unit": "12",
+      "neighborhood": "Nolita",
+      "rent": 4995,
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown; city/garden view",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "High ceilings; no other prewar detail described",
+      "buildingType": "Prewar walk-up rental",
+      "yearBuilt": null,
+      "availableDate": "2026-12-06",
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 6 days on market, no price change, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/252-mott-street-new_york/12"
+        }
+      ],
+      "flags": [
+        "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+      ],
+      "concerns": [
+        "Small (2 rooms)",
+        "Walk-up"
+      ],
+      "fit": "Twin of #15 in the same building; in-unit laundry in prime Nolita.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 5,
+        "cats": 4,
+        "price": 5,
+        "bedroom": 5,
+        "location": 9,
+        "amenities": 2
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4995
+        }
+      ]
+    },
+    {
+      "id": "m-apt-7-platt-st-19b",
+      "list": "manhattan-apartment",
+      "borough": "Manhattan",
+      "category": "apartment",
+      "title": "FiDi new-development 1BR, high floor, 1.5 months free",
+      "address": "7 Platt St",
+      "unit": "19B",
+      "neighborhood": "Financial District",
+      "rent": 4661,
+      "netEffective": 4195,
+      "concession": "1.5 months free on 15-month lease",
+      "brokerFee": "Unknown",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown; 19th floor",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "New development; no prewar character",
+      "buildingType": "New-development elevator rental",
+      "yearBuilt": null,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "statusEvidence": "Shown as active on StreetEasy search results (W/D in unit + pets filters): $4,661 base / $4,195 net, 1.5 months free on 15-mo lease, Aura NYC LLC; unit page not opened, checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy search",
+          "url": "https://streeteasy.com/for-rent/downtown/price:-5500%7Cbeds:1%7Camenities:washer_dryer,pets?sort_by=price_asc&page=2"
+        }
+      ],
+      "flags": [
+        "Details from search card only - confirm layout, pet policy and fees"
+      ],
+      "concerns": [
+        "FiDi location less preferred",
+        "No prewar character"
+      ],
+      "fit": "Lowest net-effective new-construction 1BR with in-unit laundry; a fallback if character matters less.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 6,
+        "cats": 4,
+        "price": 8,
+        "bedroom": 6,
+        "location": 6,
+        "amenities": 7
+      },
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4661
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-44-berry-st-4e",
+      "title": "44 Berry 1BR in 1919 tonic-water factory, 14' ceilings and exposed brick",
+      "address": "44 Berry St",
+      "unit": "4E",
+      "neighborhood": "Williamsburg (North Side, N 11th St)",
+      "rent": 5350,
+      "brokerFee": "Unknown (Compass listing)",
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In building",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Large/oversized windows 'fill the unit with natural light'; exposure not stated",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1919 tonic water factory converted to 42 lofts (2009); exposed brick, exposed wood columns and beams, 14' ceilings, oversized windows",
+      "buildingType": "Converted factory loft building (rental)",
+      "yearBuilt": 1919,
+      "availableDate": "Now",
+      "statusEvidence": "Linecity listing active (initial rent 11/05/2026, $5,350, available now, updated ~14h before check); Linecity building page lists 4-E as Active; checked 2026-12-06",
+      "sources": [
+        {
+          "label": "Linecity",
+          "url": "https://www.linecity.com/listing/3929340/44-Berry-44-Berry-Street-Williamsburg-Brooklyn-NY-Rent"
+        },
+        {
+          "label": "CityRealty (building)",
+          "url": "https://www.cityrealty.com/nyc/williamsburg/44-berry-street/47291"
+        }
+      ],
+      "flags": [
+        "'Photos represent finishes' — may not be this exact unit",
+        "Listing copy says 'loft-like' but the building is a genuine factory conversion"
+      ],
+      "concerns": [
+        "No in-unit laundry (laundry room in building)"
+      ],
+      "fit": "Real factory loft with 14' ceilings, exposed brick and pets allowed, near the Bedford L, at a mid-range price; the main gap is laundry in the building rather than in the unit.",
+      "scores": {
+        "loft": 8,
+        "laundry": 5,
+        "light": 7,
+        "cats": 6,
+        "price": 7,
+        "bedroom": 7,
+        "location": 9,
+        "amenities": 6
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 5350
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-184-kent-ave-c413",
+      "title": "Austin Nichols House 1BR with in-unit W/D and East River skyline views",
+      "address": "184 Kent Ave",
+      "unit": "C-413",
+      "neighborhood": "Williamsburg (North waterfront)",
+      "rent": 6500,
+      "brokerFee": "Unknown (FIND Real Estate)",
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 728,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Oversized windows; East River and Manhattan skyline views; described as sun-filled",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Austin Nichols House: 1915 Cass Gilbert warehouse converted to condos; high ceilings, oversized windows",
+      "buildingType": "Converted warehouse (condo, full-service)",
+      "yearBuilt": 1915,
+      "availableDate": "Now",
+      "statusEvidence": "Linecity listing 'New this week' (initial rent 12/01/2026, $6,500, available now); Linecity building page lists C-413 as Active; checked 2026-12-06",
+      "sources": [
+        {
+          "label": "Linecity",
+          "url": "https://www.linecity.com/listing/3941506/Austin-Nichols-House-184-Kent-Ave-Williamsburg-Brooklyn-NY-Rent"
+        }
+      ],
+      "flags": [
+        "Condo rental: expect board application and fees",
+        "Listing copy says 'loft-style'; the building is a genuine warehouse conversion, but unit-level industrial detail is limited"
+      ],
+      "concerns": [
+        "Pricey for 728 sf",
+        "About 10 minutes' walk to the Bedford L"
+      ],
+      "fit": "In-unit laundry, river views and a full-service warehouse conversion; a good fit if paying a waterfront premium is acceptable. The tracked D505 in the same building rented at $6,000.",
+      "scores": {
+        "loft": 7,
+        "laundry": 10,
+        "light": 9,
+        "cats": 6,
+        "price": 4,
+        "bedroom": 7,
+        "location": 9,
+        "amenities": 9
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 6500
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-57-jay-st-3c",
+      "title": "DUMBO 2BR loft with 16' beamed ceilings and East River views (10-month sublet)",
+      "address": "57 Jay St",
+      "unit": "3C",
+      "neighborhood": "DUMBO",
+      "rent": 7500,
+      "brokerFee": "Unknown (individual broker)",
+      "beds": 2,
+      "bedLabel": "2 BR",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Massive industrial windows; East River and Manhattan Bridge views",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1931 DUMBO industrial conversion; 16' ceilings with original exposed beams, oversized industrial windows, hardwood floors",
+      "buildingType": "Converted industrial loft building (rental)",
+      "yearBuilt": 1931,
+      "availableDate": "Now",
+      "statusEvidence": "StreetEasy unit page showed Available now, $7,500, 32 days on market; Linecity building page lists 3-C as Active (updated a day before check); checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/57-jay-street-brooklyn/3c"
+        },
+        {
+          "label": "Linecity",
+          "url": "https://www.linecity.com/listing/3893576/57-Jay-Street-Dumbo-Brooklyn-NY-Rent"
+        }
+      ],
+      "flags": [
+        "10-month SUBLET, not a standard lease",
+        "Pets allowed per Linecity only; StreetEasy shows no policy info",
+        "Unit was rented 9/2/2026 at $7,750 and is back on the market"
+      ],
+      "concerns": [
+        "Expensive",
+        "Sublet term means moving again within a year"
+      ],
+      "fit": "About as authentic as Brooklyn lofts get (16' beams, river views, in-unit W/D), but it's a pricey 10-month sublet rather than a long-term home.",
+      "scores": {
+        "loft": 10,
+        "laundry": 10,
+        "light": 9,
+        "cats": 5,
+        "price": 2,
+        "bedroom": 8,
+        "location": 10,
+        "amenities": 3
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 7500
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-63-n-3rd-st-412",
+      "title": "Mill-building loft at 63 N 3rd: 1,000 sf open space with 14' concrete ceilings",
+      "address": "63 North 3rd St",
+      "unit": "412",
+      "neighborhood": "Williamsburg (North Side, Kent/Wythe)",
+      "rent": 6600,
+      "brokerFee": "Unknown (Brick & Mortar)",
+      "beds": 1,
+      "bedLabel": "1 BR (listed) — one large open space",
+      "baths": 1,
+      "sqft": 1000,
+      "laundry": "Unknown",
+      "pets": "Unknown",
+      "threeCats": "Confirm with broker",
+      "light": "South side facing N 3rd St, expansive original factory windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1928 converted factory; ~14' perforated concrete ceilings, oversized original factory windows, polished concrete floors, exposed piping, concrete beams",
+      "buildingType": "Converted factory loft building (walk-up)",
+      "yearBuilt": 1928,
+      "availableDate": null,
+      "statusEvidence": "CityRealty unit page updated 12/6/2026: $6,600 (-2.9%), listed 10/21/2026, 46 days on market; StreetEasy loft search on 2026-12-06 also shows a 63 N 3rd St #410 at $6,600, 980 sf, from the same broker (possibly the same unit)",
+      "sources": [
+        {
+          "label": "CityRealty",
+          "url": "https://www.cityrealty.com/nyc/williamsburg/63-north-3rd-street/67968/412/sKcnlxJzCL"
+        },
+        {
+          "label": "NestApple",
+          "url": "https://www.nestapple.com/listing/63-north-3rd-street-unit-412-1451846/"
+        }
+      ],
+      "flags": [
+        "Pet policy conflict: CityRealty says pets allowed, NestApple feed says 'No Pets' — must confirm",
+        "Listing notes the unit is ONE LARGE OPEN SPACE (no walled bedroom)",
+        "Unit number discrepancy: StreetEasy shows #410 at the same price and broker"
+      ],
+      "concerns": [
+        "Walk-up building",
+        "High price for an open layout with no in-unit laundry confirmed"
+      ],
+      "fit": "Raw, authentic mill-building character a block from Domino Park, but the pet policy is unresolved, there's no separate bedroom, and it's expensive.",
+      "scores": {
+        "loft": 10,
+        "laundry": 3,
+        "light": 8,
+        "cats": 2,
+        "price": 3,
+        "bedroom": 3,
+        "location": 9,
+        "amenities": 4
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 6600
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-239-banker-st-1m",
+      "title": "Sweater Factory Lofts corner studio with flex-wall option and exposed brick",
+      "address": "239 Banker St",
+      "unit": "1M",
+      "neighborhood": "Greenpoint",
+      "rent": 4700,
+      "brokerFee": "Unknown (Compass)",
+      "beds": 0,
+      "bedLabel": "Studio (flex wall available)",
+      "baths": 1,
+      "sqft": null,
+      "laundry": "Unknown",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Corner unit, large oversized windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Restored 1915 brick sweater factory; exposed brick, soaring ceilings, oversized windows, hardwood floors",
+      "buildingType": "Converted factory loft building (rental)",
+      "yearBuilt": 1915,
+      "availableDate": "Now",
+      "statusEvidence": "Linecity building page lists 1-M as Active at $4,700 (back on market 10/02/2026, updated 2 days before check); checked 2026-12-06",
+      "sources": [
+        {
+          "label": "Linecity",
+          "url": "https://www.linecity.com/listing/3913784/Sweater-Factory-Lofts-239-Banker-Street-Greenpoint-Brooklyn-NY-Rent"
+        }
+      ],
+      "flags": [
+        "Studio — the bedroom would be a flex wall (check windows on both sides)",
+        "Linecity lists 'Washer / Dryer' as a feature, but the building has a laundry room; in-unit W/D is unconfirmed",
+        "Photos are virtually staged",
+        "Costs more than the tracked 1BR #3J ($4,500) in the same building"
+      ],
+      "concerns": [
+        "Studio",
+        "Not seen on StreetEasy loft search today"
+      ],
+      "fit": "Same authentic Sweater Factory building as the tracked units, but a studio at a higher price than the building's 1BR makes it a weak value.",
+      "scores": {
+        "loft": 8,
+        "laundry": 5,
+        "light": 7,
+        "cats": 6,
+        "price": 5,
+        "bedroom": 3,
+        "location": 7,
+        "amenities": 5
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4700
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-70-washington-st-6s",
+      "title": "70 Washington St 2BR corner loft, 11' beamed ceilings, in-unit W/D, full service",
+      "address": "70 Washington St",
+      "unit": "6S",
+      "neighborhood": "DUMBO",
+      "rent": 8500,
+      "brokerFee": "Unknown (Compass)",
+      "beds": 2,
+      "bedLabel": "2 BR (second room is an interior home office)",
+      "baths": 2,
+      "sqft": 1262,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Corner unit, east exposure, oversized windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "1911 industrial building converted to lofts in 2004; 11' beamed ceilings, oversized windows",
+      "buildingType": "Converted industrial loft (condo, full-service)",
+      "yearBuilt": 1911,
+      "availableDate": "2027-01-01",
+      "statusEvidence": "Linecity listing active at $8,500 (initial 11/19/2026) but status 'Applications' since 11/25/2026; available 1/1/2027; checked 2026-12-06",
+      "sources": [
+        {
+          "label": "Linecity",
+          "url": "https://www.linecity.com/listing/3936331/70-Washington-Street-Dumbo-Brooklyn-NY-Rent"
+        }
+      ],
+      "flags": [
+        "Applications already submitted (11/25) — may go into contract soon",
+        "Second 'bedroom' is an interior home office, possibly windowless",
+        "Condo fees: $400 processing, $750 moving, $175 credit check per applicant"
+      ],
+      "concerns": [
+        "Very expensive",
+        "18–30 month lease term"
+      ],
+      "fit": "Excellent DUMBO conversion with in-unit laundry and a full-service building, but at $8,500 it's far above budget and already has applications.",
+      "scores": {
+        "loft": 8,
+        "laundry": 10,
+        "light": 7,
+        "cats": 6,
+        "price": 1,
+        "bedroom": 7,
+        "location": 10,
+        "amenities": 9
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 8500
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-loft",
+      "borough": "Brooklyn",
+      "category": "loft",
+      "netEffective": null,
+      "concession": null,
+      "monthlyFees": null,
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "verified": true,
+      "status": "Available",
+      "id": "b-loft-99-gold-st-4h",
+      "title": "99 Gold alcove studio with in-unit W/D and floor-to-ceiling windows",
+      "address": "99 Gold St",
+      "unit": "4H",
+      "neighborhood": "Vinegar Hill (DUMBO edge)",
+      "rent": 4300,
+      "brokerFee": "Unknown (REAL New York)",
+      "beds": 0,
+      "bedLabel": "Alcove studio (670 sf)",
+      "baths": 1,
+      "sqft": 670,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Floor-to-ceiling windows, 'flooded with natural light'",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Same 99 Gold building as tracked #3C (converted industrial building); unit copy says 'loft-style'; StreetEasy lists the building as 2009-built (the conversion date)",
+      "buildingType": "Converted industrial building (rental, doorman)",
+      "yearBuilt": null,
+      "availableDate": "2027-01-06",
+      "statusEvidence": "StreetEasy unit page shows Available 1/6/2027, $4,300, 4 days on market (listed 12/2/2026); checked 2026-12-06",
+      "sources": [
+        {
+          "label": "StreetEasy",
+          "url": "https://streeteasy.com/building/99-gold/4h"
+        }
+      ],
+      "flags": [
+        "Studio",
+        "Unit description uses 'loft-style' language; industrial character is modest",
+        "Rented for $3,600 in 2023"
+      ],
+      "concerns": [
+        "Studio",
+        "Long walk to A/C; Vinegar Hill is just outside the target areas"
+      ],
+      "fit": "Cheaper, smaller sibling of the tracked #3C (which just rented at $5,800), with in-unit laundry and a doorman; a fit only if a studio is acceptable.",
+      "scores": {
+        "loft": 5,
+        "laundry": 10,
+        "light": 8,
+        "cats": 6,
+        "price": 7,
+        "bedroom": 2,
+        "location": 7,
+        "amenities": 7
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4300
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": null,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Exact address withheld on listing",
+        "Mass-posted by Hillel Realty — confirm unit price is real and not net"
+      ],
+      "concerns": [
+        "No prewar character",
+        "Bedroom window/exposure not stated",
+        "Gowanus canal-side construction zone"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-sackett-st-society-604",
+      "title": "Society Brooklyn 1BR with in-unit LG W/D — cheapest new-dev in Gowanus",
+      "address": "Sackett Street (Society Brooklyn; exact number withheld)",
+      "unit": "604",
+      "neighborhood": "Gowanus",
+      "rent": 3421,
+      "laundry": "In-unit",
+      "pets": "Cats allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Oversized windows, 'beautiful views' — exposure not stated",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — new waterfront luxury building",
+      "buildingType": "New luxury elevator rental (doorman, pool, gym)",
+      "statusEvidence": "RentHop listing active at $3,421 no fee ('Posted 3 days ago, Immediate Move-In'), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "RentHop",
+          "url": "https://www.renthop.com/listings/sackett-street/604/77538202"
+        }
+      ],
+      "fit": "Lowest-priced in-unit W/D, cat-friendly 1BR in a core target neighborhood; pure modern value play with resort amenities.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 6,
+        "cats": 6,
+        "price": 10,
+        "bedroom": 6,
+        "location": 7,
+        "amenities": 9
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3421
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": null,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Photos may not be of actual unit",
+        "Same unit posted twice at $3,850 and $3,875",
+        "Amenity access may be an optional paid fee"
+      ],
+      "concerns": [
+        "No prewar character",
+        "Pet policy shown via 'Pet Spa' only — confirm cats"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-336-douglass-st-5d",
+      "title": "336 Douglass 5D — east-facing 1BR with W/D near Boerum Hill/Park Slope",
+      "address": "336 Douglass St",
+      "unit": "5D",
+      "neighborhood": "Gowanus / Boerum Hill",
+      "rent": 3850,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Direct east views (Downtown Brooklyn & Prospect Park), sunrise light",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — new development",
+      "buildingType": "New luxury elevator rental (gym, squash, roof deck, pet spa)",
+      "statusEvidence": "RentHop listing active at $3,850 no fee ('Posted 3 days ago, Immediate Move-In'); building named as 336 Douglass Street in text, fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "RentHop",
+          "url": "https://www.renthop.com/listings/douglass-street/5-d/77538125"
+        }
+      ],
+      "fit": "Strong value: in-unit W/D, east light, walkable to Park Slope/Boerum Hill, under $4K.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 7,
+        "cats": 5,
+        "price": 9,
+        "bedroom": 6,
+        "location": 8,
+        "amenities": 9
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3850
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 647,
+      "yearBuilt": 2012,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Photos virtually staged",
+        "Can be delivered furnished or unfurnished"
+      ],
+      "concerns": [
+        "Condo rental — board approval for pets/3 cats",
+        "2nd floor, near BQE/York St traffic"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-185-york-st-2a",
+      "title": "Vinegar Hill corner 1BR with balcony, floor-to-ceiling windows, W/D",
+      "address": "185 York St",
+      "unit": "2-A",
+      "neighborhood": "Vinegar Hill",
+      "rent": 3850,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Sun-drenched corner unit, floor-to-ceiling windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — 2012 boutique condo",
+      "buildingType": "Boutique 6-story elevator condo (16 units), roof deck",
+      "statusEvidence": "Sidewalk listing active at $3,850 no fee (Compass), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/185-york-street-2-a"
+        }
+      ],
+      "fit": "Excellent value next to DUMBO: corner light, private balcony, in-unit W/D, under $4K.",
+      "scores": {
+        "loft": 2,
+        "laundry": 10,
+        "light": 8,
+        "cats": 5,
+        "price": 9,
+        "bedroom": 6,
+        "location": 8,
+        "amenities": 6
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3850
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": "$1,000 gift card for leases starting before Dec 15",
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": 1910,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Unit '4' in a building Sidewalk records as 2 units — confirm",
+        "Pets only via Sidewalk 'Pets OK' tag"
+      ],
+      "concerns": [
+        "Far east Bushwick (Halsey L)",
+        "No light detail"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-1401-hancock-st-4",
+      "title": "Budget Bushwick 1BR in 1910 house — exposed brick, W/D, balcony",
+      "address": "1401 Hancock St",
+      "unit": "4",
+      "neighborhood": "Bushwick",
+      "rent": 2870,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown — listing doesn't state exposure",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Exposed brick in renovated 1910 two-family house (not a loft)",
+      "buildingType": "1910 two-family house, renovated (Freestone Property Group)",
+      "statusEvidence": "Sidewalk listing active at $2,870 no fee, fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/1401-hancock-street-4"
+        }
+      ],
+      "fit": "Cheapest find this week with in-unit W/D, central air, balcony and some prewar character.",
+      "scores": {
+        "loft": 4,
+        "laundry": 10,
+        "light": 4,
+        "cats": 5,
+        "price": 10,
+        "bedroom": 6,
+        "location": 5,
+        "amenities": 4
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 2870
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": "$250 one-time per pet; storage $125/mo optional",
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": 2014,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Says each home features 'laundry' — confirm whether in-unit W/D",
+        "Pet fee charged per pet ($750 for 3 cats)"
+      ],
+      "concerns": [
+        "South Williamsburg near Williamsburg Bridge approach"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-282-s-5th-st-7b",
+      "title": "The Williams (Morris Adjmi) 1BR in South Williamsburg under $3,900",
+      "address": "282 S 5th St",
+      "unit": "7-B",
+      "neighborhood": "Williamsburg",
+      "rent": 3819,
+      "laundry": "Unknown",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "'Bright, airy' layouts with high ceilings — exposure not stated",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "'Rustic, industrial, modern' design marketing — new construction, not a loft",
+      "buildingType": "Newer elevator rental (former Spilke's Bakery site)",
+      "statusEvidence": "Sidewalk listing active at $3,819 no fee (listed Dec 2), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/282-south-fifth-street-7-b"
+        }
+      ],
+      "fit": "Low price for Williamsburg with architect-designed building; laundry type needs confirmation.",
+      "scores": {
+        "loft": 3,
+        "laundry": 6,
+        "light": 6,
+        "cats": 6,
+        "price": 9,
+        "bedroom": 6,
+        "location": 7,
+        "amenities": 6
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3819
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 717,
+      "yearBuilt": null,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [],
+      "concerns": [
+        "4th Ave traffic",
+        "Condo board pet approval"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-500-4th-ave-8d",
+      "title": "Doorman condo 1BR with east-facing balcony, Viking kitchen, W/D",
+      "address": "500 4th Ave",
+      "unit": "8-D",
+      "neighborhood": "Park Slope (South Slope/Gowanus)",
+      "rent": 3995,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Eastern exposure, floor-to-ceiling windows, skyline views",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — modern condo",
+      "buildingType": "Full-service condo (24-hr doorman, gym, terrace)",
+      "statusEvidence": "Sidewalk listing active at $3,995 no fee (Compass), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/500-fourth-avenue-8-d"
+        }
+      ],
+      "fit": "Bright, generously sized 717 sf 1BR with balcony and in-unit W/D at under $4K in a doorman building.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 8,
+        "cats": 5,
+        "price": 9,
+        "bedroom": 7,
+        "location": 7,
+        "amenities": 8
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3995
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": 2014,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [],
+      "concerns": [
+        "On market since Oct 28",
+        "No light detail",
+        "Large building"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-365-bond-st-b422",
+      "title": "365 Bond 1BR with in-unit W/D and dining room on the Gowanus Canal",
+      "address": "365 Bond St",
+      "unit": "B422",
+      "neighborhood": "Gowanus",
+      "rent": 3995,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Unknown",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — 2014 rental tower",
+      "buildingType": "Large doorman rental (429 units, courtyard, roof deck)",
+      "statusEvidence": "Sidewalk listing active at $3,995 no fee (listed Oct 28 by 365 Bond), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/365-bond-street-b422"
+        }
+      ],
+      "fit": "Solid mid-priced in-unit-laundry option between Carroll Gardens and Park Slope.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 5,
+        "cats": 6,
+        "price": 9,
+        "bedroom": 6,
+        "location": 8,
+        "amenities": 8
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3995
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": null,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Photos are of a similar unit",
+        "'Nearly every home' has W/D — confirm for 5-C",
+        "Sidewalk building data (3-unit walk-up) conflicts with doorman description"
+      ],
+      "concerns": [
+        "Laundry unconfirmed"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-267-6th-st-5c",
+      "title": "The Landmark Park Slope 1BR — doorman, floor-to-ceiling windows",
+      "address": "267 6th St",
+      "unit": "5-C",
+      "neighborhood": "Park Slope",
+      "rent": 3800,
+      "laundry": "Unknown",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Floor-to-ceiling living-room windows; 'nearly every home features sweeping views'",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — modern doorman building",
+      "buildingType": "Doorman elevator building (roof deck, gym, lounge)",
+      "statusEvidence": "Sidewalk listing active at $3,800 no fee (Compass, listed Nov 4), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/267-sixth-street-5-c"
+        }
+      ],
+      "fit": "Prime Park Slope location at $3,800, 24% under neighborhood median; confirm W/D.",
+      "scores": {
+        "loft": 1,
+        "laundry": 6,
+        "light": 7,
+        "cats": 6,
+        "price": 9,
+        "bedroom": 6,
+        "location": 9,
+        "amenities": 7
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 3800
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": 1928,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "W/D is a combo unit in the bathroom"
+      ],
+      "concerns": [
+        "4th-floor walk-up (three flights)",
+        "Pets case by case"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-123-guernsey-st-4c",
+      "title": "Top-floor prewar Greenpoint 1BR — skylight, arched bedroom windows, W/D",
+      "address": "123 Guernsey St",
+      "unit": "4-C",
+      "neighborhood": "Greenpoint",
+      "rent": 4750,
+      "laundry": "In-unit",
+      "pets": "Case by case",
+      "threeCats": "Confirm with broker",
+      "light": "Top floor, oversized remote skylight, tree-canopy views; all-new windows",
+      "bedroomWindow": "Yes",
+      "loftEvidence": "1928 prewar walk-up; high ceilings (not a loft)",
+      "buildingType": "1928 4-story walk-up (8 units)",
+      "statusEvidence": "Sidewalk listing active at $4,750 no fee (Compass), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/123-guernsey-street-4-c"
+        }
+      ],
+      "fit": "Best character find: renovated prewar top floor with skylight, French-door bedroom with two arched windows, HVAC and in-unit W/D on a leafy block by McCarren Park.",
+      "scores": {
+        "loft": 6,
+        "laundry": 9,
+        "light": 9,
+        "cats": 5,
+        "price": 6,
+        "bedroom": 8,
+        "location": 8,
+        "amenities": 3
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4750
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": 4131,
+      "concession": "1 month free on 13-month lease (or 2 months free on 26); gross rent advertised",
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 666,
+      "yearBuilt": 2016,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [],
+      "concerns": [
+        "Downtown-edge Boerum Hill",
+        "Repeated on/off market since Oct"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-45-hoyt-st-11l",
+      "title": "Boerum Hill doorman 1BR with W/D — 1 month free",
+      "address": "45 Hoyt St",
+      "unit": "11L",
+      "neighborhood": "Boerum Hill",
+      "rent": 4475,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Oversized windows — exposure not stated",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — 2016 tower",
+      "buildingType": "25-story doorman condo/rental (Rose Associates)",
+      "statusEvidence": "Sidewalk listing active at $4,475 gross, 'Available Now', fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/45-hoyt-street-11l"
+        }
+      ],
+      "fit": "Good net price (~$4,131) for in-unit W/D and full amenities on the Boerum Hill/Downtown border.",
+      "scores": {
+        "loft": 1,
+        "laundry": 10,
+        "light": 6,
+        "cats": 6,
+        "price": 7,
+        "bedroom": 6,
+        "location": 8,
+        "amenities": 9
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4475
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 713,
+      "yearBuilt": 2009,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Photos are representative",
+        "W/D is a combo unit",
+        "Inquiries by email only"
+      ],
+      "concerns": [
+        "South Williamsburg (Bedford & S 8th area)"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-424-bedford-ave-9d",
+      "title": "Williamsburg corner 1BR with oversized windows and W/D",
+      "address": "424 Bedford Ave",
+      "unit": "9-D",
+      "neighborhood": "Williamsburg",
+      "rent": 4850,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "Corner unit, 'great light, oversized windows', river/bridge views from roof",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — 2009 tower",
+      "buildingType": "20-story elevator building (attended lobby, gym, dog run)",
+      "statusEvidence": "Sidewalk listing active at $4,850 no fee (Compass, listed Nov 23), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/424-bedford-avenue-9-d"
+        }
+      ],
+      "fit": "Bright corner 1BR with in-unit laundry, 10% under Williamsburg median.",
+      "scores": {
+        "loft": 1,
+        "laundry": 9,
+        "light": 8,
+        "cats": 6,
+        "price": 6,
+        "bedroom": 7,
+        "location": 7,
+        "amenities": 7
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4850
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR duplex + flex",
+      "baths": 1.5,
+      "sqft": 800,
+      "yearBuilt": null,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Headline $4,900 vs text 'Rent: $5,495' — confirm",
+        "Sleeping area is on lower (garden/basement) level — confirm bedroom windows"
+      ],
+      "concerns": [
+        "Possibly below-grade bedroom",
+        "No in-unit laundry"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-466-6th-st-1",
+      "title": "Park Slope townhouse garden duplex 1BR + office, 500 sf private garden",
+      "address": "466 6th St",
+      "unit": "1",
+      "neighborhood": "Park Slope",
+      "rent": 4900,
+      "laundry": "In building",
+      "pets": "Cats allowed",
+      "threeCats": "Confirm with broker",
+      "light": "South-facing private garden; upper level light",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "Townhouse with hardwood floors (prewar townhouse character, not a loft)",
+      "buildingType": "Park Slope townhouse with live-in super",
+      "statusEvidence": "RentHop listing active, headline $4,900 no fee ('Posted 4 days ago'), but text says 'Rent: $5,495/month', fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "RentHop",
+          "url": "https://www.renthop.com/listings/466-6th-street/1/77487144"
+        }
+      ],
+      "fit": "Rare brownstone-style garden duplex with home-office space and cats allowed; price and bedroom light need confirming.",
+      "scores": {
+        "loft": 6,
+        "laundry": 5,
+        "light": 6,
+        "cats": 6,
+        "price": 5,
+        "bedroom": 5,
+        "location": 9,
+        "amenities": 4
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4900
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": null,
+      "beds": 1,
+      "bedLabel": "1 BR",
+      "baths": 1,
+      "sqft": 802,
+      "yearBuilt": 2006,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [],
+      "concerns": [
+        "Pricier",
+        "Condo pet approval"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-133-water-st-10d",
+      "title": "DUMBO high-floor corner 1BR — SW light, bridge views, W/D",
+      "address": "133 Water St",
+      "unit": "10-D",
+      "neighborhood": "DUMBO",
+      "rent": 5195,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "High-floor corner, southwestern exposure, partial bridge/water views, quadruple-pane windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "None — 2006 condo (cobblestone DUMBO setting)",
+      "buildingType": "12-story condo, part-time doorman, gym, roof deck",
+      "statusEvidence": "Sidewalk listing active at $5,195 no fee (Compass, listed Nov 20), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/133-water-street-10-d"
+        }
+      ],
+      "fit": "Large (800+ sf), very bright DUMBO corner 1BR with in-unit W/D; strong but above the value tier.",
+      "scores": {
+        "loft": 2,
+        "laundry": 10,
+        "light": 9,
+        "cats": 5,
+        "price": 4,
+        "bedroom": 7,
+        "location": 9,
+        "amenities": 7
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 5195
+        }
+      ]
+    },
+    {
+      "list": "brooklyn-apartment",
+      "borough": "Brooklyn",
+      "category": "apartment",
+      "netEffective": null,
+      "concession": null,
+      "brokerFee": "No fee",
+      "monthlyFees": "$50/mo pet fee",
+      "beds": 1,
+      "bedLabel": "1 BR (text says 2 BR)",
+      "baths": 1,
+      "sqft": null,
+      "yearBuilt": 2005,
+      "availableDate": null,
+      "status": "Available",
+      "verified": true,
+      "flags": [
+        "Header says 1 Bed but description says 2 bedroom — confirm layout",
+        "Misleading 'loft-style' marketing"
+      ],
+      "concerns": [
+        "Layout uncertainty",
+        "Pet fee likely per pet"
+      ],
+      "firstSeen": "2026-12-06",
+      "lastChecked": "2026-12-06",
+      "id": "b-apt-97-grand-ave-d6",
+      "title": "Rent-stabilized Clinton Hill unit with 2 terraces, W/D (1BR vs 2BR unclear)",
+      "address": "97 Grand Ave",
+      "unit": "D6",
+      "neighborhood": "Clinton Hill",
+      "rent": 4800,
+      "laundry": "In-unit",
+      "pets": "Pets allowed",
+      "threeCats": "Confirm with broker",
+      "light": "'Abundance of natural light', oversized windows",
+      "bedroomWindow": "Unknown",
+      "loftEvidence": "'Loft-style' ceiling height marketing in a 2005 building — not a loft",
+      "buildingType": "6-story elevator building (36 units), virtual doorman, roof deck",
+      "statusEvidence": "Sidewalk listing active at $4,800 no fee (RealNY, listed Nov 26), fetched 2026-12-06",
+      "sources": [
+        {
+          "label": "Sidewalk",
+          "url": "https://hellosidewalk.com/listings/97-grand-avenue-d6"
+        }
+      ],
+      "fit": "If it's really 2BR with two terraces and rent stabilization at $4,800 it's exceptional; confirm before visiting.",
+      "scores": {
+        "loft": 2,
+        "laundry": 10,
+        "light": 7,
+        "cats": 5,
+        "price": 6,
+        "bedroom": 7,
+        "location": 8,
+        "amenities": 6
+      },
+      "priceHistory": [
+        {
+          "date": "2026-12-06",
+          "rent": 4800
+        }
+      ]
     }
   ],
-  "searchDate": "2026-11-29",
-  "lastUpdated": "2026-11-29",
+  "searchDate": "2026-12-06",
+  "lastUpdated": "2026-12-06",
   "listingsReviewed": {
-    "manhattan-loft": 31,
-    "manhattan-apartment": 65,
-    "brooklyn-loft": 51,
-    "brooklyn-apartment": 43
+    "manhattan-loft": 49,
+    "manhattan-apartment": 51,
+    "brooklyn-loft": 50,
+    "brooklyn-apartment": 70
   },
-  "summary": "Day 2: every listing from yesterday was rechecked before searching, then 36 new listings were added (about 190 reviewed). MANHATTAN — Lofts: 9 new; 457 Broome #7 confirmed rented and archived; 73 Worth 5D and 112 Prince #3 upgraded from unverified to available. Best new value is 150 Nassau 8D ($5,500, 1895 landmark loft, washer/dryer in unit, cats OK); 248 W 35th #1005/#400 ($3,950–$4,000) are cheaper but laundry is in the building and pets are unconfirmed. Apartments: all 20 still available at the same rent, plus 13 new — standouts are 46 E 1st St #2/1 ($3,495 junior 1BR, exposed brick, washer/dryer, pets OK) and 249 Broome #10 ($3,950 true 1BR, washer/dryer). BROOKLYN — Lofts: 6 new; 360 Furman #445 went into contract. Strongest new find is 25 Washington St #5L in DUMBO ($4,663, 1902 warehouse, washer/dryer, pets allowed). Apartments: 503 4th Ave #1 rented; 8 new, led by 93 1st Place #3R in Carroll Gardens ($3,950 prewar 1BR with washer/dryer, cats allowed). No price changes were found on any previously tracked listing. Three-cat approval is still never explicit — confirm with the broker before applying.",
-  "comparisonNote": "Compared against the Nov 28 report: all 70 previously tracked listings were rechecked. 3 became unavailable (archived with history kept), 2 moved from unverified to available, and no rents changed."
+  "summary": "Week-long gap since the Nov 29 report, so the market moved a lot: every tracked listing was rechecked, 27 went off the market (rented, in contract or pulled), and 44 new listings were added. MANHATTAN — Lofts: 146 Reade #2 and 236 W 26th #10SE rented, 225 Fifth #3H and 73 Worth #5D are in contract; 354 Broome #3C cut to $8,850. Best new: 143 W 21st #5 in Chelsea ($6,650, original loft, washer/dryer in unit) and 43 E 30th #9B ($7,250 corner 1BR loft, south/west light). Apartments: 11 gone (7 rented, 4 pulled) — good 1BRs are leasing within days. Best new: 35 Essex #7B on the Lower East Side ($4,200, cats explicitly allowed, washer/dryer, west-facing oversized windows) and 132 Eldridge #5A ($4,495, five big windows, washer/dryer). BROOKLYN — Lofts: 7 gone, including last week's top new find 25 Washington #5L (rented in six days); The School B13 cut to $6,000 and 337 Kent #2E to $5,750. Best new: 44 Berry #4E in Williamsburg ($5,350 1BR in a 1919 factory, 14' ceilings, pets allowed). Apartments: 93 1st Place #3R and three others are gone. Best new: 123 Guernsey #4-C in Greenpoint ($4,750 skylit prewar top floor, washer/dryer) and 185 York #2-A in Vinegar Hill ($3,850 sunny corner, washer/dryer). Three-cat approval is still never explicit — confirm with the broker, and move fast on anything you like.",
+  "comparisonNote": "Compared against the Nov 29 report (7 days ago — the daily automation did not run in between). All 106 previously tracked listings were rechecked; listings that became unavailable are in each list's archive with their history kept."
 }

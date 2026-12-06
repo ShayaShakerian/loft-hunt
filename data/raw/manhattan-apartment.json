@@ -26,9 +26,9 @@
     "buildingType": "Prewar walk-up rental (6 stories, 25 units)",
     "yearBuilt": 1900,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Delisted",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $3,495 base rent, 4 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Temporarily off market 12/3/2026' at $3,495 after 8 days on market; building shows 0 available units, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -55,7 +55,7 @@
       "amenities": 2
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -92,7 +92,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $3,875 base rent, 9 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,875 base rent, 16 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -119,7 +119,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -156,7 +156,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $3,995 base rent, 6 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $3,995 base rent, 13 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -184,7 +184,7 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -219,9 +219,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
     "yearBuilt": 1900,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Delisted",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,095 base rent, 1 month free on 12-month lease (net effective $3,754), 5 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Delisted 12/2/2026' at $4,095 (1 month free, $3,754 net) after 8 days. Same broker (Urban Choice) now advertises a 1BR labelled '#APTA4' at $3,995 in this building - tracked separately as m-apt-438-e-13th-st-apta4 because StreetEasy history shows A4 as a distinct first-floor unit; checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -248,7 +248,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -285,7 +285,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,400 base rent, 1 month free on 12-month lease (net effective $4,033), 5 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,400 base / $4,033 net effective (1 month free, 12-mo), 12 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -312,7 +312,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -349,7 +349,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 32 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 39 days on market, no price change, open house Sun 12/6 11AM-12PM, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -377,7 +377,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -412,9 +412,9 @@
     "buildingType": "Prewar elevator rental (6 stories, 61 units), virtual doorman, courtyard, roof deck",
     "yearBuilt": 1932,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495 base rent, 11 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/2/2026' at $4,495 after 14 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -440,7 +440,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -477,7 +477,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,800 base rent, 10 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,800 base rent, 17 days on market, no price change, 'Pets allowed' in policies, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -504,7 +504,7 @@
       "amenities": 9
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -541,7 +541,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 12 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 19 days on market, no price change, 'Cats and dogs allowed' in policies, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -568,7 +568,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -605,7 +605,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "Corcoran listing page (Web ID 23851709) still shows $4,995 and 'Available Immediately', checked 2026-11-29",
+    "statusEvidence": "Corcoran Web ID 23851709 still shows $4,995 'Available Immediately'; matching StreetEasy 234 W 14th St #5CRP listing active, 'Available now', $4,995, 18 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "Corcoran",
@@ -636,7 +636,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -673,7 +673,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 16 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 23 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -701,7 +701,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -736,9 +736,9 @@
     "buildingType": "Rental building, virtual doorman, package room",
     "yearBuilt": null,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base rent, 5 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/6/2026' at $4,995 after 12 days on market (same building has new listings #12 and #15), checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -764,7 +764,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -799,9 +799,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
     "yearBuilt": 1910,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $5,295 base rent, 89 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/3/2026' at $5,295 after 93 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -827,7 +827,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -864,7 +864,7 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/1/2026, $5,450 base rent, 26 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,450 base rent, 33 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -889,7 +889,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -924,9 +924,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
     "yearBuilt": 1910,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 16 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/2/2026' at $5,495 after 19 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -953,7 +953,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -990,7 +990,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 11 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,495 base rent, 18 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1016,7 +1016,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1051,9 +1051,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 30 units), live-in super",
     "yearBuilt": 1910,
     "availableDate": "2026-11-30",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 11/30/2026, $5,500 base rent, 15 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/1/2026' at $5,500 after 17 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1079,7 +1079,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1114,9 +1114,9 @@
     "buildingType": "Prewar walk-up rental (4 stories, 8 units), live-in super",
     "yearBuilt": 1900,
     "availableDate": "2026-11-28",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $5,995 base rent, 11 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/6/2026' at $5,995 after 18 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1144,7 +1144,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1181,7 +1181,7 @@
     "availableDate": "2026-12-06",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/6/2026, $5,995 base rent, 17 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,995 base rent, 24 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1208,7 +1208,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1245,7 +1245,7 @@
     "availableDate": "2026-11-28",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $6,500 base rent, 16 days on market, no price change, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $6,500 base rent, 23 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1272,7 +1272,7 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-28",
@@ -1309,7 +1309,7 @@
     "availableDate": "2026-12-11",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/11/2026, $3,495, 13 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, available 12/11/2026, $3,495, 20 days on market, no price change, 'Pets allowed' in policies, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1337,7 +1337,7 @@
       "amenities": 2
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1372,9 +1372,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 18 units), virtual doorman, on-site laundry",
     "yearBuilt": 1913,
     "availableDate": "2026-11-29",
-    "status": "Available",
+    "status": "Delisted",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $3,700 base / $3,289 net effective (2 months free, 18-mo), 13 days on market, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Delisted 12/2/2026'; landlord bumped the asking price to a placeholder $10,000 on the same day it was pulled. Rent kept at the last real asking price of $3,700 (net $3,289), checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1401,7 +1401,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1436,9 +1436,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 24 units), virtual doorman, courtyard, bike room",
     "yearBuilt": 1900,
     "availableDate": "2026-11-29",
-    "status": "Available",
+    "status": "Delisted",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $3,695 base / $3,618 net effective, 6 days on market, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Delisted 12/1/2026' at $3,695 base / $3,618 net after 8 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1467,7 +1467,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1501,20 +1501,25 @@
     "loftEvidence": "1920 building; renovated",
     "buildingType": "Prewar rental (7 stories, 33 units), live-in super, virtual doorman, laundry in building",
     "yearBuilt": 1920,
-    "availableDate": "2026-11-29",
+    "availableDate": "2026-12-15",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $3,950 total monthly price, 44 days on market, last price drop 11/19/2026, checked 2026-11-29",
+    "statusEvidence": "Old StreetEasy page for #10 shows 'Delisted 11/30/2026', but the same broker (Jonis Realty) relisted it the same day as #10A with identical description and price: $3,950 total monthly price, available 12/15/2026, 6 days on market, checked 2026-12-06",
     "sources": [
       {
-        "label": "StreetEasy",
+        "label": "StreetEasy (#10A relist)",
+        "url": "https://streeteasy.com/building/249-broome-street-new_york/10a"
+      },
+      {
+        "label": "StreetEasy (old #10 page)",
         "url": "https://streeteasy.com/building/249-broome-street-new_york/10"
       }
     ],
     "flags": [
       "Shown as 'total monthly price' - may include required fees; confirm base rent",
       "Went into contract 11/5/2026 and came back - ask why",
-      "Listing says 'Pet Friendly Bldg'; specific policy not shown"
+      "Listing says 'Pet Friendly Bldg'; specific policy not shown",
+      "Relisted 11/30 as unit '#10A' - same description and broker; confirm unit label"
     ],
     "concerns": [
       "Elevator not listed",
@@ -1532,7 +1537,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1567,9 +1572,9 @@
     "buildingType": "Prewar walk-up rental (5 stories, 17 units), virtual doorman",
     "yearBuilt": 1910,
     "availableDate": "2026-11-29",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,000 (cut from $4,500 on 11/17/2026), 23 days on market, checked 2026-11-29",
+    "statusEvidence": "StreetEasy shows 'Rented 12/3/2026' after 27 days on market; asking price was set to a placeholder $10,000 when it was marked rented. Rent kept at the last real asking price of $4,000, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1596,7 +1601,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1633,7 +1638,7 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/1/2026, $4,400 (down from $5,000 in Oct), 42 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,400, 49 days on market, last cut 11/16, 'Pets allowed' in policies, open house Sun 12/6 11AM-6PM, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1661,7 +1666,7 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1695,10 +1700,10 @@
     "loftEvidence": "1905 building; exposed brick",
     "buildingType": "Prewar walk-up rental (5 stories, 20 units), virtual doorman",
     "yearBuilt": 1905,
-    "availableDate": "2026-12-01",
+    "availableDate": "2026-12-06",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, available 12/1/2026, $4,300, 2 days on market, policy 'Cats only (no dogs)', checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,300, 9 days on market, policy 'Cats only (no dogs)'; home features now list 'Furnished', checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1708,7 +1713,8 @@
     "flags": [
       "Listed as 'Furnished' - confirm unfurnished option",
       "No laundry listed",
-      "Private outdoor space (terrace) listed - verify"
+      "Private outdoor space (terrace) listed - verify",
+      "StreetEasy now lists 'Furnished' - confirm whether unfurnished is an option"
     ],
     "concerns": [
       "No laundry information",
@@ -1726,7 +1732,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1743,7 +1749,7 @@
     "address": "126 MacDougal St",
     "unit": "1D",
     "neighborhood": "Greenwich Village",
-    "rent": 4590,
+    "rent": 4480,
     "netEffective": null,
     "concession": null,
     "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
@@ -1763,7 +1769,7 @@
     "availableDate": "2027-01-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, $4,590, 9 days on market, open house 11/30; listing says move-in Jan 1 no sooner, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, $4,480 (cut $110 from $4,590 on 12/2/2026), 16 days on market; listing still says move-in Jan 1 no sooner, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1792,7 +1798,7 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1829,7 +1835,7 @@
     "availableDate": "2026-11-29",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base / $4,787 net effective, 16 days on market, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 base / $4,787 net effective (0.5 month free, 12-mo), 23 days on market, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1856,7 +1862,7 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1893,7 +1899,7 @@
     "availableDate": "2026-11-29",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 12 days on market, policy 'Cats and dogs allowed', checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 19 days on market, policy 'Cats and dogs allowed', checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1919,7 +1925,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -1956,7 +1962,7 @@
     "availableDate": "2026-11-29",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $5,000 base / $4,958 net effective, 16 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,000 base / $4,958 net effective, 23 days on market, 'Pets allowed' in policies, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1983,7 +1989,7 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -2020,7 +2026,7 @@
     "availableDate": "2026-11-29",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 11 days on market, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 18 days on market, no price change, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -2046,7 +2052,7 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
@@ -2083,7 +2089,7 @@
     "availableDate": "2026-11-29",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy listing active, 'Available now', $5,195 base / $4,995 net effective, 16 days on market, 'Pets allowed' in policies, checked 2026-11-29",
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,195 base / $4,995 net effective (0.5 month free, 13-mo), 23 days on market, 'Pets allowed' in policies, checked 2026-12-06",
     "sources": [
       {
         "label": "StreetEasy",
@@ -2110,11 +2116,910 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-11-29",
+    "lastChecked": "2026-12-06",
     "priceHistory": [
       {
         "date": "2026-11-29",
         "rent": 5195
+      }
+    ]
+  },
+  {
+    "id": "m-apt-543-e-5th-st-2",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Cheap prewar East Village 1BR with combo W/D in unit",
+    "address": "543 E 5th St",
+    "unit": "2",
+    "neighborhood": "East Village",
+    "rent": 3300,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (direct management)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 tenement walk-up; renovated, no prewar details described",
+    "buildingType": "Prewar walk-up rental (6 stories, 22 units)",
+    "yearBuilt": 1900,
+    "availableDate": "2027-01-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, available 1/1/2027, $3,300, listed 12/2/2026 (4 days on market), open houses from Mon 12/7, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/543-east-5-street-new_york/2"
+      }
+    ],
+    "flags": [
+      "Listing says 'Bring your pets! Max 2' - three cats would exceed the stated limit; ask the landlord",
+      "Combo washer/dryer unit (single machine), not a stacked pair"
+    ],
+    "concerns": [
+      "Half-size fridge",
+      "Small (3 rooms), likely walk-up",
+      "Wants a 1/1 start date"
+    ],
+    "fit": "Cheapest W/D-in-unit 1BR found this week in a good East Village block, but the 2-pet cap is a real obstacle for three cats.",
+    "scores": {
+      "loft": 3,
+      "laundry": 9,
+      "light": 4,
+      "cats": 2,
+      "price": 10,
+      "bedroom": 5,
+      "location": 7,
+      "amenities": 1
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3300
+      }
+    ]
+  },
+  {
+    "id": "m-apt-438-e-13th-st-apta4",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "East Village 1BR relisted near Tompkins at $3,995 with 1 month free",
+    "address": "438 E 13th St",
+    "unit": "APTA4",
+    "neighborhood": "East Village",
+    "rent": 3995,
+    "netEffective": 3662,
+    "concession": "1 month free on 12-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 prewar walk-up; renovated interiors",
+    "buildingType": "Prewar walk-up rental (5 stories, 20 units)",
+    "yearBuilt": 1900,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "Shown as active on StreetEasy search results and the 438 E 13th St building page: '#APTA4', $3,995 base / $3,662 net (1 month free, 12-mo), Urban Choice LLC. Unit page URL did not load, so details are thin; checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy building page",
+        "url": "https://streeteasy.com/building/438-east-13-street-new_york"
+      }
+    ],
+    "flags": [
+      "Possibly the same apartment as previously tracked #4A (same broker, delisted 12/2 at $4,095); StreetEasy history shows an 'A4' as a first-floor unit, so may be different",
+      "Appeared in StreetEasy W/D-in-unit + pets-allowed filter; unit page not loaded"
+    ],
+    "concerns": [
+      "Unit identity unclear",
+      "Walk-up"
+    ],
+    "fit": "Low price with a concession near Tompkins Square; worth a call to confirm which unit it is and the floor.",
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 9,
+      "bedroom": 6,
+      "location": 8,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 3995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-751-e-6th-st-5b",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Niko East Village 1BR with W/D in elevator/doorman building",
+    "address": "751 E 6th St",
+    "unit": "5B",
+    "neighborhood": "East Village",
+    "rent": 4350,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "2016 postwar building; no prewar character",
+    "buildingType": "Postwar elevator rental, doorman, gym, roof deck (12 stories, 110 units)",
+    "yearBuilt": 2016,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,350, 20 days on market, no price change, 'Pets allowed' in policies, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/niko-east-village/5b"
+      }
+    ],
+    "flags": [
+      "Lead from last update - confirmed live"
+    ],
+    "concerns": [
+      "Far east (Ave C/D); 0.6 mi to nearest subway",
+      "New construction, no prewar character"
+    ],
+    "fit": "Explicitly pet-friendly with in-unit W/D and full amenities at a moderate price; the location is the trade-off.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 8,
+      "bedroom": 7,
+      "location": 5,
+      "amenities": 8
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4350
+      }
+    ]
+  },
+  {
+    "id": "m-apt-132-eldridge-st-5a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Sun-drenched LES 1BR with 5 windows and W/D in unit",
+    "address": "132 Eldridge St",
+    "unit": "5A",
+    "neighborhood": "Lower East Side",
+    "rent": 4495,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Listing: '5 massive windows', 'sun drenched'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 co-op walk-up; renovated interior, soaker tub",
+    "buildingType": "Prewar co-op walk-up (6 stories, 15 units), live-in super",
+    "yearBuilt": 1900,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495, 11 days on market, no price change, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/128-eldridge-street-new_york/5a"
+      }
+    ],
+    "flags": [
+      "Lead from last update - confirmed live (separate from #5, which rented 10/21 at $4,795)",
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "Co-op - board approval may apply"
+    ],
+    "concerns": [
+      "Walk-up ('only 2 flights up')",
+      "Building has open HPD violations per third-party data"
+    ],
+    "fit": "Strong light and a king-size bedroom with in-unit W/D at a mid price; confirm cat policy with the co-op.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 9,
+      "cats": 4,
+      "price": 7,
+      "bedroom": 8,
+      "location": 7,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4495
+      }
+    ]
+  },
+  {
+    "id": "m-apt-251-e-2nd-st-8b",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Stella LES south-facing 1BR, floor-to-ceiling windows, W/D",
+    "address": "251 E 2nd St",
+    "unit": "8B",
+    "neighborhood": "East Village",
+    "rent": 5595,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown (some listings say no fee)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 594,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "South-facing, floor-to-ceiling windows (per RentHop/StreetEasy)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "2020 new construction; no prewar character",
+    "buildingType": "Postwar elevator rental, virtual doorman, gym, roof deck (10 stories, 45 units)",
+    "yearBuilt": 2020,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $5,595, 152 days on market, last cut 9/28/2026, 'Pets allowed' in policies, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/stella-les/8b"
+      },
+      {
+        "label": "RentHop",
+        "url": "https://www.renthop.com/listings/251-east-2nd-street/8b/76754168"
+      }
+    ],
+    "flags": [
+      "Lead from last update - confirmed live",
+      "Conflicting pet info: StreetEasy says pets allowed, a Rentberry syndication says 'No pets'",
+      "152 days on market - strong negotiating position"
+    ],
+    "concerns": [
+      "Pricey for 594 sq ft",
+      "New construction"
+    ],
+    "fit": "Very bright with good amenities, but above budget and stale; worth an offer below asking if cats are confirmed.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 9,
+      "cats": 4,
+      "price": 4,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 8
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 5595
+      }
+    ]
+  },
+  {
+    "id": "m-apt-35-essex-st-7b",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Delancey Crossing 1BR with western views, oversized windows, W/D",
+    "address": "35 Essex St",
+    "unit": "7B",
+    "neighborhood": "Lower East Side",
+    "rent": 4200,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Cats allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Western views, oversized windows, sunsets",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 building; hardwood floors, separate kitchen",
+    "buildingType": "Prewar elevator rental (9 stories, 30 units), live-in super, roof deck",
+    "yearBuilt": 1910,
+    "availableDate": "2027-01-15",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, available 1/15/2027, $4,200, 4 days on market, open house Sun 12/6 3-5PM; BHS syndication says 'Cats allowed; no dogs', checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/delancey-crossing/7b"
+      },
+      {
+        "label": "BHS via Samaki",
+        "url": "https://www.samaki.com/en/prop/42416544/35-essex-street"
+      }
+    ],
+    "flags": [
+      "Cats explicitly allowed (no dogs) per listing text"
+    ],
+    "concerns": [
+      "Jan 15 move-in",
+      "Tenant pays gas heat and electric"
+    ],
+    "fit": "One of the best values: explicitly cat-friendly, elevator, in-unit W/D and good western light for $4,200.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 8,
+      "cats": 7,
+      "price": 9,
+      "bedroom": 7,
+      "location": 7,
+      "amenities": 5
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4200
+      }
+    ]
+  },
+  {
+    "id": "m-apt-223-w-16th-st-2v",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated true 1BR with W/D on tree-lined Chelsea block",
+    "address": "223 W 16th St",
+    "unit": "2V",
+    "neighborhood": "Chelsea",
+    "rent": 4325,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No broker fee",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; city view",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1915 walk-up; renovated, no prewar details described",
+    "buildingType": "Prewar walk-up rental (5 stories, 15 units)",
+    "yearBuilt": 1915,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,325 (cut from $4,365 on 12/4), 6 days on market, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/223-west-16-street-new_york/2v"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "In-person showings only; no floor plan"
+    ],
+    "concerns": [
+      "No floor plan or video",
+      "Walk-up"
+    ],
+    "fit": "Well-priced true 1BR with in-unit laundry in a great Chelsea location; light unknown.",
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 8,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4325
+      }
+    ]
+  },
+  {
+    "id": "m-apt-253-w-15th-st-28",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated Chelsea 1BR with Smeg kitchen and in-unit laundry",
+    "address": "253 W 15th St",
+    "unit": "28",
+    "neighborhood": "Chelsea",
+    "rent": 4495,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1901 walk-up; renovated interior",
+    "buildingType": "Prewar walk-up rental (5 stories, 20 units)",
+    "yearBuilt": 1901,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,495, 6 days on market, no price change, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/253-west-15-street-new_york/28"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Light unknown",
+      "Walk-up"
+    ],
+    "fit": "Solid Chelsea 1BR with in-unit laundry from Monday Morning Management at a mid price.",
+    "scores": {
+      "loft": 3,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 7,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4495
+      }
+    ]
+  },
+  {
+    "id": "m-apt-43-w-16th-st-10a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "South-facing light-flooded Flatiron 1BR in elevator building",
+    "address": "43 W 16th St",
+    "unit": "10A",
+    "neighborhood": "Flatiron",
+    "rent": 4700,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "South-facing, 'light-flooded', 10th floor",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1911 building, renovated 2014; high ceilings, plank floors",
+    "buildingType": "Prewar elevator rental, virtual doorman (12 stories, 95 units)",
+    "yearBuilt": 1911,
+    "availableDate": "2026-12-16",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, available 12/16/2026, $4,700, listed 12/5/2026, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/43-west-16-street-new_york/10a"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "No in-unit laundry"
+    ],
+    "fit": "High-floor, south-facing light in an elevator building; laundry is in the building only.",
+    "scores": {
+      "loft": 4,
+      "laundry": 5,
+      "light": 9,
+      "cats": 4,
+      "price": 7,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 5
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4700
+      }
+    ]
+  },
+  {
+    "id": "m-apt-246-mott-st-8",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Nolita 1BR with balcony, exposed brick and W/D",
+    "address": "246 Mott St",
+    "unit": "8",
+    "neighborhood": "Nolita",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; city view, private balcony",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1897 building; exposed brick, high ceilings",
+    "buildingType": "Prewar walk-up rental (6 stories, 74 units)",
+    "yearBuilt": 1897,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995 total monthly price, 81 days on market, cut $200 on 11/12, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/246-mott-street-new_york/8"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "Price shown is total monthly price incl. required fees",
+      "81 days on market - negotiable"
+    ],
+    "concerns": [
+      "Walk-up"
+    ],
+    "fit": "Prewar character plus a private balcony and in-unit laundry in prime Nolita.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 5,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-250-mott-st-8",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Nolita 1BR with exposed brick, high ceilings and W/D",
+    "address": "250 Mott St",
+    "unit": "8",
+    "neighborhood": "Nolita",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Exposed brick, high ceilings, marble bath",
+    "buildingType": "Prewar walk-up rental",
+    "yearBuilt": null,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 32 days on market, no price change; listing says 'Pet friendly building', checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/250-mott-street-new_york/8"
+      }
+    ],
+    "flags": [
+      "Listing text mentions 'Theatre District' - likely copy-paste error, verify photos are this unit"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Building data sparse"
+    ],
+    "fit": "Prewar Nolita 1BR with brick and in-unit laundry; similar to its 248/252 Mott neighbors.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 5,
+      "bedroom": 6,
+      "location": 9,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-252-mott-st-15",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated Nolita 1BR with W/D and high ceilings",
+    "address": "252 Mott St",
+    "unit": "15",
+    "neighborhood": "Nolita",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; city/garden view",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "High ceilings; no other prewar detail described",
+    "buildingType": "Prewar walk-up rental",
+    "yearBuilt": null,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, listed today 12/6/2026, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/252-mott-street-new_york/15"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter",
+      "Same building as #14, which rented 12/6 in 12 days - units move fast"
+    ],
+    "concerns": [
+      "Small (2 rooms)",
+      "Walk-up"
+    ],
+    "fit": "Fresh Nolita listing with in-unit laundry; DALLAL units here have been renting within two weeks.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 5,
+      "bedroom": 5,
+      "location": 9,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-252-mott-st-12",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated Nolita 1BR with W/D, garden view",
+    "address": "252 Mott St",
+    "unit": "12",
+    "neighborhood": "Nolita",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No tenant broker fee (FARE Act notice on listing)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; city/garden view",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "High ceilings; no other prewar detail described",
+    "buildingType": "Prewar walk-up rental",
+    "yearBuilt": null,
+    "availableDate": "2026-12-06",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active, 'Available now', $4,995, 6 days on market, no price change, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/252-mott-street-new_york/12"
+      }
+    ],
+    "flags": [
+      "Pet policy not shown on unit page; appeared in StreetEasy pets-allowed filter"
+    ],
+    "concerns": [
+      "Small (2 rooms)",
+      "Walk-up"
+    ],
+    "fit": "Twin of #15 in the same building; in-unit laundry in prime Nolita.",
+    "scores": {
+      "loft": 4,
+      "laundry": 10,
+      "light": 5,
+      "cats": 4,
+      "price": 5,
+      "bedroom": 5,
+      "location": 9,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-7-platt-st-19b",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "FiDi new-development 1BR, high floor, 1.5 months free",
+    "address": "7 Platt St",
+    "unit": "19B",
+    "neighborhood": "Financial District",
+    "rent": 4661,
+    "netEffective": 4195,
+    "concession": "1.5 months free on 15-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown; 19th floor",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "New development; no prewar character",
+    "buildingType": "New-development elevator rental",
+    "yearBuilt": null,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "Shown as active on StreetEasy search results (W/D in unit + pets filters): $4,661 base / $4,195 net, 1.5 months free on 15-mo lease, Aura NYC LLC; unit page not opened, checked 2026-12-06",
+    "sources": [
+      {
+        "label": "StreetEasy search",
+        "url": "https://streeteasy.com/for-rent/downtown/price:-5500%7Cbeds:1%7Camenities:washer_dryer,pets?sort_by=price_asc&page=2"
+      }
+    ],
+    "flags": [
+      "Details from search card only - confirm layout, pet policy and fees"
+    ],
+    "concerns": [
+      "FiDi location less preferred",
+      "No prewar character"
+    ],
+    "fit": "Lowest net-effective new-construction 1BR with in-unit laundry; a fallback if character matters less.",
+    "scores": {
+      "loft": 1,
+      "laundry": 10,
+      "light": 6,
+      "cats": 4,
+      "price": 8,
+      "bedroom": 6,
+      "location": 6,
+      "amenities": 7
+    },
+    "firstSeen": "2026-12-06",
+    "lastChecked": "2026-12-06",
+    "priceHistory": [
+      {
+        "date": "2026-12-06",
+        "rent": 4661
       }
     ]
   }
