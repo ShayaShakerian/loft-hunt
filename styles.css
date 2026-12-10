@@ -145,6 +145,15 @@ td.num { white-space: nowrap; }
 
 .empty-state { padding: 26px; text-align: center; color: var(--muted); }
 
+/* Watchlist */
+.watchlist { border-color: #e9cf8f; background: linear-gradient(180deg, #fffaf0, var(--paper)); }
+.watch-table td { vertical-align: top; }
+.watch-table td:first-child { width: 34%; }
+.watch-table tr.alert td { background: #fdecea; }
+.watch-unit { display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 4px 0; }
+.watch-unit.urgent b a { color: var(--red); }
+.watch-alert { background: var(--red-soft); color: var(--red); font-weight: 700; padding: 10px 14px; border-radius: 10px; margin: 0 0 12px; }
+
 /* Hearts */
 .heart {
   font: inherit; font-size: 20px; line-height: 1; cursor: pointer; border: 0; background: none;

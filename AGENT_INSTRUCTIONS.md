@@ -83,6 +83,9 @@ Do this separately for each of the four lists. Never hand-edit `data/inventory.j
 4. Overwrite `data/raw/meta.json`:
    `{"lastUpdated": "YYYY-MM-DD", "reviewed": {"manhattan-loft": n, ...}, "summary": "...", "comparisonNote": "..."}`.
    The summary should cover both boroughs separately: new today, price changes, newly unavailable, best current picks.
+   Also include `"watchlist": [{"name": "611 West 56th Street", "priority": "urgent"|"watch", "units": "1BR",
+   "checked": "YYYY-MM-DD", "note": "what was checked / why nothing is available"}, ...]` — one entry per watchlist
+   building, in the table order. Watchlist units themselves go in `data/raw/watchlist.json` (merged automatically).
 5. Run `python3 scripts/merge.py YYYY-MM-DD` — it snapshots yesterday to `data/history/`, keeps `firstSeen`,
    appends price changes to `priceHistory`, and marks new listings.
 6. Validate (`python3 -m json.tool data/inventory.json > /dev/null`), then

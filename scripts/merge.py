@@ -50,12 +50,17 @@ def main():
     meta_path = RAW / "meta.json"
     meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
 
-    added = updated = 0
+    batches = []
     for name in LISTS:
         path = RAW / f"{name}.json"
-        if not path.exists():
-            continue
-        for item in json.loads(path.read_text()):
+        if path.exists():
+            batches += [(name, item) for item in json.loads(path.read_text())]
+    watch_path = RAW / "watchlist.json"
+    if watch_path.exists():
+        batches += [(item.get("list"), item) for item in json.loads(watch_path.read_text()) if item.get("list") in LISTS]
+
+    added = updated = 0
+    for name, item in batches:
             item["list"] = name
             item["borough"] = "Manhattan" if name.startswith("manhattan") else "Brooklyn"
             item["category"] = "loft" if name.endswith("loft") else "apartment"
@@ -88,6 +93,7 @@ def main():
     inv["lastUpdated"] = meta.get("lastUpdated") or today
     inv["listingsReviewed"] = meta.get("reviewed", inv.get("listingsReviewed", {}))
     inv["summary"] = meta.get("summary", inv.get("summary", ""))
+    inv["watchlist"] = meta.get("watchlist", inv.get("watchlist", []))
     inv["comparisonNote"] = (
         meta.get("comparisonNote")
         or ("Compared against previous inventory." if had_previous

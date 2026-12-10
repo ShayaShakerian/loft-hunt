@@ -112,6 +112,33 @@
     $("#weights").innerHTML = WEIGHTS.map(([, l, w]) => `<li>${esc(l)} — <b>${w}</b> pts</li>`).join("");
   }
 
+  function renderWatchlist() {
+    const host = $("#watchlist");
+    const buildings = inv.watchlist || [];
+    if (!buildings.length) return;
+    const hits = inv.listings.filter((l) => l.watchBuilding && ACTIVE.has(l.status) && !isStudio(l));
+    const rows = buildings.map((w) => {
+      const units = hits.filter((l) => l.watchBuilding === w.name).sort((x, y) => (x.rent || 0) - (y.rent || 0));
+      const urgent = w.priority === "urgent";
+      const unitHtml = units.length
+        ? units.map((l) => `<div class="watch-unit ${urgent ? "urgent" : ""}">${heart(l)}
+            <b>${link((l.sources || [])[0]?.url, `#${l.unit || "?"} · ${l.bedLabel || "?"}`)}</b>
+            <span>${money(l.rent)}${l.netEffective && l.netEffective !== l.rent ? ` (${money(l.netEffective)} net)` : ""}</span>
+            ${statusBadge(l.status)} ${laundryChip(l.laundry)} <span class="score ${scoreClass(score(l))}">${score(l)}</span>
+            ${isNew(l) ? '<span class="chip good">New today</span>' : ""}</div>`).join("")
+        : `<span class="muted">${esc(w.note || "Nothing available")}</span>`;
+      return `<tr class="${units.length && urgent ? "alert" : ""}">
+        <td><div class="t">${urgent ? "🚨 " : "⭐ "}${esc(w.name)}</div><div class="a">${esc(w.units || "")}${w.checked ? " · checked " + fmtDate(w.checked) : ""}</div></td>
+        <td>${unitHtml}</td></tr>`;
+    }).join("");
+    const urgentHits = hits.filter((l) => buildings.some((w) => w.name === l.watchBuilding && w.priority === "urgent"));
+    host.hidden = false;
+    host.innerHTML = `
+      <div class="section-head" style="margin-top:0"><h2>⭐ Watchlist buildings <span class="count-pill">${hits.length}</span></h2><span class="sub">Checked directly every run · shown even if a unit breaks other filters</span></div>
+      ${urgentHits.length ? `<p class="watch-alert">🚨 Priority alert: ${urgentHits.map((l) => `${esc(l.watchBuilding)} #${esc(l.unit || "?")} (${esc(l.bedLabel)}, ${money(l.rent)})`).join(" · ")}</p>` : ""}
+      <div class="table-wrap"><table class="mini watch-table"><tbody>${rows}</tbody></table></div>`;
+  }
+
   function renderBoroughStats() {
     const ls = inScope(state.borough);
     const act = ls.filter((l) => ACTIVE.has(l.status));
@@ -455,6 +482,6 @@
 
   fetch("data/inventory.json", { cache: "no-store" })
     .then((r) => r.json())
-    .then((data) => { inv = data; readHash(); renderMeta(); renderAll(); })
+    .then((data) => { inv = data; readHash(); renderMeta(); renderWatchlist(); renderAll(); })
     .catch(() => { $("#summary").innerHTML = "<h2>Executive summary</h2><p>Could not load the inventory data.</p>"; });
 })();

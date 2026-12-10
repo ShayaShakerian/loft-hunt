@@ -26,9 +26,9 @@
     "buildingType": "Converted industrial loft building (rental)",
     "yearBuilt": 1930,
     "availableDate": "Now",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $4,895, 44 days on market, no price changes; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'Rented 12/7/2026' at $4,895 after 45 days on market; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -59,13 +59,14 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 4895
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-30-washington-st-4q",
@@ -96,7 +97,7 @@
     "availableDate": "2026-12-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $5,750, 24 days on market, no price changes; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $5,750, 27 days on market, no price changes; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -123,13 +124,14 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 5750
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-239-banker-st-1e",
@@ -158,9 +160,9 @@
     "buildingType": "Converted factory loft building (rental)",
     "yearBuilt": 1915,
     "availableDate": "Now",
-    "status": "In Contract",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows 'In contract 12/3/2026' at $5,400 (listed 11/18/2026); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'Rented 12/7/2026' at $5,400 (in contract 12/3); checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -192,13 +194,14 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 5400
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-239-banker-st-3j",
@@ -229,7 +232,7 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $4,500, 86 days on market (last change -$100 on 10/21/26); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,500, 89 days on market (last change -$100 on 10/21/26); Linecity building page still lists 3-J as active; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -264,13 +267,14 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 4500
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-239-banker-st-1i",
@@ -301,7 +305,7 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $4,450, 38 days on market, no price changes; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,450, 41 days on market, no price changes; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -330,13 +334,14 @@
       "amenities": 4
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 4450
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-275-park-ave-2o",
@@ -367,7 +372,7 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $5,295 base / $4,707 net effective (2 months free, 18-mo lease), 33 days on market; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $5,295 base / $4,707 net effective (2 months free, 18-mo lease), 36 days on market; headline 'Renovated One-Bedroom Loft with Den, Laundry'; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -395,13 +400,14 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 5295
       }
-    ]
+    ],
+    "renovated": "Yes"
   },
   {
     "id": "b-loft-275-park-ave-5f",
@@ -432,7 +438,7 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $6,050 base / $5,378 net effective (2 months free, 18-mo lease), 39 days on market; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $6,050 base / $5,378 net effective (2 months free, 18-mo lease), 42 days on market; headline 'Renovated Two-Bedroom, Two-Bathroom Loft'; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -459,13 +465,14 @@
       "amenities": 6
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 6050
       }
-    ]
+    ],
+    "renovated": "Yes"
   },
   {
     "id": "b-loft-65-s-11th-st-2f",
@@ -476,7 +483,7 @@
     "address": "65 South 11th St (456 Berry St)",
     "unit": "2F",
     "neighborhood": "Williamsburg",
-    "rent": 3900,
+    "rent": 3800,
     "netEffective": null,
     "concession": null,
     "brokerFee": "Unknown",
@@ -485,7 +492,7 @@
     "bedLabel": "1 BR",
     "baths": 1,
     "sqft": null,
-    "laundry": "In building",
+    "laundry": "In-unit",
     "pets": "Case by case",
     "threeCats": "Unclear",
     "light": "Corner unit, double exposure, 'amazing natural light'",
@@ -496,7 +503,7 @@
     "availableDate": "2027-01-01",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $3,900 (dropped $100 on 11/23/26), 18 days on market; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $3,800 after a second $100 drop on 12/9/26 (was $3,900), 21 days on market; open house Thu 12/10 6–6:30 PM; description now states 'Laundry in unit' and home features list Washer/dryer; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -505,32 +512,34 @@
     ],
     "flags": [
       "StreetEasy lists only 2 rooms — confirm separate bedroom",
-      "Pet policy not shown; another unit in building was 'case by case' (EXR)"
+      "Pet policy not shown; another unit in building was 'case by case' (EXR)",
+      "Listing text says 'Laundry in unit' (building also has laundry room) — confirm W/D is inside the apartment"
     ],
     "concerns": [
-      "No in-unit laundry",
       "Few interior details/photos",
       "Not available until Jan 1"
     ],
     "fit": "Cheapest real loft found in prime South Williamsburg near the ferry; verify bedroom layout and cat approval.",
     "scores": {
       "loft": 7,
-      "laundry": 5,
+      "laundry": 10,
       "light": 8,
       "cats": 4,
-      "price": 9,
+      "price": 10,
       "bedroom": 6,
       "location": 8,
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 3900
       }
-    ]
+    ],
+    "renovated": "Unknown",
+    "unicornBlocker": "Separate bedroom unconfirmed (StreetEasy lists only 2 rooms) and in-unit laundry newly stated — confirm both"
   },
   {
     "id": "b-loft-93-underhill-ave-2e",
@@ -561,7 +570,7 @@
     "availableDate": "2026-12-18",
     "status": "In Contract",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows 'In contract 11/30/2026' at $4,800 (listed 11/27/2026); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page still shows 'In contract 11/30/2026' at $4,800; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -593,13 +602,14 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 4800
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-99-gold-st-3c",
@@ -630,7 +640,7 @@
     "availableDate": "2026-12-07",
     "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows 'Rented 12/2/2026' at $5,800 (in contract 12/1 at $5,450, price raised +$350 on rental day); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'Rented 12/2/2026' at $5,800; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -664,13 +674,18 @@
       "amenities": 7
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 5450
+      },
+      {
+        "date": "2026-12-06",
+        "rent": 5800
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-184-kent-ave-d505",
@@ -701,7 +716,7 @@
     "availableDate": "Now",
     "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows 'Rented 11/30/2026' at $6,000; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'Rented 11/30/2026' at $6,000; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -734,13 +749,14 @@
       "amenities": 9
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 6000
       }
-    ]
+    ],
+    "renovated": "Yes"
   },
   {
     "id": "b-loft-360-furman-st-445",
@@ -771,7 +787,7 @@
     "availableDate": "2027-01-01",
     "status": "In Contract",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page still shows 'In contract 11/28/2026' at $6,350; Linecity building page shows 'Applications'; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page still shows 'In contract 11/28/2026' at $6,350; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -800,13 +816,14 @@
       "amenities": 9
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 6350
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-360-furman-st-703",
@@ -837,7 +854,7 @@
     "availableDate": "2026-12-01",
     "status": "Delisted",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows 'No longer available 12/2/2026' (owner listing, $6,000); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'No longer available 12/2/2026' (owner listing, $6,000); checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -866,13 +883,14 @@
       "amenities": 9
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 6000
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-125-green-st-3e",
@@ -883,7 +901,7 @@
     "address": "125 Green St",
     "unit": "3E",
     "neighborhood": "Greenpoint",
-    "rent": 3850,
+    "rent": 3600,
     "netEffective": null,
     "concession": "All utilities included",
     "brokerFee": "Unknown",
@@ -903,7 +921,7 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $3,850, 29 days on market (last change -$145 on 11/17/26); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $3,600 after a $250 drop on 12/7/26 (was $3,850), 32 days on market; utilities included; Linecity building page also lists 3-E at $3,600; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -940,13 +958,14 @@
       "amenities": 3
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 3850
       }
-    ]
+    ],
+    "renovated": "Yes"
   },
   {
     "id": "b-loft-163-n-6th-st-b13",
@@ -975,9 +994,9 @@
     "buildingType": "Historic church conversion (rental)",
     "yearBuilt": 1900,
     "availableDate": "2027-01-01",
-    "status": "Available",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $6,000 after a $250 drop on 12/3/26 (was $6,250), 20 days on market; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'Rented 12/8/2026' at $6,000 after 22 days on market; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1010,13 +1029,18 @@
       "amenities": 5
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 6250
+      },
+      {
+        "date": "2026-12-06",
+        "rent": 6000
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "id": "b-loft-475-kent-ave-306",
@@ -1047,7 +1071,7 @@
     "availableDate": "Now",
     "status": "Available",
     "verified": true,
-    "statusEvidence": "StreetEasy unit page shows Available now, $7,850, 150 days on market (last change -$250 on 11/20/26); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $7,850, 153 days on market (last change -$250 on 11/20/26); checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1078,13 +1102,14 @@
       "amenities": 7
     },
     "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "priceHistory": [
       {
         "date": "2026-11-28",
         "rent": 7850
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1106,7 +1131,7 @@
       "Hurricane evacuation zone 1 (DUMBO waterfront)"
     ],
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "id": "b-loft-25-washington-st-5l",
     "title": "DUMBO 1BR loft in 1902 Two Trees warehouse, in-unit W/D",
     "address": "25 Washington St",
@@ -1126,7 +1151,7 @@
     "buildingType": "Converted warehouse loft building (rental)",
     "yearBuilt": 1902,
     "availableDate": "2026-12-15",
-    "statusEvidence": "StreetEasy unit page shows 'Rented 12/5/2026' at $4,663 after 6 days on market; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows 'Rented 12/5/2026' at $4,663; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1149,7 +1174,8 @@
         "date": "2026-11-29",
         "rent": 4663
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1171,7 +1197,7 @@
       "Listing agent not ID-verified on RentHop"
     ],
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "id": "b-loft-350-manhattan-ave-307",
     "title": "East Williamsburg 1BR in 1910 factory loft, exposed brick and original factory windows",
     "address": "350 Manhattan Ave",
@@ -1191,7 +1217,7 @@
     "buildingType": "Converted factory loft building",
     "yearBuilt": 1910,
     "availableDate": "2026-12-01",
-    "statusEvidence": "RentHop listing now labeled 'LEASED / EXPIRED' at $4,000; no StreetEasy unit page (404); checked 2026-12-06",
+    "statusEvidence": "RentHop listing still labeled 'LEASED / EXPIRED' at $4,000; no active listing found; checked 2026-12-09",
     "sources": [
       {
         "label": "RentHop",
@@ -1214,7 +1240,8 @@
         "date": "2026-11-29",
         "rent": 4000
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1235,7 +1262,7 @@
       "Far from subway (G about 0.6 mi)"
     ],
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "id": "b-loft-10-grand-ave-707",
     "title": "Clinton Hill 2BR/2BA corner loft in 1935 former factory (Grand Avenue Lofts), in-unit W/D",
     "address": "10 Grand Ave",
@@ -1255,7 +1282,7 @@
     "buildingType": "Converted factory loft building (rental)",
     "yearBuilt": 1935,
     "availableDate": "Now",
-    "statusEvidence": "StreetEasy unit page shows Available now, $5,550 base / $4,933 net effective (2 months free, 18-mo lease), 26 days on market; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $5,550 base / $4,933 net effective (2 months free, 18-mo lease), 29 days on market; headline 'Renovated, Corner Unit 2-Bedroom Loft'; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1282,7 +1309,9 @@
         "date": "2026-11-29",
         "rent": 5550
       }
-    ]
+    ],
+    "renovated": "Yes",
+    "unicornBlocker": "Former-tenant review alleges pests and windowless rooms; 2BR"
   },
   {
     "list": "brooklyn-loft",
@@ -1303,7 +1332,7 @@
       "Listing broker based in Lakewood, NJ"
     ],
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "id": "b-loft-70-wyckoff-ave-g1",
     "title": "Bushwick 2BR loft in 1931 factory building, 18-ft ceilings, steps from L",
     "address": "70 Wyckoff Ave",
@@ -1323,7 +1352,7 @@
     "buildingType": "Converted industrial loft building (rental)",
     "yearBuilt": 1931,
     "availableDate": "Now",
-    "statusEvidence": "StreetEasy unit page shows Available now, $4,695 base / $4,304 net effective (1 month free, 12-mo lease), listed 11/25/2026; checked 2026-12-06",
+    "statusEvidence": "StreetEasy Bushwick loft search shows LOFT G1 at $4,695 base / $4,304 net effective (1 month free, 12-mo lease); Linecity listing (unit 1-G) active, available now, updated ~19h before check (unit page on StreetEasy returned 403); checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1346,7 +1375,8 @@
         "date": "2026-11-29",
         "rent": 4695
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1368,7 +1398,7 @@
       "Unit under renovation"
     ],
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "id": "b-loft-337-kent-ave-2e",
     "title": "South Williamsburg 1BR industrial loft, exposed brick and beams, no fee",
     "address": "337 Kent Ave",
@@ -1388,7 +1418,7 @@
     "buildingType": "Converted industrial loft building (rental)",
     "yearBuilt": 1900,
     "availableDate": "Now",
-    "statusEvidence": "RentHop listing active at $5,750 (no fee, immediate move-in); Linecity shows rent drop from $5,999 to $5,750 on 12/02/2026, available now; checked 2026-12-06",
+    "statusEvidence": "RentHop listing active at $5,750 (exclusive, no fee, immediate move-in, 'posted 4 days ago'); checked 2026-12-09",
     "sources": [
       {
         "label": "RentHop",
@@ -1410,8 +1440,13 @@
       {
         "date": "2026-11-29",
         "rent": 5999
+      },
+      {
+        "date": "2026-12-06",
+        "rent": 5750
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1431,7 +1466,7 @@
       "Waterfront flood zone"
     ],
     "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "id": "b-loft-475-kent-ave-608",
     "title": "Williamsburg waterfront 2BR/2BA loft in 1911 factory (475 Kent), in-unit W/D",
     "address": "475 Kent Ave",
@@ -1451,7 +1486,7 @@
     "buildingType": "Converted factory loft building (rental)",
     "yearBuilt": 1911,
     "availableDate": "2026-12-01",
-    "statusEvidence": "StreetEasy unit page shows Available now, $9,500, 26 days on market, no price changes; checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available now, $9,500, 29 days on market, no price changes; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1474,7 +1509,8 @@
         "date": "2026-11-29",
         "rent": 9500
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1484,7 +1520,7 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "verified": true,
     "status": "Available",
     "id": "b-loft-44-berry-st-4e",
@@ -1507,8 +1543,12 @@
     "buildingType": "Converted factory loft building (rental)",
     "yearBuilt": 1919,
     "availableDate": "Now",
-    "statusEvidence": "Linecity listing active (initial rent 11/05/2026, $5,350, available now, updated ~14h before check); Linecity building page lists 4-E as Active; checked 2026-12-06",
+    "statusEvidence": "Original Linecity listing (3929340) now 'Off Market', but the unit was relisted as 'E-4' (Linecity 3946070, 'New this week', $5,350, same 1BR/1BA loft); 44 Berry building page lists it as the only active rental; checked 2026-12-09",
     "sources": [
+      {
+        "label": "Linecity (relisted)",
+        "url": "https://www.linecity.com/listing/3946070/44-Berry-44-Berry-Street-Williamsburg-Brooklyn-NY-Rent"
+      },
       {
         "label": "Linecity",
         "url": "https://www.linecity.com/listing/3929340/44-Berry-44-Berry-Street-Williamsburg-Brooklyn-NY-Rent"
@@ -1520,7 +1560,8 @@
     ],
     "flags": [
       "'Photos represent finishes' — may not be this exact unit",
-      "Listing copy says 'loft-like' but the building is a genuine factory conversion"
+      "Listing copy says 'loft-like' but the building is a genuine factory conversion",
+      "Relisted 12/2026 under unit label 'E-4'"
     ],
     "concerns": [
       "No in-unit laundry (laundry room in building)"
@@ -1541,7 +1582,8 @@
         "date": "2026-12-06",
         "rent": 5350
       }
-    ]
+    ],
+    "renovated": "Yes"
   },
   {
     "list": "brooklyn-loft",
@@ -1551,7 +1593,7 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "verified": true,
     "status": "Available",
     "id": "b-loft-184-kent-ave-c413",
@@ -1574,7 +1616,7 @@
     "buildingType": "Converted warehouse (condo, full-service)",
     "yearBuilt": 1915,
     "availableDate": "Now",
-    "statusEvidence": "Linecity listing 'New this week' (initial rent 12/01/2026, $6,500, available now); Linecity building page lists C-413 as Active; checked 2026-12-06",
+    "statusEvidence": "Linecity listing active at $6,500, available now, updated ~19h before check; checked 2026-12-09",
     "sources": [
       {
         "label": "Linecity",
@@ -1605,7 +1647,8 @@
         "date": "2026-12-06",
         "rent": 6500
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1615,7 +1658,7 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "verified": true,
     "status": "Available",
     "id": "b-loft-57-jay-st-3c",
@@ -1638,7 +1681,7 @@
     "buildingType": "Converted industrial loft building (rental)",
     "yearBuilt": 1931,
     "availableDate": "Now",
-    "statusEvidence": "StreetEasy unit page showed Available now, $7,500, 32 days on market; Linecity building page lists 3-C as Active (updated a day before check); checked 2026-12-06",
+    "statusEvidence": "Linecity 57 Jay Street building page lists 3-C as active at $7,500 (updated today); StreetEasy shows 2 available units in building; checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1674,7 +1717,8 @@
         "date": "2026-12-06",
         "rent": 7500
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1684,13 +1728,13 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "verified": true,
     "status": "Available",
     "id": "b-loft-63-n-3rd-st-412",
     "title": "Mill-building loft at 63 N 3rd: 1,000 sf open space with 14' concrete ceilings",
     "address": "63 North 3rd St",
-    "unit": "412",
+    "unit": "410",
     "neighborhood": "Williamsburg (North Side, Kent/Wythe)",
     "rent": 6600,
     "brokerFee": "Unknown (Brick & Mortar)",
@@ -1707,8 +1751,12 @@
     "buildingType": "Converted factory loft building (walk-up)",
     "yearBuilt": 1928,
     "availableDate": null,
-    "statusEvidence": "CityRealty unit page updated 12/6/2026: $6,600 (-2.9%), listed 10/21/2026, 46 days on market; StreetEasy loft search on 2026-12-06 also shows a 63 N 3rd St #410 at $6,600, 980 sf, from the same broker (possibly the same unit)",
+    "statusEvidence": "CityRealty shows #412 'unavailable as of Dec 9, 2026' and the same $6,600 ~1,000 sf 1BR relisted the same day as #410 by the same broker (Brick & Mortar); StreetEasy shows 63 North 3rd St #410 active at $6,600, 980 sf — treated as a unit-number correction; checked 2026-12-09",
     "sources": [
+      {
+        "label": "CityRealty (#410)",
+        "url": "https://www.cityrealty.com/nyc/williamsburg/63-north-3rd-street/67968/410/ISixLsPgxR"
+      },
       {
         "label": "CityRealty",
         "url": "https://www.cityrealty.com/nyc/williamsburg/63-north-3rd-street/67968/412/sKcnlxJzCL"
@@ -1721,7 +1769,8 @@
     "flags": [
       "Pet policy conflict: CityRealty says pets allowed, NestApple feed says 'No Pets' — must confirm",
       "Listing notes the unit is ONE LARGE OPEN SPACE (no walled bedroom)",
-      "Unit number discrepancy: StreetEasy shows #410 at the same price and broker"
+      "Unit number discrepancy: StreetEasy shows #410 at the same price and broker",
+      "Relisted 12/9/2026 as #410 (previously #412) — confirm unit number with broker"
     ],
     "concerns": [
       "Walk-up building",
@@ -1743,7 +1792,8 @@
         "date": "2026-12-06",
         "rent": 6600
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1753,9 +1803,9 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "verified": true,
-    "status": "Available",
+    "status": "Rented",
     "id": "b-loft-239-banker-st-1m",
     "title": "Sweater Factory Lofts corner studio with flex-wall option and exposed brick",
     "address": "239 Banker St",
@@ -1776,7 +1826,7 @@
     "buildingType": "Converted factory loft building (rental)",
     "yearBuilt": 1915,
     "availableDate": "Now",
-    "statusEvidence": "Linecity building page lists 1-M as Active at $4,700 (back on market 10/02/2026, updated 2 days before check); checked 2026-12-06",
+    "statusEvidence": "Linecity listing status now 'Rented' at $4,700 (updated 2 days before check); checked 2026-12-09",
     "sources": [
       {
         "label": "Linecity",
@@ -1809,7 +1859,8 @@
         "date": "2026-12-06",
         "rent": 4700
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1819,9 +1870,9 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
-    "verified": true,
-    "status": "Available",
+    "lastChecked": "2026-12-09",
+    "verified": false,
+    "status": "Status Unverified",
     "id": "b-loft-70-washington-st-6s",
     "title": "70 Washington St 2BR corner loft, 11' beamed ceilings, in-unit W/D, full service",
     "address": "70 Washington St",
@@ -1842,7 +1893,7 @@
     "buildingType": "Converted industrial loft (condo, full-service)",
     "yearBuilt": 1911,
     "availableDate": "2027-01-01",
-    "statusEvidence": "Linecity listing active at $8,500 (initial 11/19/2026) but status 'Applications' since 11/25/2026; available 1/1/2027; checked 2026-12-06",
+    "statusEvidence": "Linecity listing still shows status 'Application' at $8,500 (updated a day before check) and the 6-S rental no longer appears among active rentals on the 70 Washington building page; checked 2026-12-09",
     "sources": [
       {
         "label": "Linecity",
@@ -1874,7 +1925,8 @@
         "date": "2026-12-06",
         "rent": 8500
       }
-    ]
+    ],
+    "renovated": "Unknown"
   },
   {
     "list": "brooklyn-loft",
@@ -1884,7 +1936,7 @@
     "concession": null,
     "monthlyFees": null,
     "firstSeen": "2026-12-06",
-    "lastChecked": "2026-12-06",
+    "lastChecked": "2026-12-09",
     "verified": true,
     "status": "Available",
     "id": "b-loft-99-gold-st-4h",
@@ -1907,7 +1959,7 @@
     "buildingType": "Converted industrial building (rental, doorman)",
     "yearBuilt": null,
     "availableDate": "2027-01-06",
-    "statusEvidence": "StreetEasy unit page shows Available 1/6/2027, $4,300, 4 days on market (listed 12/2/2026); checked 2026-12-06",
+    "statusEvidence": "StreetEasy unit page shows Available 1/6/2027, $4,300, 7 days on market (listed 12/2/2026); checked 2026-12-09",
     "sources": [
       {
         "label": "StreetEasy",
@@ -1938,6 +1990,412 @@
       {
         "date": "2026-12-06",
         "rent": 4300
+      }
+    ],
+    "renovated": "Unknown"
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "firstSeen": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "id": "b-loft-255-mckibbin-st-205",
+    "title": "McKibbin Lofts 2nd-floor open 1BR loft in converted factory",
+    "address": "255 McKibbin St",
+    "unit": "205",
+    "neighborhood": "East Williamsburg",
+    "rent": 5499,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "'High ceilings and large industrial windows keep the space bright and airy'; exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Famous McKibbin Lofts — 1931 garment/knitting factory converted to lofts; high ceilings, large industrial windows, open plan",
+    "renovated": "Unknown",
+    "buildingType": "Converted factory loft building (rental)",
+    "yearBuilt": 1931,
+    "availableDate": "2027-01-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $5,499 total monthly price, listed 12/8/2026 by Outlive; building page shows 4 units for rent; checked 2026-12-09",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/255-mc-kibbin-street-brooklyn/205"
+      }
+    ],
+    "flags": [
+      "Price shown is StreetEasy 'total monthly price' incl. required fees — base rent may be slightly lower",
+      "Pet policy not shown on listing (prior building listings: cats & dogs allowed)",
+      "Bedroom layout in open loft unconfirmed"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Building has a party-loft reputation — check noise",
+      "Industrial block near Montrose L"
+    ],
+    "fit": "Authentic, roomy East Williamsburg factory loft with big windows under $5.5K; trade-offs are shared laundry and a gritty block.",
+    "scores": {
+      "loft": 9,
+      "laundry": 5,
+      "light": 7,
+      "cats": 5,
+      "price": 7,
+      "bedroom": 5,
+      "location": 6,
+      "amenities": 4
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "rent": 5499
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "firstSeen": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "id": "b-loft-255-mckibbin-st-505",
+    "title": "McKibbin Lofts huge open loft with oversized industrial windows",
+    "address": "255 McKibbin St",
+    "unit": "505",
+    "neighborhood": "East Williamsburg",
+    "rent": 6500,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "'Soaring ceilings and oversized industrial windows bring in great natural light throughout the day'; top floor",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1931 garment/knitting factory (McKibbin Lofts); soaring ceilings, oversized industrial windows",
+    "renovated": "Unknown",
+    "buildingType": "Converted factory loft building (rental)",
+    "yearBuilt": 1931,
+    "availableDate": "2027-01-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy unit page shows Available 1/1/2027, $6,500 total monthly price, listed 12/8/2026 by Outlive (last rented 5/2025 at $5,500); checked 2026-12-09",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/255-mc-kibbin-street-brooklyn/505"
+      }
+    ],
+    "flags": [
+      "Price is StreetEasy 'total monthly price' incl. required fees",
+      "+$1,000 vs. last lease in 2025",
+      "Pet policy not shown"
+    ],
+    "concerns": [
+      "Above $6K",
+      "No in-unit laundry",
+      "Industrial block"
+    ],
+    "fit": "Big, bright top-floor genuine factory loft, but pricey for shared laundry and the location.",
+    "scores": {
+      "loft": 9,
+      "laundry": 5,
+      "light": 8,
+      "cats": 5,
+      "price": 4,
+      "bedroom": 5,
+      "location": 6,
+      "amenities": 4
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "rent": 6500
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "firstSeen": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "id": "b-loft-345-eldert-st-212",
+    "title": "Bushwick factory-conversion 2BR loft near Halsey L",
+    "address": "345 Eldert St",
+    "unit": "212",
+    "neighborhood": "Bushwick",
+    "rent": 4295,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In building",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "'Great lighting' per listing; exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1914 factory converted to lofts; ~15-ft ceilings and large windows typical in building; StreetEasy 'Loft' tag",
+    "renovated": "Unknown",
+    "buildingType": "Converted factory loft building (rental)",
+    "yearBuilt": 1914,
+    "availableDate": "Now",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy unit page shows Available now, $4,295 (listed 12/8/2026 at $4,300, -$5 same day), 1 day on market; checked 2026-12-09",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/345-eldert-street-brooklyn/212"
+      },
+      {
+        "label": "CityRealty (building)",
+        "url": "https://www.cityrealty.com/nyc/bushwick/345-eldert-street/64711"
+      }
+    ],
+    "flags": [
+      "Pet policy from other 345 Eldert listings (pets allowed) — confirm for this unit",
+      "Some building layouts put bedrooms on a lofted level — confirm real bedrooms with windows"
+    ],
+    "concerns": [
+      "No in-unit laundry",
+      "Outer Bushwick (Halsey L) — longer commute",
+      "3 hazardous HPD violations open on building"
+    ],
+    "fit": "Cheapest genuine factory loft with 2 bedrooms plus pool/gym amenities; location and shared laundry are the trade-offs.",
+    "scores": {
+      "loft": 7,
+      "laundry": 5,
+      "light": 6,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 6,
+      "location": 4,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "rent": 4295
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": 5994,
+    "concession": "1.5 months free on 12-month lease",
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "firstSeen": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "id": "b-loft-57-jay-st-2b",
+    "title": "DUMBO 3BR loft at 57 Jay St with in-unit W/D",
+    "address": "57 Jay St",
+    "unit": "2B",
+    "neighborhood": "DUMBO",
+    "rent": 6850,
+    "beds": 3,
+    "bedLabel": "3 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "City view; low (2nd) floor; exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1931 DUMBO loft building; listing touts 'classic character' loft with hardwood floors",
+    "renovated": "Unknown",
+    "buildingType": "Prewar DUMBO loft building (rental)",
+    "yearBuilt": 1931,
+    "availableDate": "Now",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy unit page shows Available now, $6,850 base / $5,994 net effective (1.5 months free, 12-mo lease), 68 days on market (raised +$455 on 11/12/26); checked 2026-12-09",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/57-jay-street-brooklyn/2b"
+      }
+    ],
+    "flags": [
+      "Net-effective $5,994 — base rent is $6,850",
+      "3 bedrooms but only 1 bath",
+      "Same building as tracked 57 Jay #3C"
+    ],
+    "concerns": [
+      "Above $6K base",
+      "Low floor",
+      "Pet policy not shown"
+    ],
+    "fit": "Prime DUMBO loft with in-unit laundry; base rent is over budget though net-effective dips under $6K.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 4,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 3
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "rent": 6850
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "firstSeen": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "id": "b-loft-75-poplar-st-3h",
+    "title": "Brooklyn Heights duplex 2BR, 16' vaulted ceiling, skylights, parking",
+    "address": "75 Poplar St",
+    "unit": "3H",
+    "neighborhood": "Brooklyn Heights",
+    "rent": 8500,
+    "beds": 2,
+    "bedLabel": "2 BR (duplex)",
+    "baths": 1.5,
+    "sqft": 942,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "South-facing windows plus dramatic skylights",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 building converted to condos; 16-ft vaulted living-room ceiling, skylights, duplex; StreetEasy 'Loft' tag — industrial origin not stated in listing",
+    "renovated": "Unknown",
+    "buildingType": "Prewar converted condo building (1910)",
+    "yearBuilt": 1910,
+    "availableDate": "Now",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy unit page shows Available now, $8,500, 21 days on market (listed 11/18/2026 by Compass); checked 2026-12-09",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/75-poplar-street-brooklyn/3h"
+      }
+    ],
+    "flags": [
+      "Loft character is architectural (vaulted ceiling, skylights) rather than clearly industrial — confirm",
+      "Parking included per headline",
+      "Wood-burning fireplace"
+    ],
+    "concerns": [
+      "Well above $6K",
+      "+72% vs. 2020 lease ($4,950)"
+    ],
+    "fit": "Bright, characterful Brooklyn Heights duplex with W/D and parking, but expensive and only loosely a 'true' loft.",
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 8,
+      "cats": 5,
+      "price": 2,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 5
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "rent": 8500
+      }
+    ]
+  },
+  {
+    "list": "brooklyn-loft",
+    "borough": "Brooklyn",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "firstSeen": "2026-12-09",
+    "lastChecked": "2026-12-09",
+    "id": "b-loft-103-n-10th-st-4b1",
+    "title": "Soda Factory Lofts 1BR — exposed brick, wood columns, in-unit W/D",
+    "address": "103 North 10th St",
+    "unit": "4B1",
+    "neighborhood": "Williamsburg",
+    "rent": 5400,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Confirm with broker",
+    "light": "Unknown",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Soda Factory Lofts (1928 Brooklyn Bottling Co./Dr. Brown's soda factory); exposed brick, original wood columns, high exposed-wood ceilings; private W/D in units",
+    "renovated": "Unknown",
+    "buildingType": "Converted factory loft building (rental)",
+    "yearBuilt": 1928,
+    "availableDate": null,
+    "status": "Status Unverified",
+    "verified": false,
+    "statusEvidence": "StreetEasy Williamsburg loft/W-D search shows 103 North 10th Street #4B1 at $5,400 (1BR, Wyckoff Heights Realty), but Linecity shows 103 N 10th #4-B 'Rented' 11/29/26 at the same $5,400 and unit page could not be loaded; checked 2026-12-09",
+    "sources": [
+      {
+        "label": "StreetEasy search",
+        "url": "https://streeteasy.com/for-rent/williamsburg/price:-6500%7Cbeds:%3E=1%7Camenities:loft?sort_by=listed_desc"
+      },
+      {
+        "label": "CityRealty (building)",
+        "url": "https://www.cityrealty.com/nyc/williamsburg/soda-factory-lofts-103-north-10th-street/70510"
+      }
+    ],
+    "flags": [
+      "Conflicting status: may be the same unit Linecity marks rented 11/29",
+      "Unit-level details (light, layout, pets) not available"
+    ],
+    "concerns": [
+      "Possibly already rented"
+    ],
+    "fit": "Top-tier authentic North Williamsburg factory loft with in-unit W/D at $5,400 — worth a quick call, but likely gone.",
+    "scores": {
+      "loft": 9,
+      "laundry": 10,
+      "light": 5,
+      "cats": 5,
+      "price": 7,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 7
+    },
+    "priceHistory": [
+      {
+        "date": "2026-12-09",
+        "rent": 5400
       }
     ]
   }
