@@ -1,0 +1,60 @@
+[
+  {
+    "id": "m-loft-254-park-ave-s-9d",
+    "list": "manhattan-loft",
+    "borough": "Manhattan",
+    "category": "loft",
+    "title": "254 PAS corner 2BR/2.5BA with 11' beamed ceilings, oversized windows, in-unit W/D",
+    "address": "254 Park Avenue South",
+    "unit": "9D",
+    "neighborhood": "Flatiron",
+    "rent": 14995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown — Douglas Elliman listing; confirm under FARE Act",
+    "monthlyFees": null,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 2.5,
+    "sqft": 1415,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Corner unit, two full walls of oversized windows, eastern exposure (morning sun)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1913 Beaux-Arts limestone commercial building converted to condos; 11' beamed ceilings, very large windows. Finishes are modern (black wide-plank floors); no exposed brick or original floors mentioned",
+    "renovated": "Yes",
+    "buildingType": "Prewar (1913) commercial-to-condo conversion, full-service doorman building",
+    "yearBuilt": 1913,
+    "availableDate": "2026-12-10",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "2026-12-10: StreetEasy unit page shows Available now at $14,995, listed 11/30/2026 by Douglas Elliman, 10 days on market (previously rented 12/11/2025 at $12,950)",
+    "sources": [
+      { "label": "StreetEasy", "url": "https://streeteasy.com/building/254-pas/9d" },
+      { "label": "StreetEasy building", "url": "https://streeteasy.com/building/254-pas" },
+      { "label": "Coldwell Banker (stale $10,078 ask)", "url": "https://www.coldwellbankerny.com/ListingDetails/2804827/254-Park-Avenue-South-Flatiron-District-New-York-NY-10010" }
+    ],
+    "flags": [
+      "⭐ Watchlist building",
+      "Above $6K",
+      "Marketed as 'loft-style' — prewar conversion, modern finishes",
+      "Pet policy conflict across sources"
+    ],
+    "concerns": [
+      "Rent $14,995 is far above budget, and up from $12,950 when it last rented in Dec 2025",
+      "Some syndicated sites still show an older $10,078 ask; StreetEasy's $14,995 is the current figure",
+      "StreetEasy says pets allowed, but one Elliman syndication (Breu Churchill) says 'No Pets' — confirm cats",
+      "Not stated as furnished, but the price jump suggests asking whether it's offered furnished",
+      "Building fees: $700 lease application, $1,000 move-in fee, $1,000 move-out fee, $1,000 refundable move-in deposit",
+      "Buzzedin reports 158 open HPD violations at the address"
+    ],
+    "fit": "A genuine 254 PAS hit: big, bright corner 2BR with in-unit W/D in a full-service Flatiron building. Loft character is moderate (beamed ceilings, huge windows, modern finishes), and the price is far above budget.",
+    "unicornBlocker": "Rent $14,995 far above $6,000 cap; pet policy conflicting",
+    "scores": { "loft": 6, "laundry": 10, "light": 8, "cats": 5, "price": 1, "bedroom": 7, "location": 9, "amenities": 8 },
+    "firstSeen": "2026-12-10",
+    "lastChecked": "2026-12-10",
+    "priceHistory": [{ "date": "2026-12-10", "rent": 14995 }],
+    "watchBuilding": "254 PAS — 254 Park Avenue South"
+  }
+]

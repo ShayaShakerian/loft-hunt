@@ -112,31 +112,58 @@
     $("#weights").innerHTML = WEIGHTS.map(([, l, w]) => `<li>${esc(l)} — <b>${w}</b> pts</li>`).join("");
   }
 
+  const watchHits = () => inv.listings.filter((l) => l.watchBuilding && ACTIVE.has(l.status) && !isStudio(l));
+  const watchBuildings = () => [...(inv.watchlist || [])].sort((x, y) => (x.rank ?? 99) - (y.rank ?? 99));
+
   function renderWatchlist() {
     const host = $("#watchlist");
-    const buildings = inv.watchlist || [];
+    const buildings = watchBuildings();
     if (!buildings.length) return;
-    const hits = inv.listings.filter((l) => l.watchBuilding && ACTIVE.has(l.status) && !isStudio(l));
-    const rows = buildings.map((w) => {
+    const hits = watchHits();
+    const urgent = hits.filter((l) => buildings.some((w) => w.name === l.watchBuilding && w.priority === "urgent"));
+    host.hidden = false;
+    host.innerHTML = `<div class="watch-strip">
+      <span>⭐ <b>${hits.length}</b> unit${hits.length === 1 ? "" : "s"} available across your <b>${buildings.length}</b> favorite &amp; watchlist buildings</span>
+      <button type="button" class="btn" data-goto="Favorites">Open Favorites →</button></div>
+      ${urgent.length ? `<p class="watch-alert">🚨 Priority alert: ${urgent.map((l) => `${esc(l.watchBuilding)} #${esc(l.unit || "?")} (${esc(l.bedLabel)}, ${money(l.rent)})`).join(" · ")}</p>` : ""}`;
+  }
+
+  function unitRow(l, urgent) {
+    return `<div class="watch-unit ${urgent ? "urgent" : ""}">${heart(l)}
+      <b>${link((l.sources || [])[0]?.url, `#${l.unit || "?"} · ${l.bedLabel || "?"}`)}</b>
+      <span>${money(l.rent)}${l.netEffective && l.netEffective !== l.rent ? ` (${money(l.netEffective)} net)` : ""}</span>
+      ${statusBadge(l.status)} ${laundryChip(l.laundry)} <span class="score ${scoreClass(score(l))}">${score(l)}</span>
+      ${isUnicorn(l) ? '<span class="chip good">🦄 Unicorn</span>' : ""}
+      ${isPremium(l) ? '<span class="chip warn">Above $6K</span>' : ""}
+      ${isNew(l) ? '<span class="chip good">New today</span>' : ""}</div>`;
+  }
+
+  function renderFavorites() {
+    const buildings = watchBuildings();
+    const hits = watchHits();
+    const cards = buildings.map((w) => {
       const units = hits.filter((l) => l.watchBuilding === w.name).sort((x, y) => (x.rent || 0) - (y.rent || 0));
       const urgent = w.priority === "urgent";
-      const unitHtml = units.length
-        ? units.map((l) => `<div class="watch-unit ${urgent ? "urgent" : ""}">${heart(l)}
-            <b>${link((l.sources || [])[0]?.url, `#${l.unit || "?"} · ${l.bedLabel || "?"}`)}</b>
-            <span>${money(l.rent)}${l.netEffective && l.netEffective !== l.rent ? ` (${money(l.netEffective)} net)` : ""}</span>
-            ${statusBadge(l.status)} ${laundryChip(l.laundry)} <span class="score ${scoreClass(score(l))}">${score(l)}</span>
-            ${isNew(l) ? '<span class="chip good">New today</span>' : ""}</div>`).join("")
-        : `<span class="muted">${esc(w.note || "Nothing available")}</span>`;
-      return `<tr class="${units.length && urgent ? "alert" : ""}">
-        <td><div class="t">${urgent ? "🚨 " : "⭐ "}${esc(w.name)}</div><div class="a">${esc(w.units || "")}${w.checked ? " · checked " + fmtDate(w.checked) : ""}</div></td>
-        <td>${unitHtml}</td></tr>`;
+      return `<article class="fav-building ${units.length ? "has-units" : ""} ${units.length && urgent ? "alert" : ""}">
+        <div class="fav-rank">${w.rank ? "#" + esc(w.rank) : urgent ? "🚨" : "⭐"}</div>
+        <div class="fav-body">
+          <h3>${esc(w.name)} ${urgent ? '<span class="chip bad">Priority</span>' : ""}</h3>
+          <div class="a">${esc(w.units || "")}${w.checked ? " · checked " + fmtDate(w.checked) : ""}</div>
+          ${units.length ? units.map((l) => unitRow(l, urgent)).join("") : `<p class="muted fav-none">${esc(w.note || "Nothing available")}</p>`}
+        </div></article>`;
     }).join("");
-    const urgentHits = hits.filter((l) => buildings.some((w) => w.name === l.watchBuilding && w.priority === "urgent"));
-    host.hidden = false;
-    host.innerHTML = `
-      <div class="section-head" style="margin-top:0"><h2>⭐ Watchlist buildings <span class="count-pill">${hits.length}</span></h2><span class="sub">Checked directly every run · shown even if a unit breaks other filters</span></div>
-      ${urgentHits.length ? `<p class="watch-alert">🚨 Priority alert: ${urgentHits.map((l) => `${esc(l.watchBuilding)} #${esc(l.unit || "?")} (${esc(l.bedLabel)}, ${money(l.rent)})`).join(" · ")}</p>` : ""}
-      <div class="table-wrap"><table class="mini watch-table"><tbody>${rows}</tbody></table></div>`;
+    const savedList = (b) => inv.listings.filter((l) => l.borough === b && saved.has(l.id)).sort((x, y) => score(y) - score(x));
+    const savedBlock = (b) => {
+      const ls = savedList(b);
+      return `<h3 style="margin-top:14px">${esc(b)} <span class="count-pill">${ls.length}</span></h3>
+        ${ls.length ? ls.map((l) => `<div class="watch-unit">${heart(l)}<b>${link((l.sources || [])[0]?.url, `${l.address}${l.unit ? " #" + l.unit : ""}`)}</b><span class="a">${esc(l.neighborhood)} · ${esc(l.bedLabel)}</span><span>${money(l.rent)}</span>${statusBadge(l.status)} ${laundryChip(l.laundry)} <span class="score ${scoreClass(score(l))}">${score(l)}</span></div>`).join("")
+          : `<p class="muted">Nothing hearted yet.</p>`}`;
+    };
+    $("#listView").innerHTML = `
+      <div class="section-head"><h2>⭐ Favorite buildings <span class="count-pill">${hits.length} available</span></h2><span class="sub">Your ranked buildings plus watchlist · checked directly every run · units shown even if they break other filters (no studios or furnished-only)</span></div>
+      <div class="fav-grid">${cards}</div>
+      <div class="section-head"><h2>♥ Your hearted listings</h2><span class="sub">Every listing you tapped ♡ on · saved in this browser only</span></div>
+      <div class="card">${savedBlock("Manhattan")}${savedBlock("Brooklyn")}</div>`;
   }
 
   function renderBoroughStats() {
@@ -433,7 +460,13 @@
       const host = document.getElementById("savedHost");
       if (host) host.innerHTML = savedHtml();
       if (state.saved === "saved") refreshTable();
-      renderBoroughStats();
+      if (state.borough === "Favorites") renderFavorites(); else renderBoroughStats();
+      return;
+    }
+    const go = e.target.closest("[data-goto]");
+    if (go) {
+      state.borough = go.dataset.goto; state.open = null; setHash(); renderAll();
+      document.getElementById("boroughTabs").scrollIntoView({ behavior: "smooth", block: "start" });
       return;
     }
     const th = e.target.closest("th[data-sort]");
@@ -460,8 +493,9 @@
     }
   });
 
-  function setHash() { history.replaceState(null, "", `#${state.borough.toLowerCase()}-${state.category}`); }
+  function setHash() { history.replaceState(null, "", state.borough === "Favorites" ? "#favorites" : `#${state.borough.toLowerCase()}-${state.category}`); }
   function readHash() {
+    if (location.hash === "#favorites") { state.borough = "Favorites"; return; }
     const m = location.hash.match(/^#(manhattan|brooklyn)-(loft|apartment|unicorn|premium)$/);
     if (m) { state.borough = m[1] === "manhattan" ? "Manhattan" : "Brooklyn"; state.category = m[2]; }
   }
@@ -469,7 +503,14 @@
     document.querySelectorAll("#boroughTabs button").forEach((b) => b.classList.toggle("active", b.dataset.borough === state.borough));
     document.querySelectorAll("#listTabs button").forEach((b) => b.classList.toggle("active", b.dataset.category === state.category));
   }
-  function renderAll() { syncTabs(); renderBoroughStats(); renderList(); }
+  function renderAll() {
+    syncTabs();
+    const fav = state.borough === "Favorites";
+    $("#listTabs").hidden = fav;
+    $("#boroughStats").hidden = fav;
+    if (fav) return renderFavorites();
+    renderBoroughStats(); renderList();
+  }
 
   $("#boroughTabs").addEventListener("click", (e) => {
     const b = e.target.closest("button"); if (!b) return;

@@ -38,15 +38,28 @@ exclude a watchlist hit; flag its shortcomings instead. Set `"watchBuilding": "<
 `"⭐ Watchlist building"` to `flags`, and lead the summary with a **WATCHLIST ALERT** line naming each hit
 (or "No watchlist units available today").
 
-| Building | Borough | Units to report | Priority |
+Use the **exact `watchBuilding` name** from this table. `rank` = the user's favorite ranking (1 = most wanted);
+buildings without a rank are still watched. All are in Manhattan. The site shows them in the **⭐ Favorites** tab.
+
+| Rank | `watchBuilding` name | Units to report | Priority |
 |---|---|---|---|
-| 611 West 56th Street | Manhattan | 1BR | 🚨 Flag immediately |
-| 529 West 42nd Street | Manhattan | 1BR or 2BR | 🚨 Flag immediately |
-| 150 Nassau Street (American Tract Society Building) | Manhattan | 1BR | Watch |
-| 111 Fourth Avenue (International Tailoring Company Building) | Manhattan | 1BR or 2BR | Watch |
-| 215 Bowery | Manhattan | 1BR or 2BR | Watch |
-| The Houston — 280 East Houston Street, NY 10009 | Manhattan | 1BR or 2BR | Watch |
-| 448 West 37th Street (Glass Farmhouse) | Manhattan | 1BR or 2BR | Watch |
+| 1 | The Glass Farmhouse — 448 West 37th Street | 1BR or 2BR | Favorite |
+| 2 | International Tailoring Company — 111 Fourth Avenue | 1BR or 2BR | Favorite |
+| 3 | The Capitol Building — 236 West 26th Street | 1BR or 2BR | Favorite |
+| 4 | Jensen Lewis Building — 161 West 15th Street | 1BR or 2BR | Favorite |
+| 5 | Vision Lofts — 124 West 18th Street | 1BR or 2BR | Favorite |
+| 6 | 150 West 26th Street | 1BR or 2BR | Favorite |
+| 7 | Alma Lofts — 30 West 21st Street | 1BR or 2BR | Favorite |
+| 8 | 254 PAS — 254 Park Avenue South | 1BR or 2BR | Favorite |
+| 9 | The Armory — 529 West 42nd Street | 1BR or 2BR | 🚨 Flag immediately |
+| 10 | December Artists Apartments — 114 West 27th Street | 1BR or 2BR | Favorite |
+| — | 611 West 56th Street | 1BR | 🚨 Flag immediately |
+| — | American Tract Society Building — 150 Nassau Street | 1BR | Watch |
+| — | 215 Bowery | 1BR or 2BR | Watch |
+| — | The Houston — 280 East Houston Street | 1BR or 2BR | Watch |
+
+In `meta.json` → `watchlist`, include `"rank"` (number or null) and `"priority"`: `"urgent"` for 🚨 rows, `"favorite"`
+for ranked rows, `"watch"` otherwise.
 
 These buildings are outside the usual neighborhood list in some cases (Hell's Kitchen / Hudson Yards) — include them anyway.
 

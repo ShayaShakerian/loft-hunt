@@ -154,6 +154,21 @@ td.num { white-space: nowrap; }
 .watch-unit.urgent b a { color: var(--red); }
 .watch-alert { background: var(--red-soft); color: var(--red); font-weight: 700; padding: 10px 14px; border-radius: 10px; margin: 0 0 12px; }
 
+.watch-strip { display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.btn { font: inherit; font-weight: 600; cursor: pointer; border: 1px solid var(--iron); background: var(--iron); color: #fff; padding: 8px 16px; border-radius: 999px; }
+.borough-tabs .fav-tab { border-color: #e9cf8f; background: #fffaf0; }
+.borough-tabs .fav-tab.active { background: #b07a12; border-color: #b07a12; color: #fff; }
+.fav-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(420px, 1fr)); gap: 14px; }
+@media (max-width: 520px) { .fav-grid { grid-template-columns: 1fr; } }
+.fav-building { display: flex; gap: 14px; background: var(--paper); border: 1px solid var(--line); border-radius: var(--radius); box-shadow: var(--shadow); padding: 14px 16px; }
+.fav-building.has-units { border-color: #9fcfae; background: linear-gradient(180deg, #f2faf4, var(--paper)); }
+.fav-building.alert { border-color: var(--red); background: #fdecea; }
+.fav-rank { flex: 0 0 48px; height: 48px; border-radius: 12px; background: var(--iron); color: #fff; display: flex; align-items: center; justify-content: center; font-family: Fraunces, Georgia, serif; font-size: 20px; font-weight: 700; }
+.fav-body { flex: 1; min-width: 0; }
+.fav-body h3 { margin: 0 0 2px; font-size: 17px; }
+.fav-body .a { color: var(--muted); font-size: 13px; margin-bottom: 6px; }
+.fav-none { font-size: 13.5px; margin: 4px 0 0; }
+
 /* Hearts */
 .heart {
   font: inherit; font-size: 20px; line-height: 1; cursor: pointer; border: 0; background: none;

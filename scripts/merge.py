@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Merge today's raw search results (data/raw/*.json) into the cumulative inventory.
 
-Usage: python3 scripts/merge.py [YYYY-MM-DD]
+Usage: python3 scripts/merge.py [YYYY-MM-DD] [raw-file-stem ...]
+       e.g. python3 scripts/merge.py 2026-12-10 manhattan-loft manhattan-apartment watchlist-a
 
 - Existing listings keep their firstSeen date and price history.
 - A changed rent appends to priceHistory.
@@ -50,14 +51,17 @@ def main():
     meta_path = RAW / "meta.json"
     meta = json.loads(meta_path.read_text()) if meta_path.exists() else {}
 
+    # Optional extra args pick which raw files to merge (e.g. only Manhattan); default = everything.
+    sources = sys.argv[2:] or LISTS + sorted(p.stem for p in RAW.glob("watchlist*.json"))
     batches = []
-    for name in LISTS:
+    for name in sources:
         path = RAW / f"{name}.json"
-        if path.exists():
-            batches += [(name, item) for item in json.loads(path.read_text())]
-    watch_path = RAW / "watchlist.json"
-    if watch_path.exists():
-        batches += [(item.get("list"), item) for item in json.loads(watch_path.read_text()) if item.get("list") in LISTS]
+        if not path.exists():
+            continue
+        for item in json.loads(path.read_text()):
+            list_name = name if name in LISTS else item.get("list")
+            if list_name in LISTS:
+                batches.append((list_name, item))
 
     added = updated = 0
     for name, item in batches:
@@ -91,7 +95,7 @@ def main():
 
     inv["searchDate"] = today
     inv["lastUpdated"] = meta.get("lastUpdated") or today
-    inv["listingsReviewed"] = meta.get("reviewed", inv.get("listingsReviewed", {}))
+    inv["listingsReviewed"] = {**inv.get("listingsReviewed", {}), **meta.get("reviewed", {})}
     inv["summary"] = meta.get("summary", inv.get("summary", ""))
     inv["watchlist"] = meta.get("watchlist", inv.get("watchlist", []))
     inv["comparisonNote"] = (
