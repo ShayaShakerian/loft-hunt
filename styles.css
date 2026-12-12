@@ -219,3 +219,16 @@ tbody tr.row.is-new td:first-child { box-shadow: inset 3px 0 0 var(--green); }
 @media (max-width: 700px) { .method .weights { columns: 1; } }
 
 .footer { color: var(--muted); font-size: 13px; padding-bottom: 40px; }
+
+/* Tala */
+#boroughTabs .tala-tab { font-weight: 700; }
+#boroughTabs .tala-tab.active { background: #1f3d2b; color: #fff; border-color: #1f3d2b; }
+.tala-grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(320px, 1fr)); gap: 16px; margin-bottom: 24px; }
+.tala-card { background: var(--paper); border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; display: flex; flex-direction: column; gap: 8px; }
+.tala-card.watching { opacity: .72; border-style: dashed; }
+.tala-top { display: flex; align-items: center; gap: 8px; }
+.tala-top h3 { margin: 0; font-size: 1.05rem; flex: 1; }
+.tala-facts { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 14px; }
+.tala-facts b { font-size: 1.3rem; }
+.tala-card p { margin: 0; font-size: .9rem; }
+.tala-rules .chips { margin-bottom: 6px; }

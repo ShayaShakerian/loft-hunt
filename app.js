@@ -149,6 +149,52 @@
       ${isNew(l) ? '<span class="chip good">New today</span>' : ""}</div>`;
   }
 
+  const removedByRule = (l) => /removed\s*[—-]/i.test(`${l.statusEvidence || ""} ${(l.flags || []).join(" ")}`);
+  const isTala = (l) => BOROUGHS.includes(l.borough) && !isStudio(l) && !removedByRule(l)
+    && l.laundry === "In-unit" && Number(l.rent) > 0 && !isPremium(l) && Number(l.sqft) >= MIN_SQFT
+    && /pets allowed|cats allowed/i.test(l.pets || "") && (Number(l.scores?.light) || 0) >= 7;
+  const AMENITY_WORDS = [
+    [/high ceiling|\b1[0-9](\.5)?[- ](ft|foot)|1[0-9]['’]/i, "High ceilings"], [/oversized|floor-to-ceiling|large windows|huge windows|casement/i, "Large windows"],
+    [/exposed brick/i, "Exposed brick"], [/(?<!no )elevator/i, "Elevator"], [/doorman|concierge/i, "Doorman / concierge"],
+    [/(?<!no )dishwasher/i, "Dishwasher"], [/roof ?deck|roof ?top|terrace|balcony|backyard|private outdoor/i, "Outdoor space"],
+    [/gym|fitness/i, "Gym"], [/fireplace/i, "Fireplace"], [/corner unit|corner bedroom/i, "Corner unit"],
+    [/park view|skyline|empire state/i, "Views"], [/hardwood/i, "Hardwood floors"],
+  ];
+  const amenities = (l) => {
+    const txt = [l.title, l.loftEvidence, l.light, l.buildingType].join(" ");
+    const out = ["In-unit washer/dryer", `${l.sqft} ft²`, l.pets];
+    const yr = Number(l.yearBuilt);
+    if (yr && yr < 1940) out.push(`Prewar (${yr})`); else if (yr >= 2000) out.push(`Newer building (${yr})`);
+    if (l.renovated === "Yes") out.push("Renovated");
+    AMENITY_WORDS.forEach(([re, label]) => { if (re.test(txt)) out.push(label); });
+    if ((Number(l.scores?.proximity) || 0) >= 7) out.push("Near your favorite buildings");
+    if (l.concession) out.push(`Deal: ${l.concession}`);
+    return out;
+  };
+  const TALA_ORDER = { Available: 0, "Status Unverified": 1, "In Contract": 2, Rented: 3, Delisted: 4 };
+
+  function renderTala() {
+    const ls = inv.listings.filter(isTala).sort((x, y) => (TALA_ORDER[x.status] ?? 5) - (TALA_ORDER[y.status] ?? 5) || x.rent - y.rent);
+    const open = ls.filter((l) => ACTIVE.has(l.status)).length;
+    const cards = ls.map((l) => `<article class="tala-card ${ACTIVE.has(l.status) ? "" : "watching"}">
+        <div class="tala-top">${heart(l)}<h3>${link((l.sources || [])[0]?.url, `${l.address}${l.unit ? " #" + l.unit : ""}`)}</h3>${statusBadge(l.status)}</div>
+        <div class="a">${esc(l.neighborhood)} · ${esc(l.category === "loft" ? "Loft" : "Apartment")}</div>
+        <div class="tala-facts"><b>${money(l.rent)}</b><small>/mo</small>${l.netEffective && l.netEffective !== l.rent ? ` <small>(${money(l.netEffective)} net)</small>` : ""}
+          <span>${esc(l.bedLabel || "")}${l.baths ? ` · ${esc(l.baths)} bath` : ""}</span><span>${esc(l.sqft)} ft²</span>
+          <span>Available ${l.availableDate ? esc(l.availableDate) : "—"}</span></div>
+        <div class="chips">${amenities(l).map((a) => `<span class="chip good">${esc(a)}</span>`).join("")}</div>
+        ${l.light ? `<p class="muted"><b>Light:</b> ${esc(l.light)}</p>` : ""}
+        ${ACTIVE.has(l.status) ? "" : `<p class="muted">Not available right now — kept here to monitor the building. ${esc(l.statusEvidence || "")}</p>`}
+        <div class="a">Checked ${fmtDate(l.lastChecked)} · ${(l.sources || []).slice(0, 3).map((s) => link(s.url, s.label || "Listing")).join(" · ")}</div>
+      </article>`).join("");
+    $("#listView").innerHTML = `
+      <div class="section-head"><h2>Tala <span class="count-pill">${ls.length}</span></h2><span class="sub">${open} on the market now · every apartment here has everything on your list</span></div>
+      <div class="card tala-rules"><div class="chips">
+        ${["Manhattan", "1 bedroom or more", "Unfurnished", "600+ ft² stated", "In-unit washer/dryer", "Pets / cats allowed", "Bright", "$6,000 or less", "Good shape"].map((r) => `<span class="chip">${r}</span>`).join("")}
+      </div><p class="muted">No scores or ranking. Each apartment appears once, available first, then by price. Units that rent or go into contract stay here so you can watch the building.</p></div>
+      ${cards ? `<div class="tala-grid">${cards}</div>` : `<div class="card"><p class="muted">Nothing meets every rule yet.</p></div>`}`;
+  }
+
   function renderFavorites() {
     const buildings = watchBuildings();
     const hits = watchHits();
@@ -472,7 +518,7 @@
       const host = document.getElementById("savedHost");
       if (host) host.innerHTML = savedHtml();
       if (state.saved === "saved") refreshTable();
-      if (state.borough === "Favorites") renderFavorites(); else renderBoroughStats();
+      if (state.borough === "Favorites") renderFavorites(); else if (state.borough !== "Tala") renderBoroughStats();
       return;
     }
     const go = e.target.closest("[data-goto]");
@@ -505,9 +551,10 @@
     }
   });
 
-  function setHash() { history.replaceState(null, "", state.borough === "Favorites" ? "#favorites" : `#${state.borough.toLowerCase()}-${state.category}`); }
+  function setHash() { history.replaceState(null, "", state.borough === "Favorites" ? "#favorites" : state.borough === "Tala" ? "#tala" : `#${state.borough.toLowerCase()}-${state.category}`); }
   function readHash() {
     if (location.hash === "#favorites") { state.borough = "Favorites"; return; }
+    if (location.hash === "#tala") { state.borough = "Tala"; return; }
     const m = location.hash.match(/^#(manhattan|brooklyn)-(loft|apartment|unicorn|premium)$/);
     if (m) { state.borough = "Manhattan"; state.category = m[2]; }
   }
@@ -517,10 +564,11 @@
   }
   function renderAll() {
     syncTabs();
-    const fav = state.borough === "Favorites";
-    $("#listTabs").hidden = fav;
-    $("#boroughStats").hidden = fav;
+    const fav = state.borough === "Favorites", tala = state.borough === "Tala";
+    $("#listTabs").hidden = fav || tala;
+    $("#boroughStats").hidden = fav || tala;
     if (fav) return renderFavorites();
+    if (tala) return renderTala();
     renderBoroughStats(); renderList();
   }
 
