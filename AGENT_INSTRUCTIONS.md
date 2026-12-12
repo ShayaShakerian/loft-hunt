@@ -179,3 +179,6 @@ Allowed values:
   location, amenities.
   `laundry` 10 = in-unit, 5 = in building, 0 = none. `price` 10 = cheapest strong value.
   Do not inflate `loft` just because the listing says "loft".
+
+## Tala tab
+The Tala tab is built automatically: Manhattan, 1BR+, unfurnished, 600+ sq ft stated, in-unit W/D, pets/cats allowed, light score 7 or higher, $6,000 base or less. Listings with `"talaPick": true` were added by the user and must stay in Tala, so never remove that field.

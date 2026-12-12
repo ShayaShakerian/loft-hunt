@@ -10625,7 +10625,8 @@
           "date": "2026-12-09",
           "rent": 5175
         }
-      ]
+      ],
+      "talaPick": true
     },
     {
       "list": "manhattan-loft",
@@ -11239,7 +11240,8 @@
           "date": "2026-12-09",
           "rent": 5140
         }
-      ]
+      ],
+      "talaPick": true
     },
     {
       "list": "manhattan-apartment",

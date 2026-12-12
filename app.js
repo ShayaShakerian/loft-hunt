@@ -152,7 +152,7 @@
   const removedByRule = (l) => /removed\s*[—-]/i.test(`${l.statusEvidence || ""} ${(l.flags || []).join(" ")}`);
   const isTala = (l) => BOROUGHS.includes(l.borough) && !isStudio(l) && !removedByRule(l)
     && l.laundry === "In-unit" && Number(l.rent) > 0 && !isPremium(l) && Number(l.sqft) >= MIN_SQFT
-    && /pets allowed|cats allowed/i.test(l.pets || "") && (Number(l.scores?.light) || 0) >= 7;
+    && /pets allowed|cats allowed/i.test(l.pets || "") && ((Number(l.scores?.light) || 0) >= 7 || l.talaPick === true);
   const AMENITY_WORDS = [
     [/high ceiling|\b1[0-9](\.5)?[- ](ft|foot)|1[0-9]['’]/i, "High ceilings"], [/oversized|floor-to-ceiling|large windows|huge windows|casement/i, "Large windows"],
     [/exposed brick/i, "Exposed brick"], [/(?<!no )elevator/i, "Elevator"], [/doorman|concierge/i, "Doorman / concierge"],
