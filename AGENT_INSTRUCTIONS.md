@@ -182,3 +182,4 @@ Allowed values:
 
 ## Tala tab
 The Tala tab is built automatically: Manhattan, 1BR+, unfurnished, 600+ sq ft stated, in-unit W/D, pets/cats allowed, light score 7 or higher, $6,000 base or less. Listings with `"talaPick": true` were added by the user and must stay in Tala, so never remove that field.
+When app.js or styles.css changes, bump the `?v=` value on their tags in index.html so browsers load the new version.
