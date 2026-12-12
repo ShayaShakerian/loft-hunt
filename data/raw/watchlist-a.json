@@ -28,9 +28,9 @@
     "buildingType": "13-story prewar mixed-use loft condominium (part-time doorman, live-in super, roof deck, laundry room on 4th floor)",
     "yearBuilt": 1914,
     "availableDate": null,
-    "status": "Status Unverified",
+    "status": "Delisted",
     "verified": false,
-    "statusEvidence": "2026-12-10: StreetEasy building page (Glass Farmhouse) lists 2 sales and no rentals; Linecity building page shows 0 rentals (1 sale). Only source is still the undated Rentberry page (indexed 10/25/2026, $6,500, 1BR/1.5BA) from lister 'NY Rent Own Sell', whose description is the generic building blurb; the same lister has a Zumper '#6E' 3BR $7,300 post with boilerplate copy ('24 hour doorman', 'net effective may be reflected') that does not match this building. Likely a stale or lead-gen listing.",
+    "statusEvidence": "2026-12-12: Appears to be a stale/phantom listing. StreetEasy building page (Glass Farmhouse) shows 2 sales (#PHC, 3BR) and 0 rentals; Linecity building page shows 1 sale, 0 rentals; Zumper address page lists only lister NY Rent Own Sell's boilerplate #6E 3BR post. The only source remains the undated Rentberry page (lister 'NY Rent Own Sell') with a generic building blurb, a 'Beach View' amenity and neighborhood FAQs about Greenwich Village/Union Square — not unit-specific. Elegran's '6H rental' is actually a sale (closed 10/28/2026). Marked Delisted after two consecutive checks with no confirmation.",
     "sources": [
       {
         "label": "Rentberry",
@@ -44,6 +44,7 @@
     "flags": [
       "⭐ Watchlist building",
       "Above $6K",
+      "Size not stated",
       "Likely lead-gen/phantom listing — same lister (NY Rent Own Sell) posts boilerplate units here on Zumper; not on StreetEasy/Linecity/Corcoran",
       "In-unit W/D claimed by aggregator only; building description cites a shared 4th-floor laundry room"
     ],
@@ -52,11 +53,13 @@
       "Rent above $6,000",
       "Mixed-use building with commercial floors 1–6"
     ],
-    "fit": "Genuine 1914 printing-factory loft building on the watchlist, but 7H appears only on an aggregator from a lead-gen lister and is absent from StreetEasy and Linecity. Treat as probably not real until a broker confirms it.",
+    "fit": "Genuine 1914 printing-factory loft building on the watchlist, but 7H never appeared on StreetEasy, Linecity, Corcoran or Compass — only on an undated aggregator page from a lead-gen lister. Treated as a phantom listing.",
     "scores": {
       "loft": 8,
       "laundry": 5,
       "light": 6,
+      "space": 7,
+      "proximity": 10,
       "cats": 5,
       "price": 4,
       "bedroom": 5,
@@ -65,7 +68,7 @@
     },
     "unicornBlocker": "Unconfirmed aggregator-only listing; W/D and details unverified; above $6K",
     "firstSeen": "2026-12-09",
-    "lastChecked": "2026-12-10",
+    "lastChecked": "2026-12-12",
     "priceHistory": [
       {
         "date": "2026-12-09",
@@ -74,83 +77,82 @@
     ]
   },
   {
+    "id": "m-loft-236-w-26th-st-10se",
     "list": "manhattan-loft",
     "borough": "Manhattan",
     "category": "loft",
+    "title": "Chelsea corner loft with 10 oversized windows and 11 ft ceilings",
+    "address": "236 West 26th Street",
+    "unit": "10SE",
+    "neighborhood": "Chelsea",
+    "rent": 10100,
     "netEffective": null,
     "concession": null,
+    "brokerFee": "Unknown",
     "monthlyFees": null,
-    "yearBuilt": 1895,
-    "availableDate": "2026-12-15",
-    "firstSeen": "2026-11-29",
-    "lastChecked": "2026-12-10",
-    "id": "m-loft-150-nassau-st-8d",
-    "title": "Landmarked 1895 loft condo: corner 1BR with City Hall Park views and in-unit W/D",
-    "address": "150 Nassau Street",
-    "unit": "8D",
-    "neighborhood": "Financial District / Seaport (City Hall Park)",
-    "rent": 5500,
-    "brokerFee": "Unknown (Compass listing; Homefinder feed says 'Rental Broker Fee: yes')",
     "beds": 1,
     "bedLabel": "1 BR",
-    "baths": 1,
-    "sqft": 683,
+    "baths": 1.5,
+    "sqft": 1200,
     "laundry": "In-unit",
     "pets": "Pets allowed",
     "threeCats": "Confirm with broker",
-    "light": "Corner unit; bedroom has three oversized windows with open park/skyline views",
-    "bedroomWindow": "Yes",
-    "loftEvidence": "1895 American Tract Society Building (landmark, Linecity building type 'Loft'); high ceilings, oversized windows, 'authentic loft living', architectural details",
-    "buildingType": "23-story landmarked prewar loft condominium, full-service (24-hr doorman, gym, roof deck)",
-    "status": "Available",
+    "light": "South and east corner exposures with 10 oversized windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Corner loft with nearly 11 ft ceilings and 10 oversized windows in a 1925 loft co-op",
+    "buildingType": "12-story prewar co-op with elevator, roof deck",
+    "yearBuilt": 1925,
+    "availableDate": "2026-12-09",
+    "status": "Rented",
     "verified": true,
-    "statusEvidence": "2026-12-10: StreetEasy unit page active at $5,500 (Compass, Marianna Dimentman), 'Available 12/15/2026', 31 days on market, no price changes; Linecity 'Updated a day ago' at $5,500 (the only rental in the building); Zillow active ('last checked 11 hours ago', listed 11/9/2026, 'Cats, dogs OK')",
+    "statusEvidence": "2026-12-12: StreetEasy building page shows 0 rentals (only #1SW for sale at $995,000); previously StreetEasy showed 'Rented 12/1/2026' at $10,100 (Compass). Some syndication sites (ApartmentGuide, NYStateMLS) still show it 'Active' at $9,995 and Sidewalk/Linecity show 'Application pending' since 11/6–11/7 — stale feeds.",
     "sources": [
       {
         "label": "StreetEasy",
-        "url": "https://streeteasy.com/building/american-tract-society-building/8d"
+        "url": "https://streeteasy.com/building/236-west-26-street-new_york/10se"
       },
       {
         "label": "Linecity",
-        "url": "https://www.linecity.com/listing/3929971/150-Nassau-Street-Seaport-District-Manhattan-NY-Rent"
-      },
-      {
-        "label": "Zillow",
-        "url": "https://www.zillow.com/homedetails/150-Nassau-St-APT-8D-New-York-NY-10038/61965421_zpid/"
-      },
-      {
-        "label": "Zumper",
-        "url": "https://www.zumper.com/address/150-nassau-st-new-york-ny-10038-usa"
+        "url": "https://www.linecity.com/listing/3925871/The-Capitol-Building-236-West-26th-Street-Chelsea-Manhattan-NY-Rent"
       }
     ],
     "flags": [
       "⭐ Watchlist building",
-      "Condo board review required",
-      "Laundry on every floor plus in-unit W/D",
-      "W/D listed by Linecity but not among StreetEasy home features — confirm it is in-unit"
+      "Above $6K",
+      "Co-op board approval required",
+      "Cats and dogs allowed"
     ],
     "concerns": [
-      "Small (683 sq ft)",
-      "Polished condo finishes — loft character is mostly ceilings/windows, no exposed brick mentioned"
+      "Rented 12/1/2026",
+      "Rent ~$10,000, far above budget"
     ],
-    "fit": "One of the best-value finds: a real 1890s loft-building 1BR with in-unit W/D, cats allowed, and great light for $5,500.",
+    "fit": "Bright genuine loft with in-unit W/D in a 1925 Chelsea loft co-op; rented 12/1 — watch for it to return.",
     "scores": {
-      "loft": 6,
+      "loft": 7,
       "laundry": 10,
       "light": 9,
-      "cats": 6,
-      "price": 8,
-      "bedroom": 8,
-      "location": 7,
-      "amenities": 8
+      "space": 10,
+      "proximity": 10,
+      "cats": 7,
+      "price": 2,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 4
     },
+    "firstSeen": "2026-11-28",
+    "lastChecked": "2026-12-12",
     "priceHistory": [
       {
-        "date": "2026-11-29",
-        "rent": 5500
+        "date": "2026-11-28",
+        "rent": 9995
+      },
+      {
+        "date": "2026-12-09",
+        "rent": 10100
       }
     ],
     "renovated": "Yes",
-    "watchBuilding": "American Tract Society Building — 150 Nassau Street"
+    "watchBuilding": "The Capitol Building — 236 West 26th Street",
+    "unicornBlocker": "Rented; rent far above $6,000"
   }
 ]

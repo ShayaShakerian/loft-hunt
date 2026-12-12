@@ -1,13 +1,15 @@
 (() => {
   const WEIGHTS = [
-    ["loft", "Character (genuine loft / historic)", 22, "Character"],
-    ["laundry", "In-unit washer/dryer", 18, "Laundry"],
-    ["light", "Brightness & windows", 16, "Light"],
-    ["cats", "Cat compatibility (3 cats)", 14, "Cats"],
-    ["price", "Price & value", 12, "Price"],
-    ["bedroom", "True bedroom usability", 8, "Bedroom"],
-    ["location", "Preferred location", 6, "Location"],
-    ["amenities", "Amenities & convenience", 4, "Amenities"],
+    ["loft", "Character (loft / classic NY building)", 18, "Character"],
+    ["laundry", "In-unit washer/dryer", 15, "Laundry"],
+    ["light", "Brightness & windows", 13, "Light"],
+    ["space", "Space (size, ceilings, windows)", 12, "Space"],
+    ["proximity", "Near your favorite buildings", 10, "Near favs"],
+    ["cats", "Cat compatibility (3 cats)", 10, "Cats"],
+    ["price", "Price & value", 10, "Price"],
+    ["bedroom", "True bedroom usability", 6, "Bedroom"],
+    ["location", "Preferred location", 3, "Location"],
+    ["amenities", "Amenities & convenience", 3, "Amenities"],
   ];
   const ACTIVE = new Set(["Available", "Status Unverified"]);
   const ARCHIVED = new Set(["Rented", "In Contract", "Delisted"]);
@@ -51,13 +53,22 @@
   const needsWindowCheck = (l) => l.bedroomWindow !== "Yes" || (l.flags || []).some((f) => /flex|window|legal|alcove|sleep/i.test(f));
   const statusBadge = (s) => `<span class="badge ${STATUS_CLASS[s] || "s-unverified"}">${esc(s || "Status Unverified")}</span>`;
   const MAX_RENT = 6000;
+  const MIN_SQFT = 600;
+  const UNICORN_SQFT = 700;
+  const BOROUGHS = ["Manhattan"];
+  const tooSmall = (l) => Number(l.sqft) > 0 && Number(l.sqft) < MIN_SQFT;
   const TAB_NAMES = { loft: "Lofts", apartment: "Apartments", unicorn: "🦄 Unicorns", premium: "Above $6K" };
   const listLabel = (b, c) => `${b} ${TAB_NAMES[c] || "Apartments"}`;
   const isStudio = (l) => (Number(l.beds) || 0) < 1 || /studio/i.test(l.bedLabel || "");
   const isPremium = (l) => Number(l.rent) > MAX_RENT;
   const passesHard = (l) => ACTIVE.has(l.status) && !isStudio(l) && l.rent && !isPremium(l) && l.laundry === "In-unit" && (Number(l.scores?.light) || 0) >= 7;
-  const isUnicorn = (l) => passesHard(l) && l.renovated === "Yes" && !l.unicornBlocker;
-  const nearMissReason = (l) => l.unicornBlocker || (l.renovated !== "Yes" ? "Renovation not confirmed in the listing" : "");
+  const bigEnough = (l) => Number(l.sqft) >= UNICORN_SQFT;
+  const isUnicorn = (l) => passesHard(l) && bigEnough(l) && l.renovated === "Yes" && !l.unicornBlocker;
+  const nearMissReason = (l) => [
+    !bigEnough(l) ? (l.sqft ? `Only ${l.sqft} ft² (unicorns need ${UNICORN_SQFT}+)` : "Size not stated") : "",
+    l.renovated !== "Yes" ? "Renovation not confirmed" : "",
+    l.unicornBlocker || "",
+  ].filter(Boolean).join(" · ");
 
   const laundryChip = (v) => {
     const cls = v === "In-unit" ? "good" : v === "In building" ? "warn" : v === "None" ? "bad" : "";
@@ -75,7 +86,7 @@
   };
 
   const inScope = (b, c) => inv.listings.filter((l) => {
-    if (l.borough !== b || isStudio(l)) return false;
+    if (l.borough !== b || isStudio(l) || tooSmall(l)) return false;
     if (!c) return true;
     if (c === "premium") return isPremium(l);
     if (c === "unicorn") return isUnicorn(l);
@@ -84,7 +95,7 @@
 
   // ---------- Header / summary ----------
   function renderMeta() {
-    const all = inv.listings;
+    const all = inv.listings.filter((l) => BOROUGHS.includes(l.borough) && !isStudio(l) && !tooSmall(l));
     const reviewed = Object.values(inv.listingsReviewed || {}).reduce((a, b) => a + (Number(b) || 0), 0);
     const active = all.filter((l) => ACTIVE.has(l.status)).length;
     const verified = all.filter((l) => l.status === "Available").length;
@@ -107,7 +118,7 @@
     $("#summary").innerHTML = `
       <h2>Executive summary</h2>
       ${inv.summary ? `<p>${esc(inv.summary)}</p>` : ""}
-      <p>${boroughLine("Manhattan")}<br>${boroughLine("Brooklyn")}</p>
+      <p>${BOROUGHS.map(boroughLine).join("<br>")}</p>
       ${inv.comparisonNote ? `<p class="note">${esc(inv.comparisonNote)}</p>` : ""}`;
     $("#weights").innerHTML = WEIGHTS.map(([, l, w]) => `<li>${esc(l)} — <b>${w}</b> pts</li>`).join("");
   }
@@ -163,7 +174,7 @@
       <div class="section-head"><h2>⭐ Favorite buildings <span class="count-pill">${hits.length} available</span></h2><span class="sub">Your ranked buildings plus watchlist · checked directly every run · units shown even if they break other filters (no studios or furnished-only)</span></div>
       <div class="fav-grid">${cards}</div>
       <div class="section-head"><h2>♥ Your hearted listings</h2><span class="sub">Every listing you tapped ♡ on · saved in this browser only</span></div>
-      <div class="card">${savedBlock("Manhattan")}${savedBlock("Brooklyn")}</div>`;
+      <div class="card">${BOROUGHS.map(savedBlock).join("")}</div>`;
   }
 
   function renderBoroughStats() {
@@ -338,7 +349,7 @@
 
   function renderUnicorns() {
     const b = state.borough;
-    const pool = inv.listings.filter((l) => l.borough === b && passesHard(l));
+    const pool = inv.listings.filter((l) => l.borough === b && passesHard(l) && !tooSmall(l));
     const unicorns = pool.filter(isUnicorn).sort((x, y) => score(y) - score(x));
     const near = pool.filter((l) => !isUnicorn(l)).sort((x, y) => score(y) - score(x));
     const group = (c, title) => {
@@ -353,6 +364,7 @@
         <p>Only current listings that pass <b>every</b> rule:</p>
         <div class="chips">
           <span class="chip good">1 bedroom or more — no studios</span>
+          <span class="chip good">${UNICORN_SQFT}+ ft² (stated)</span>
           <span class="chip good">Base rent ≤ $6,000</span>
           <span class="chip good">Washer/dryer in the unit</span>
           <span class="chip good">Bright — light score 7+/10</span>
@@ -497,7 +509,7 @@
   function readHash() {
     if (location.hash === "#favorites") { state.borough = "Favorites"; return; }
     const m = location.hash.match(/^#(manhattan|brooklyn)-(loft|apartment|unicorn|premium)$/);
-    if (m) { state.borough = m[1] === "manhattan" ? "Manhattan" : "Brooklyn"; state.category = m[2]; }
+    if (m) { state.borough = "Manhattan"; state.category = m[2]; }
   }
   function syncTabs() {
     document.querySelectorAll("#boroughTabs button").forEach((b) => b.classList.toggle("active", b.dataset.borough === state.borough));

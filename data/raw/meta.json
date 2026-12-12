@@ -1,123 +1,123 @@
 {
-  "lastUpdated": "2026-12-10",
-  "reviewed": {
-    "manhattan-loft": 60,
-    "manhattan-apartment": 75
+ "lastUpdated": "2026-12-12",
+ "reviewed": {
+  "manhattan-loft": 75,
+  "manhattan-apartment": 150
+ },
+ "summary": "NEW RULES APPLIED: Manhattan only, no furnished units, nothing under 600 sq ft, and unicorns now need 700+ sq ft stated. Scores now reward size, high ceilings and big windows, closeness to your favorite buildings, and classic New York buildings. FAVORITES ALERT: none of your 10 ranked buildings has anything new. Only 254 PAS 9D ($14,995 2BR) is available; The Armory and 611 W 56th have no qualifying unit (furnished or under 600 sq ft). 150 Nassau 8D ($5,500, 683 sq ft) is still available. APARTMENTS: 19 new, all close to your favorites. Best: 448 W 19th #2J ($5,200 gut-renovated prewar 1BR, W/D, pets OK), 437 W 22nd Garden ($5,995 Chelsea townhouse 2BR with backyard) and 255 W 15th #12A ($5,300 2BR, oversized windows). 47 Jane #3B rented; 3 went into contract. LOFTS: 3 new. Best: Chelsea Mercantile #9B ($7,750, 1,162 sq ft, 10.5 ft ceilings, W/D, cats OK). Removed today: 4 furnished and 3 under 600 sq ft. UNICORNS: 0. Every sub-$6K option with in-unit laundry is either under 700 sq ft or doesn't state its size.",
+ "comparisonNote": "Compared with Dec 10. Every Manhattan listing was rechecked under the new rules. Brooklyn is no longer searched or shown.",
+ "watchlist": [
+  {
+   "rank": 1,
+   "priority": "favorite",
+   "name": "The Glass Farmhouse — 448 West 37th Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — only sales listed; the 7H lead is a phantom listing and was removed"
   },
-  "summary": "FAVORITES ALERT: of your 10 ranked buildings plus 4 watchlist buildings, only 150 Nassau 8D ($5,500 1BR, available Dec 15) and 254 PAS 9D ($14,995 2BR, ranked #8) are available. The Armory's two 1BRs (2N $4,950, 3K $5,900) are still furnished-only; 611 W 56th has no 1BR; the Glass Farmhouse 7H lead looks stale. MANHATTAN (rechecked today) — Apartments: 43 available, 7 new; 250 Mott #8 and 7 Platt #19B went off the market and 62 Avenue B #5B dropped to $4,700. Best new: 303 E 10th St #3 ($3,950 renovated floor-through facing Tompkins Square Park, Feb 1), 47 Jane #1A ($4,995, same renovation as unicorn #3B) and 139 E 13th #6A ($5,995 south-facing 2BR, $5,396 net) — none state a pet policy yet. Lofts: 34 available, no status changes; best new is 414 W 45th #2-F ($3,995 renovated 1BR in a 1910 loft building, washer/dryer, pets OK). 5 Manhattan unicorns, unchanged. BROOKLYN was not rechecked today — data is from Dec 9.",
-  "comparisonNote": "Manhattan-only update: every Manhattan listing was rechecked against the Dec 9 report. Brooklyn was not rechecked today — its listings are as of Dec 9.",
-  "watchlist": [
-    {
-      "rank": 1,
-      "priority": "favorite",
-      "name": "The Glass Farmhouse — 448 West 37th Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "No confirmed rentals — StreetEasy/Linecity show 0; the 7H lead appears only on Rentberry and looks stale"
-    },
-    {
-      "rank": 2,
-      "priority": "favorite",
-      "name": "International Tailoring Company — 111 Fourth Avenue",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — 9J rented 9/24, 8LM off market, 11DE furnished/no pets"
-    },
-    {
-      "rank": 3,
-      "priority": "favorite",
-      "name": "The Capitol Building — 236 West 26th Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — 10SE rented 12/1, 11NW rented 10/9"
-    },
-    {
-      "rank": 4,
-      "priority": "favorite",
-      "name": "Jensen Lewis Building — 161 West 15th Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — StreetEasy, Corcoran and Elegran show no rentals"
-    },
-    {
-      "rank": 5,
-      "priority": "favorite",
-      "name": "Vision Lofts — 124 West 18th Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — small condo, no active listings"
-    },
-    {
-      "rank": 6,
-      "priority": "favorite",
-      "name": "150 West 26th Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — only a 3BR for sale; 1BR #602 leased"
-    },
-    {
-      "rank": 7,
-      "priority": "favorite",
-      "name": "Alma Lofts — 30 West 21st Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — full-floor condo building, rarely rents"
-    },
-    {
-      "rank": 8,
-      "priority": "favorite",
-      "name": "254 PAS — 254 Park Avenue South",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "9D (2BR corner, in-unit W/D) is available but at $14,995"
-    },
-    {
-      "rank": 9,
-      "priority": "urgent",
-      "name": "The Armory — 529 West 42nd Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Only 2N ($4,950) and 3K ($5,900) are live — both still furnished-only, so excluded"
-    },
-    {
-      "rank": 10,
-      "priority": "favorite",
-      "name": "December Artists Apartments — 114 West 27th Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — 4S is for sale"
-    },
-    {
-      "rank": null,
-      "priority": "urgent",
-      "name": "611 West 56th Street",
-      "units": "1BR",
-      "checked": "2026-12-10",
-      "note": "No 1BR available — 2D, 6D, 7A off market/rented; only rental is 2BR #16A at $10,500"
-    },
-    {
-      "rank": null,
-      "priority": "watch",
-      "name": "American Tract Society Building — 150 Nassau Street",
-      "units": "1BR",
-      "checked": "2026-12-10",
-      "note": "8D available ($5,500, Dec 15)"
-    },
-    {
-      "rank": null,
-      "priority": "watch",
-      "name": "215 Bowery",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "Nothing available — 5R rented 8/21"
-    },
-    {
-      "rank": null,
-      "priority": "watch",
-      "name": "The Houston — 280 East Houston Street",
-      "units": "1BR or 2BR",
-      "checked": "2026-12-10",
-      "note": "No 1BR/2BR — only studios listed; 7O rented 11/24"
-    }
-  ]
+  {
+   "rank": 2,
+   "priority": "favorite",
+   "name": "International Tailoring Company — 111 Fourth Avenue",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — 8 sales only; 8L(M) leased in May, 9J rented 9/24"
+  },
+  {
+   "rank": 3,
+   "priority": "favorite",
+   "name": "The Capitol Building — 236 West 26th Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — 10SE rented 12/1; only #1SW for sale"
+  },
+  {
+   "rank": 4,
+   "priority": "favorite",
+   "name": "Jensen Lewis Building — 161 West 15th Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent on StreetEasy, Corcoran or Elegran"
+  },
+  {
+   "rank": 5,
+   "priority": "favorite",
+   "name": "Vision Lofts — 124 West 18th Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — six-unit condo, no active listings"
+  },
+  {
+   "rank": 6,
+   "priority": "favorite",
+   "name": "150 West 26th Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — only #903 for sale; 1BR #602 leased"
+  },
+  {
+   "rank": 7,
+   "priority": "favorite",
+   "name": "Alma Lofts — 30 West 21st Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — only office floors advertised"
+  },
+  {
+   "rank": 8,
+   "priority": "favorite",
+   "name": "254 PAS — 254 Park Avenue South",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "9D available — 2BR, 1,415 ft², $14,995, in-unit W/D"
+  },
+  {
+   "rank": 9,
+   "priority": "urgent",
+   "name": "The Armory — 529 West 42nd Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "No qualifying unit — 2N furnished-only; 3K furnished-optional and in contract since 11/24"
+  },
+  {
+   "rank": 10,
+   "priority": "favorite",
+   "name": "December Artists Apartments — 114 West 27th Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — co-op, only 4S for sale"
+  },
+  {
+   "rank": null,
+   "priority": "urgent",
+   "name": "611 West 56th Street",
+   "units": "1BR only",
+   "checked": "2026-12-12",
+   "note": "No qualifying 1BR — 6D ($5,250) is only 509 ft²; other rentals are 2–3BR"
+  },
+  {
+   "rank": null,
+   "priority": "watch",
+   "name": "American Tract Society Building — 150 Nassau Street",
+   "units": "1BR only",
+   "checked": "2026-12-12",
+   "note": "8D still available — 1BR, 683 ft², $5,500, from Dec 15"
+  },
+  {
+   "rank": null,
+   "priority": "watch",
+   "name": "215 Bowery",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "Nothing for rent — 5R rented in August"
+  },
+  {
+   "rank": null,
+   "priority": "watch",
+   "name": "The Houston — 280 East Houston Street",
+   "units": "1BR or 2BR",
+   "checked": "2026-12-12",
+   "note": "TH3 2BR duplex $13,995 — Status Unverified (StreetEasy says delisted, Zumper still advertises)"
+  }
+ ]
 }

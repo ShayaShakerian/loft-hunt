@@ -1,0 +1,1310 @@
+[
+  {
+    "id": "m-apt-437-w-22nd-st-garden",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Chelsea townhouse garden 2BR/1.5BA with private backyard, exposed brick & W/D",
+    "address": "437 W 22nd St",
+    "unit": "GARDEN",
+    "neighborhood": "West Chelsea",
+    "rent": 5995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1.5,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "Garden level facing large private backyard with trees (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 four-story, 9-unit row building on a quiet Chelsea block; exposed brick",
+    "renovated": "Yes",
+    "buildingType": "Prewar townhouse-style walk-up (4 stories, 9 units)",
+    "yearBuilt": 1900,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Pure Leasing), 'Available now', $5,995, listed 12/2/2026, 10 days on market, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/437-west-22-street-new_york/garden"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Garden-level unit (light may be limited)",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Garden level — check light and moisture",
+      "Saved by 135 users — likely to move fast"
+    ],
+    "fit": "Classic Chelsea townhouse 2BR with a rare private backyard, exposed brick and in-unit W/D, blocks from the favorite Chelsea buildings, right at $5,995.",
+    "scores": {
+      "loft": 8,
+      "laundry": 10,
+      "light": 4,
+      "space": 1,
+      "proximity": 10,
+      "cats": 3,
+      "price": 7,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 6
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-448-w-19th-st-2j",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Gut-renovated prewar elevator 1BR with W/D, pets allowed",
+    "address": "448 W 19th St",
+    "unit": "2J",
+    "neighborhood": "West Chelsea",
+    "rent": 5200,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "2nd floor (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 six-story prewar elevator building",
+    "renovated": "Yes",
+    "buildingType": "Prewar elevator rental (6 stories, 38 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (REAL New York), 'Available now', $5,200, listed 12/11/2026, 'Pets allowed', checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/448-west-19-street-new_york/2j"
+      }
+    ],
+    "flags": [
+      "Sister unit 1D already tracked",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Low floor (2nd)",
+      "Previously rented at $7,700 in 2025 — confirm layout matches photos"
+    ],
+    "fit": "Gut-renovated prewar elevator 1BR in West Chelsea with W/D and pets allowed at $5,200 — strong value near the High Line and the Chelsea favorites.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "space": 1,
+      "proximity": 10,
+      "cats": 7,
+      "price": 7,
+      "bedroom": 7,
+      "location": 10,
+      "amenities": 4
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5200
+      }
+    ]
+  },
+  {
+    "id": "m-apt-255-w-15th-st-12a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated Chelsea 2BR with oversized sunny windows and W/D",
+    "address": "255 W 15th St",
+    "unit": "12A",
+    "neighborhood": "Chelsea",
+    "rent": 5300,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "'Sunlight pours through oversized windows'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1901 five-story prewar walk-up; white oak floors",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (5 stories, 20 units)",
+    "yearBuilt": 1901,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Monday Morning Management), 'Available now', $5,300, listed 11/2/2026, 40 days on market, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/255-west-15-street-new_york/12a"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Unit label '12A' in a 5-story building — confirm floor",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "40 days on market — ask why"
+    ],
+    "fit": "Two bedrooms with oversized windows and in-unit W/D in a 1901 Chelsea walk-up for $5,300, two blocks from the Jensen Lewis building.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 8,
+      "space": 4,
+      "proximity": 10,
+      "cats": 3,
+      "price": 8,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5300
+      }
+    ]
+  },
+  {
+    "id": "m-apt-47-jane-st-a",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Newly renovated West Village 1BR, oversized windows, central air & W/D",
+    "address": "47 Jane St",
+    "unit": "A",
+    "neighborhood": "West Village",
+    "rent": 5295,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "'Bright, efficient layout with oversized windows'",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1901 four-story prewar walk-up on tree-lined Jane St",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (4 stories, 20 units)",
+    "yearBuilt": 1901,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Monday Morning Management), 'Available now', $5,295, listed 12/11/2026, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/47-jane-street-new_york/a"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Sister units 1A and 3B already tracked — confirm #A is a distinct unit",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "'Efficient' layout — may be compact"
+    ],
+    "fit": "Brand-new renovation with central air and W/D on one of the West Village's prettiest blocks; oversized windows.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 7,
+      "space": 4,
+      "proximity": 7,
+      "cats": 3,
+      "price": 7,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5295
+      }
+    ]
+  },
+  {
+    "id": "m-apt-535-hudson-st-3i",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Prewar West Village walk-up 1BR with W/D, pets allowed",
+    "address": "535 Hudson St",
+    "unit": "3I",
+    "neighborhood": "West Village",
+    "rent": 5700,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "3rd floor (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 prewar walk-up between Charles & Perry",
+    "renovated": "Unknown",
+    "buildingType": "Prewar walk-up rental (5 stories, 30 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2026-12-31",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Voro New York), available 12/31/2026, $5,700 (reduced from $5,775 on 12/11), 'Pets allowed', checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/535-hudson-street-new_york/3i"
+      }
+    ],
+    "flags": [
+      "Renovation not stated",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Hudson St traffic"
+    ],
+    "fit": "Classic prewar West Village 1BR with W/D and explicit pet policy; listing light on interior detail.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 5,
+      "space": 1,
+      "proximity": 7,
+      "cats": 7,
+      "price": 6,
+      "bedroom": 7,
+      "location": 10,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5700
+      }
+    ]
+  },
+  {
+    "id": "m-apt-95-perry-st-17",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated West Village walk-up 1BR with W/D and roof deck",
+    "address": "95 Perry St",
+    "unit": "17",
+    "neighborhood": "West Village",
+    "rent": 5996,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "Garden view (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1901 five-story prewar walk-up",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (5 stories, 20 units), shared roof deck",
+    "yearBuilt": 1901,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (REAL New York), 'Available now', $5,996, listed 12/11/2026, heat & water included, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/95-perry-street-new_york/17"
+      }
+    ],
+    "flags": [
+      "Photos represent similar unit",
+      "Listed as '1 room' — confirm true separate bedroom",
+      "Pet policy not stated",
+      "Sister unit C18 already tracked",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Photos not of actual unit"
+    ],
+    "fit": "Renovated W/D 1BR on Perry St with roof deck access; layout needs confirmation since StreetEasy lists only 1 room.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 5,
+      "space": 1,
+      "proximity": 7,
+      "cats": 3,
+      "price": 5,
+      "bedroom": 5,
+      "location": 10,
+      "amenities": 4
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5996
+      }
+    ]
+  },
+  {
+    "id": "m-apt-560-hudson-st-5",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "West Village 1BR with high ceilings, fireplace & W/D",
+    "address": "560 Hudson St",
+    "unit": "5",
+    "neighborhood": "West Village",
+    "rent": 5995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "City and garden views (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 four-story walk-up; high ceilings, decorative fireplace",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (4 stories, 8 units)",
+    "yearBuilt": 1900,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (DALLAL), 'Available now', $5,995, listed today 12/12/2026, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/560-hudson-street-new_york/5"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Listed as 2 rooms — may be compact",
+      "Unit turned over twice since Oct 2026 — ask why",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Frequent turnover"
+    ],
+    "fit": "Character-rich West Village 1BR with high ceilings, fireplace, renovated bath and W/D; small 8-unit prewar building.",
+    "scores": {
+      "loft": 8,
+      "laundry": 10,
+      "light": 6,
+      "space": 4,
+      "proximity": 7,
+      "cats": 3,
+      "price": 5,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-562-hudson-st-5",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "West Village 1BR with high ceilings, fireplace & W/D",
+    "address": "562 Hudson St",
+    "unit": "5",
+    "neighborhood": "West Village",
+    "rent": 5995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "City and garden views (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Small 4-story walk-up; high ceilings, decorative fireplace",
+    "renovated": "Yes",
+    "buildingType": "Walk-up rental (4 stories, 8 units)",
+    "yearBuilt": null,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (DALLAL), 'Available now', $5,995, listed 11/30/2026, 12 days on market, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/562-hudson-street-new_york/5"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Listed as 2 rooms — may be compact",
+      "Rented & relisted twice since Aug 2026",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Frequent turnover",
+      "Year built not listed"
+    ],
+    "fit": "Twin of 560 Hudson #5 — high ceilings, fireplace, W/D in a small classic West Village walk-up.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 6,
+      "space": 4,
+      "proximity": 7,
+      "cats": 3,
+      "price": 5,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-566-hudson-st-5r",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "'Massive' renovated West Village 1BR with W/D, pet-friendly",
+    "address": "566 Hudson St",
+    "unit": "5R",
+    "neighborhood": "West Village",
+    "rent": 5995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "City, park, skyline and water views listed (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Small 4-story walk-up on Hudson St",
+    "renovated": "Yes",
+    "buildingType": "Walk-up rental (4 stories, 8 units), virtual doorman",
+    "yearBuilt": null,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Centennial Properties), 'Available now', $5,995, listed 12/8/2026, 'pet-friendly' in description, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/566-hudson-street-new_york/5r"
+      }
+    ],
+    "flags": [
+      "Possibly related to tracked #5 (rented 12/8, same landlord) — confirm distinct unit",
+      "Listed as 6 rooms",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up"
+    ],
+    "fit": "Described as a massive renovated 1BR (6 rooms) with central air, W/D and views; landlord states pet-friendly.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 6,
+      "space": 1,
+      "proximity": 7,
+      "cats": 7,
+      "price": 5,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 4
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-58-leroy-st-six",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Brand-new West Village 1BR with W/D, exposed brick & roof deck",
+    "address": "58 Leroy St",
+    "unit": "SIX",
+    "neighborhood": "West Village",
+    "rent": 5995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Case by case",
+    "threeCats": "Confirm with broker",
+    "light": "Not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Exposed brick; low-rise walk-up (1958, mixed-use)",
+    "renovated": "Yes",
+    "buildingType": "Low-rise mixed-use walk-up (3 floors)",
+    "yearBuilt": 1958,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy search results show listing active (REAL New York) at $5,995 on 2026-12-12; FirstMover 'listed yesterday'; listing says available immediately (currently under renovation)",
+    "sources": [
+      {
+        "label": "StreetEasy search",
+        "url": "https://streeteasy.com/for-rent/west-village/price:-6000%7Cbeds:1-%7Camenities:washer_dryer?sort_by=listed_desc"
+      },
+      {
+        "label": "ApartmentGuide",
+        "url": "https://www.apartmentguide.com/rent/58-Leroy-St-New-York-NY-200062129/"
+      }
+    ],
+    "flags": [
+      "Photos of similar layout",
+      "Currently under renovation",
+      "Pets case by case (building-level)",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Postwar (1958) building, less classic"
+    ],
+    "fit": "Fresh renovation with W/D, exposed brick and roof deck on Leroy St; building is postwar and photos are of a similar unit.",
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 5,
+      "space": 1,
+      "proximity": 7,
+      "cats": 5,
+      "price": 5,
+      "bedroom": 6,
+      "location": 10,
+      "amenities": 4
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-239-w-14th-st-6c",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Chelsea/West Village 1BR with private roof deck, high ceilings & W/D",
+    "address": "239 W 14th St",
+    "unit": "6/C",
+    "neighborhood": "Chelsea",
+    "rent": 4995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "Top-floor with private roof deck (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1920 four-story walk-up; high ceilings, hardwood",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (4 stories, 8 units)",
+    "yearBuilt": 1920,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (REAL New York), 'Available now', $4,995, listed 12/3/2026, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/239-west-14-street-new_york/6c"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Sister unit 5K already tracked",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Busy 14th St"
+    ],
+    "fit": "Private roof deck plus high ceilings and W/D for under $5K, two blocks from the Jensen Lewis building.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 6,
+      "space": 4,
+      "proximity": 10,
+      "cats": 3,
+      "price": 8,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 5
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 4995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-228-w-18th-st-7",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Chelsea 2BR with private terrace, central air & W/D",
+    "address": "228 W 18th St",
+    "unit": "7",
+    "neighborhood": "Chelsea",
+    "rent": 5995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "Not stated; private terrace",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1915 five-story prewar building",
+    "renovated": "Yes",
+    "buildingType": "Prewar rental (5 stories, 22 units), virtual doorman",
+    "yearBuilt": 1915,
+    "availableDate": "2026-12-15",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (REAL New York), available 12/15/2026, $5,995, listed 12/4/2026, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/228-west-18-street-new_york/7"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Sister unit A9 already tracked",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Bedrooms fit queen beds (moderate size)"
+    ],
+    "fit": "Two queen bedrooms, private terrace, central air and W/D in a 1915 Chelsea building next to the 1 train.",
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 5,
+      "space": 1,
+      "proximity": 10,
+      "cats": 3,
+      "price": 6,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 5
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-211-e-14th-st-4e",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Bright floor-through 2BR near Union Square with W/D",
+    "address": "211 E 14th St",
+    "unit": "4E",
+    "neighborhood": "Gramercy Park",
+    "rent": 5200,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "'Spacious & Bright' floor-through; city/garden views",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 five-story prewar walk-up",
+    "renovated": "Unknown",
+    "buildingType": "Prewar walk-up rental (5 stories, 18 units)",
+    "yearBuilt": 1900,
+    "availableDate": "2026-12-15",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Alpha Properties), available 12/15/2026, $5,200, listed 11/9/2026, 33 days on market, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/211-east-14-street-new_york/4e"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Renovation not stated",
+      "Size not stated"
+    ],
+    "concerns": [
+      "4th floor walk-up",
+      "Busy 14th St / 3rd Ave corner"
+    ],
+    "fit": "Floor-through 2BR with W/D and central air two blocks from Union Square and 111 Fourth Ave, at a low $5,200.",
+    "scores": {
+      "loft": 5,
+      "laundry": 10,
+      "light": 7,
+      "space": 1,
+      "proximity": 9,
+      "cats": 3,
+      "price": 8,
+      "bedroom": 8,
+      "location": 7,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5200
+      }
+    ]
+  },
+  {
+    "id": "m-apt-109-e-29th-st-2f",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Renovated NoMad 2BR with arched window, balcony & W/D",
+    "address": "109 E 29th St",
+    "unit": "2F",
+    "neighborhood": "NoMad",
+    "rent": 5995,
+    "netEffective": 5329,
+    "concession": "2 months free on 18-month lease",
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "Arched window; city view (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 four-story walk-up; arched window",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (4 stories, 7 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Starts NY Realty), 'Available now', $5,995 base / $5,329 net (2 months free, 18-mo), price cut 12/10/2026, 138 days on market, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/109-east-29-street-new_york/2f"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "3 rooms for 2BR — bedrooms likely small",
+      "Size not stated"
+    ],
+    "concerns": [
+      "138 days on market",
+      "Low floor"
+    ],
+    "fit": "Renovated 2BR with W/D and a balcony a few blocks from 254 Park Ave South; net effective $5,329.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 5,
+      "space": 1,
+      "proximity": 10,
+      "cats": 3,
+      "price": 7,
+      "bedroom": 7,
+      "location": 8,
+      "amenities": 5
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5995
+      }
+    ]
+  },
+  {
+    "id": "m-apt-34-e-4th-st-5rw",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Sun-flooded NoHo 1BR, high ceilings, exposed brick, fireplace & W/D",
+    "address": "34 E 4th St",
+    "unit": "5RW",
+    "neighborhood": "NoHo",
+    "rent": 4895,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "'Sun flooded', open views, top (5th) floor",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1910 prewar walk-up; high ceilings, exposed brick, decorative fireplace, French doors",
+    "renovated": "Unknown",
+    "buildingType": "Prewar walk-up rental (5 stories, 16 units)",
+    "yearBuilt": 1910,
+    "availableDate": "2027-01-01",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Brown Harris Stevens), available 1/1/2027, $4,895, listed 12/4/2026, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/34-east-4-street-new_york/5rw"
+      }
+    ],
+    "flags": [
+      "Pet policy not stated",
+      "Renovation not stated (marble counters, stainless appliances)",
+      "Size not stated"
+    ],
+    "concerns": [
+      "5th floor walk-up"
+    ],
+    "fit": "Classic NoHo prewar 1BR with high ceilings, exposed brick, fireplace, sun and W/D for $4,895 — great value and character.",
+    "scores": {
+      "loft": 8,
+      "laundry": 10,
+      "light": 8,
+      "space": 4,
+      "proximity": 5,
+      "cats": 3,
+      "price": 8,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 4895
+      }
+    ]
+  },
+  {
+    "id": "m-apt-340-e-23rd-st-11l",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Gramercy Starck 770 sq ft 1BR, floor-to-ceiling windows, W/D, full service",
+    "address": "340 E 23rd St",
+    "unit": "11L",
+    "neighborhood": "Gramercy Park",
+    "rent": 5200,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 770,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Floor-to-ceiling windows, Empire State views; corner bedroom with north + east exposures",
+    "bedroomWindow": "Yes",
+    "loftEvidence": "2008 Philippe Starck condo tower (not classic)",
+    "renovated": "Unknown",
+    "buildingType": "Condo high-rise (21 stories, 207 units), 24-hr doorman, gym, roof deck",
+    "yearBuilt": 2008,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy search results show listing active (Corcoran) at $5,200, 770 sq ft on 2026-12-12; Corcoran 'Trending New Dec 02', available immediately; Linecity updated 2 days ago",
+    "sources": [
+      {
+        "label": "Corcoran",
+        "url": "https://www.corcoran.com/listing/for-rent/340-east-23rd-street-11l-manhattan-ny-10010/24105044/regionId/1"
+      },
+      {
+        "label": "Linecity",
+        "url": "https://www.linecity.com/listing/3943191/Gramercy-Stark-340-East-23rd-Street-Gramercy-Park-Manhattan-NY-Rent"
+      }
+    ],
+    "flags": [
+      "Glassy tower — not classic NY",
+      "Condo board application & move fees (~$1.5K non-refundable + deposits)"
+    ],
+    "concerns": [
+      "East of 2nd Ave",
+      "9' ceilings only"
+    ],
+    "fit": "Big (770 sq ft) bright corner-bedroom 1BR with W/D and full-service amenities at $5,200; lacks classic character and has condo fees.",
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 8,
+      "space": 6,
+      "proximity": 7,
+      "cats": 7,
+      "price": 7,
+      "bedroom": 8,
+      "location": 7,
+      "amenities": 9
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 5200
+      }
+    ],
+    "unicornBlocker": "Renovation not stated (original 2008 condo finishes); condo board approval and heavy move-in fees"
+  },
+  {
+    "id": "m-apt-96-grove-st-6l",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Oversized 850 sq ft West Village 1BR with fireplace, king bedroom",
+    "address": "96 Grove St",
+    "unit": "6L",
+    "neighborhood": "West Village",
+    "rent": 6250,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 850,
+    "laundry": "Unknown",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "'Sun-filled' (exposure not stated)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1900 four-story walk-up; decorative fireplace, classic WV character",
+    "renovated": "Yes",
+    "buildingType": "Prewar walk-up rental (4 stories, 7 units)",
+    "yearBuilt": 1900,
+    "availableDate": "2026-12-15",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (REAL New York), available 12/15/2026, $6,250, 850 sq ft, listed 12/10/2026, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/96-grove-street-new_york/6l"
+      }
+    ],
+    "flags": [
+      "No W/D listed",
+      "No dishwasher",
+      "Above $6K",
+      "Pet policy not stated",
+      "Listed as 1 room despite 1BR — confirm layout"
+    ],
+    "concerns": [
+      "Walk-up",
+      "Laundry unknown"
+    ],
+    "fit": "Rare 850 sq ft prewar 1BR at Sheridan Square with fireplace and king bedroom; over budget and no W/D listed.",
+    "scores": {
+      "loft": 8,
+      "laundry": 2,
+      "light": 7,
+      "space": 3,
+      "proximity": 7,
+      "cats": 3,
+      "price": 4,
+      "bedroom": 8,
+      "location": 10,
+      "amenities": 2
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 6250
+      }
+    ]
+  },
+  {
+    "id": "m-apt-7-e-30th-st-13b",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "South-facing NoMad 1BR with large private terrace & W/D",
+    "address": "7 E 30th St",
+    "unit": "13B",
+    "neighborhood": "NoMad",
+    "rent": 6100,
+    "netEffective": 5846,
+    "concession": "0.5 month free on 12-month lease",
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 640,
+    "laundry": "In-unit",
+    "pets": "Unknown",
+    "threeCats": "Unclear",
+    "light": "South-facing, 13th floor, private terrace",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "2020 21-story elevator building (modern)",
+    "renovated": "Yes",
+    "buildingType": "New-construction elevator rental (21 stories, 20 units), virtual doorman",
+    "yearBuilt": 2020,
+    "availableDate": "2026-12-12",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy listing active (Keller Williams NYC), 'Available now', $6,100 base / $5,846 net (0.5 month free, 12-mo), 640 sq ft, open houses from 12/13, checked 2026-12-12",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/7-east-30-street-new_york/13b"
+      }
+    ],
+    "flags": [
+      "Above $6K base",
+      "Modern building — not classic",
+      "Pet policy not stated"
+    ],
+    "concerns": [
+      "640 sq ft"
+    ],
+    "fit": "Bright south-facing NoMad 1BR with big private terrace and W/D near 254 PAS and Alma Lofts; modern and just over $6K.",
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 8,
+      "space": 2,
+      "proximity": 10,
+      "cats": 3,
+      "price": 4,
+      "bedroom": 7,
+      "location": 8,
+      "amenities": 6
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 6100
+      }
+    ]
+  },
+  {
+    "id": "m-apt-15-e-21st-st-340",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "Flatiron prewar walk-up 1BR behind the Flatiron Building, high ceilings",
+    "address": "15 E 21st St",
+    "unit": "340",
+    "neighborhood": "Flatiron",
+    "rent": 3995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "No fee (listing agent; FARE Act)",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": null,
+    "laundry": "Unknown",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Building known for southern exposures and large paned windows (unit not confirmed)",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "1925 landmark walk-up; building has high ceilings (up to 14') and loft-like proportions",
+    "renovated": "Unknown",
+    "buildingType": "Prewar landmark walk-up rental (5 stories, 16 units)",
+    "yearBuilt": 1925,
+    "availableDate": null,
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "StreetEasy Flatiron search results show listing active (FIND Real Estate) at $3,995 with open house Sun 12/13 12–12:45 PM, checked 2026-12-12; Zillow also active",
+    "sources": [
+      {
+        "label": "StreetEasy search",
+        "url": "https://streeteasy.com/for-rent/flatiron/price:-6500%7Cbeds:1-%7Camenities:washer_dryer,pets"
+      },
+      {
+        "label": "Zillow",
+        "url": "https://www.zillow.com/flatiron-district-manhattan-new-york-ny/apartments/"
+      }
+    ],
+    "flags": [
+      "Unit page not reachable — details from building records",
+      "Building has sleeping-loft layouts — confirm enclosed bedroom",
+      "W/D appeared under StreetEasy W/D filter but not confirmed",
+      "Building has had furnished leases — confirm unfurnished",
+      "Size not stated"
+    ],
+    "concerns": [
+      "3rd floor walk-up",
+      "Possible sleeping loft instead of real bedroom"
+    ],
+    "fit": "Cheapest find: classic 1925 Flatiron walk-up steps from Madison Square and the Flatiron favorites at $3,995; layout, laundry and furnishing need confirming.",
+    "scores": {
+      "loft": 8,
+      "laundry": 3,
+      "light": 6,
+      "space": 4,
+      "proximity": 10,
+      "cats": 6,
+      "price": 9,
+      "bedroom": 4,
+      "location": 10,
+      "amenities": 3
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-12",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 3995
+      }
+    ]
+  }
+]
