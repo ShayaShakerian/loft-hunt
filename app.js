@@ -184,6 +184,8 @@
           <span>Available ${l.availableDate ? esc(l.availableDate) : "—"}</span></div>
         <div class="chips">${amenities(l).map((a) => `<span class="chip good">${esc(a)}</span>`).join("")}</div>
         ${l.light ? `<p class="muted"><b>Light:</b> ${esc(l.light)}</p>` : ""}
+        ${(() => { const c = (l.flags || []).filter((f) => /unconfirm|not stated|confirm|conflict/i.test(f)); return c.length ? `<p class="tala-check"><b>To confirm:</b> ${esc(c.join(" · "))}</p>` : ""; })()}
+        ${l.unicornBlocker ? `<p class="tala-warn"><b>Heads-up:</b> ${esc(l.unicornBlocker)}</p>` : ""}
         ${ACTIVE.has(l.status) ? "" : `<p class="muted">Not available right now — kept here to monitor the building. ${esc(l.statusEvidence || "")}</p>`}
         <div class="a">Checked ${fmtDate(l.lastChecked)} · ${(l.sources || []).slice(0, 3).map((s) => link(s.url, s.label || "Listing")).join(" · ")}</div>
       </article>`).join("");

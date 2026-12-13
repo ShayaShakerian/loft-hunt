@@ -1,5 +1,167 @@
 [
   {
+    "id": "m-loft-236-w-26th-st-10se",
+    "list": "manhattan-loft",
+    "borough": "Manhattan",
+    "category": "loft",
+    "title": "Chelsea corner loft with 10 oversized windows and 11 ft ceilings",
+    "address": "236 West 26th Street",
+    "unit": "10SE",
+    "neighborhood": "Chelsea",
+    "rent": 10100,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown",
+    "monthlyFees": null,
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1.5,
+    "sqft": 1200,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "South and east corner exposures with 10 oversized windows",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "Corner loft with nearly 11 ft ceilings and 10 oversized windows in a 1925 loft co-op",
+    "buildingType": "12-story prewar co-op with elevator, roof deck",
+    "yearBuilt": 1925,
+    "availableDate": "2026-12-09",
+    "status": "Rented",
+    "verified": true,
+    "statusEvidence": "2026-12-13: Still rented. Linecity building page for The Capitol Building shows no rentals and no active sales (only closed/past records); previously StreetEasy showed 'Rented 12/1/2026' at $10,100 (Compass). Stale syndication feeds (ApartmentGuide, NYStateMLS) may still show it active.",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/236-west-26-street-new_york/10se"
+      },
+      {
+        "label": "Linecity",
+        "url": "https://www.linecity.com/listing/3925871/The-Capitol-Building-236-West-26th-Street-Chelsea-Manhattan-NY-Rent"
+      }
+    ],
+    "flags": [
+      "⭐ Watchlist building",
+      "Above $6K",
+      "Co-op board approval required",
+      "Cats and dogs allowed"
+    ],
+    "concerns": [
+      "Rented 12/1/2026",
+      "Rent ~$10,000, far above budget"
+    ],
+    "fit": "Bright genuine loft with in-unit W/D in a 1925 Chelsea loft co-op; rented 12/1 — watch for it to return.",
+    "scores": {
+      "loft": 7,
+      "laundry": 10,
+      "light": 9,
+      "space": 10,
+      "proximity": 10,
+      "cats": 7,
+      "price": 2,
+      "bedroom": 7,
+      "location": 9,
+      "amenities": 4
+    },
+    "firstSeen": "2026-11-28",
+    "lastChecked": "2026-12-13",
+    "priceHistory": [
+      {
+        "date": "2026-11-28",
+        "rent": 9995
+      },
+      {
+        "date": "2026-12-09",
+        "rent": 10100
+      }
+    ],
+    "renovated": "Yes",
+    "watchBuilding": "The Capitol Building — 236 West 26th Street",
+    "unicornBlocker": "Rented; rent far above $6,000"
+  },
+  {
+    "list": "manhattan-loft",
+    "borough": "Manhattan",
+    "category": "loft",
+    "netEffective": null,
+    "concession": null,
+    "monthlyFees": null,
+    "yearBuilt": 1895,
+    "availableDate": "2026-12-15",
+    "firstSeen": "2026-11-29",
+    "lastChecked": "2026-12-13",
+    "id": "m-loft-150-nassau-st-8d",
+    "title": "Landmarked 1895 loft condo: corner 1BR with City Hall Park views and in-unit W/D",
+    "address": "150 Nassau Street",
+    "unit": "8D",
+    "neighborhood": "Financial District / Seaport (City Hall Park)",
+    "rent": 5500,
+    "brokerFee": "Unknown (Compass listing; Homefinder feed says 'Rental Broker Fee: yes')",
+    "beds": 1,
+    "bedLabel": "1 BR",
+    "baths": 1,
+    "sqft": 683,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Corner unit; bedroom has three oversized windows with open park/skyline views",
+    "bedroomWindow": "Yes",
+    "loftEvidence": "1895 American Tract Society Building (landmark, Linecity building type 'Loft'); high ceilings, oversized windows, 'authentic loft living', architectural details",
+    "buildingType": "23-story landmarked prewar loft condominium, full-service (24-hr doorman, gym, roof deck)",
+    "status": "Available",
+    "verified": true,
+    "statusEvidence": "2026-12-13: Linecity listing 'Updated 21 hours ago' at $5,500 (Compass, Marianna Dimentman, listed 11/10/2026), 'Available 12/15/2026 pending condo board review', Washer/Dryer listed among unit features; Linecity building page shows 8D as the only rental at 150 Nassau. Not described as furnished. StreetEasy not reachable today.",
+    "sources": [
+      {
+        "label": "StreetEasy",
+        "url": "https://streeteasy.com/building/american-tract-society-building/8d"
+      },
+      {
+        "label": "Linecity",
+        "url": "https://www.linecity.com/listing/3929971/150-Nassau-Street-Seaport-District-Manhattan-NY-Rent"
+      },
+      {
+        "label": "Zillow",
+        "url": "https://www.zillow.com/homedetails/150-Nassau-St-APT-8D-New-York-NY-10038/61965421_zpid/"
+      },
+      {
+        "label": "Zumper",
+        "url": "https://www.zumper.com/address/150-nassau-st-new-york-ny-10038-usa"
+      }
+    ],
+    "flags": [
+      "⭐ Watchlist building",
+      "Condo board review required",
+      "Laundry on every floor plus in-unit W/D",
+      "W/D listed by Linecity but not among StreetEasy home features — confirm it is in-unit"
+    ],
+    "concerns": [
+      "Small (683 sq ft) — under the 700 sq ft unicorn threshold",
+      "Polished condo finishes — loft character is mostly ceilings/windows, no exposed brick mentioned"
+    ],
+    "fit": "One of the best-value finds: a real 1890s loft-building 1BR with in-unit W/D, cats allowed, and great light for $5,500.",
+    "scores": {
+      "loft": 6,
+      "laundry": 10,
+      "light": 9,
+      "space": 8,
+      "proximity": 3,
+      "cats": 6,
+      "price": 8,
+      "bedroom": 8,
+      "location": 7,
+      "amenities": 8
+    },
+    "priceHistory": [
+      {
+        "date": "2026-11-29",
+        "rent": 5500
+      }
+    ],
+    "renovated": "Yes",
+    "watchBuilding": "American Tract Society Building — 150 Nassau Street",
+    "unicornBlocker": "683 sq ft (under 700); in-unit W/D confirmed only by Linecity"
+  },
+  {
     "id": "m-loft-448-w-37th-st-7h",
     "list": "manhattan-loft",
     "borough": "Manhattan",
@@ -30,7 +192,7 @@
     "availableDate": null,
     "status": "Delisted",
     "verified": false,
-    "statusEvidence": "2026-12-12: Appears to be a stale/phantom listing. StreetEasy building page (Glass Farmhouse) shows 2 sales (#PHC, 3BR) and 0 rentals; Linecity building page shows 1 sale, 0 rentals; Zumper address page lists only lister NY Rent Own Sell's boilerplate #6E 3BR post. The only source remains the undated Rentberry page (lister 'NY Rent Own Sell') with a generic building blurb, a 'Beach View' amenity and neighborhood FAQs about Greenwich Village/Union Square — not unit-specific. Elegran's '6H rental' is actually a sale (closed 10/28/2026). Marked Delisted after two consecutive checks with no confirmation.",
+    "statusEvidence": "2026-12-13: Still treated as a phantom listing. Linecity building page (The Glass Farmhouse) shows 0 rentals and 1 sale (#9G, 3BR); no source other than the undated Rentberry lead-gen page has ever shown 7H. A Homes.com/broker-feed '10B 2BR $8,750' is stale (leased 3/25/2025).",
     "sources": [
       {
         "label": "Rentberry",
@@ -68,7 +230,7 @@
     },
     "unicornBlocker": "Unconfirmed aggregator-only listing; W/D and details unverified; above $6K",
     "firstSeen": "2026-12-09",
-    "lastChecked": "2026-12-12",
+    "lastChecked": "2026-12-13",
     "priceHistory": [
       {
         "date": "2026-12-09",
@@ -77,82 +239,176 @@
     ]
   },
   {
-    "id": "m-loft-236-w-26th-st-10se",
+    "id": "m-loft-254-park-ave-s-9d",
     "list": "manhattan-loft",
     "borough": "Manhattan",
     "category": "loft",
-    "title": "Chelsea corner loft with 10 oversized windows and 11 ft ceilings",
-    "address": "236 West 26th Street",
-    "unit": "10SE",
-    "neighborhood": "Chelsea",
-    "rent": 10100,
+    "title": "254 PAS corner 2BR/2.5BA with 11' beamed ceilings, oversized windows, in-unit W/D",
+    "address": "254 Park Avenue South",
+    "unit": "9D",
+    "neighborhood": "Flatiron",
+    "rent": 14995,
     "netEffective": null,
     "concession": null,
-    "brokerFee": "Unknown",
+    "brokerFee": "Unknown — Douglas Elliman listing; confirm under FARE Act",
     "monthlyFees": null,
-    "beds": 1,
-    "bedLabel": "1 BR",
-    "baths": 1.5,
-    "sqft": 1200,
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 2.5,
+    "sqft": 1415,
     "laundry": "In-unit",
     "pets": "Pets allowed",
     "threeCats": "Confirm with broker",
-    "light": "South and east corner exposures with 10 oversized windows",
+    "light": "Corner unit, two full walls of oversized windows, eastern exposure (morning sun)",
     "bedroomWindow": "Unknown",
-    "loftEvidence": "Corner loft with nearly 11 ft ceilings and 10 oversized windows in a 1925 loft co-op",
-    "buildingType": "12-story prewar co-op with elevator, roof deck",
-    "yearBuilt": 1925,
-    "availableDate": "2026-12-09",
-    "status": "Rented",
+    "loftEvidence": "1913 Beaux-Arts limestone commercial building converted to condos; 11' beamed ceilings (building cites original ceilings up to 14'), very large windows. Finishes are modern; no exposed brick or original floors mentioned",
+    "renovated": "Yes",
+    "buildingType": "Prewar (1913) commercial-to-condo conversion, full-service doorman building",
+    "yearBuilt": 1913,
+    "availableDate": "2026-12-10",
+    "status": "Available",
     "verified": true,
-    "statusEvidence": "2026-12-12: StreetEasy building page shows 0 rentals (only #1SW for sale at $995,000); previously StreetEasy showed 'Rented 12/1/2026' at $10,100 (Compass). Some syndication sites (ApartmentGuide, NYStateMLS) still show it 'Active' at $9,995 and Sidewalk/Linecity show 'Application pending' since 11/6–11/7 — stale feeds.",
+    "statusEvidence": "2026-12-13: Linecity listing active at $14,995, 'Available Now', 'Updated 2 days ago', listed 12/02/2026 by Tristan Harper (Douglas Elliman); Linecity shows it as the only rental in the building; in-unit Bosch W/D and 11' beamed ceilings confirmed. Linecity lists the policy as 'No Pets' (StreetEasy said pets allowed on 12/12). Not described as furnished. StreetEasy not reachable today.",
     "sources": [
       {
         "label": "StreetEasy",
-        "url": "https://streeteasy.com/building/236-west-26-street-new_york/10se"
+        "url": "https://streeteasy.com/building/254-pas/9d"
+      },
+      {
+        "label": "StreetEasy building",
+        "url": "https://streeteasy.com/building/254-pas"
+      },
+      {
+        "label": "Coldwell Banker (stale $10,078 ask)",
+        "url": "https://www.coldwellbankerny.com/ListingDetails/2804827/254-Park-Avenue-South-Flatiron-District-New-York-NY-10010"
       },
       {
         "label": "Linecity",
-        "url": "https://www.linecity.com/listing/3925871/The-Capitol-Building-236-West-26th-Street-Chelsea-Manhattan-NY-Rent"
+        "url": "https://www.linecity.com/listing/3942363/254-Park-Ave-South-Flatiron-District-Manhattan-NY-Rent"
       }
     ],
     "flags": [
       "⭐ Watchlist building",
       "Above $6K",
-      "Co-op board approval required",
-      "Cats and dogs allowed"
+      "Marketed as 'loft-style' — prewar conversion, modern finishes",
+      "Pet policy conflict across sources"
     ],
     "concerns": [
-      "Rented 12/1/2026",
-      "Rent ~$10,000, far above budget"
+      "Rent $14,995 is far above budget, and up from $12,950 when it last rented in Dec 2025",
+      "Some syndicated sites still show an older $10,078 ask; StreetEasy's $14,995 is the current figure",
+      "StreetEasy says pets allowed, but one Elliman syndication (Breu Churchill) says 'No Pets' — confirm cats",
+      "Not stated as furnished, but the price jump suggests asking whether it's offered furnished",
+      "Building fees: $700 lease application, $1,000 move-in fee, $1,000 move-out fee, $1,000 refundable move-in deposit",
+      "Buzzedin reports 158 open HPD violations at the address",
+      "Linecity lists \"No Pets\" — StreetEasy said pets allowed; confirm cats before applying"
     ],
-    "fit": "Bright genuine loft with in-unit W/D in a 1925 Chelsea loft co-op; rented 12/1 — watch for it to return.",
+    "fit": "A genuine 254 PAS hit: big, bright corner 2BR with in-unit W/D in a full-service Flatiron building. Loft character is moderate (beamed ceilings, huge windows, modern finishes), and the price is far above budget.",
+    "unicornBlocker": "Rent $14,995 far above $6,000 cap; pet policy conflicting",
     "scores": {
-      "loft": 7,
+      "loft": 6,
       "laundry": 10,
-      "light": 9,
+      "light": 8,
       "space": 10,
       "proximity": 10,
-      "cats": 7,
-      "price": 2,
+      "cats": 3,
+      "price": 1,
       "bedroom": 7,
       "location": 9,
-      "amenities": 4
+      "amenities": 8
     },
-    "firstSeen": "2026-11-28",
-    "lastChecked": "2026-12-12",
+    "firstSeen": "2026-12-10",
+    "lastChecked": "2026-12-13",
     "priceHistory": [
       {
-        "date": "2026-11-28",
-        "rent": 9995
-      },
-      {
-        "date": "2026-12-09",
-        "rent": 10100
+        "date": "2026-12-10",
+        "rent": 14995
       }
     ],
+    "watchBuilding": "254 PAS — 254 Park Avenue South"
+  },
+  {
+    "id": "m-apt-280-e-houston-st-th3",
+    "list": "manhattan-apartment",
+    "borough": "Manhattan",
+    "category": "apartment",
+    "title": "The Houston 2BR/1.5BA townhouse duplex with private terrace and in-unit W/D (new construction)",
+    "address": "280 East Houston Street",
+    "unit": "TH3",
+    "neighborhood": "East Village / Lower East Side",
+    "rent": 13995,
+    "netEffective": null,
+    "concession": null,
+    "brokerFee": "Unknown — REAL New York (building's leasing agent); confirm under FARE Act",
+    "monthlyFees": "Pet rent $100/month per pet; optional amenity fee $100/month; electricity sub-metered",
+    "beds": 2,
+    "bedLabel": "2 BR",
+    "baths": 1.5,
+    "sqft": null,
+    "laundry": "In-unit",
+    "pets": "Pets allowed",
+    "threeCats": "Confirm with broker",
+    "light": "Building markets 'abundant natural light' and oversized windows; unit exposure not stated",
+    "bedroomWindow": "Unknown",
+    "loftEvidence": "None — 2025 new-construction rental; 9–12 ft ceilings and oversized windows, but no loft character",
     "renovated": "Yes",
-    "watchBuilding": "The Capitol Building — 236 West 26th Street",
-    "unicornBlocker": "Rented; rent far above $6,000"
+    "buildingType": "2025 new-construction 12-story rental building (attended lobby, gym, roof deck, garden)",
+    "yearBuilt": 2025,
+    "availableDate": null,
+    "status": "Delisted",
+    "verified": true,
+    "statusEvidence": "2026-12-13: No longer advertised anywhere. StreetEasy showed 'Delisted 11/20/2026'; Zumper's 280 E Houston page (updated 9 hours ago) now lists only 2 available units (4G studio and 7O 1BR) and no TH3; Linecity building page shows only 4G (studio, $4,395). 7O (1BR/1.5BA, $7,600) is marked 'Rented 12/11/2026' on Linecity. The building site's 'Now Leasing' list (6G, 10E, 4O, 6D, 9K, 5A) is stale — Zumper shows those units occupied.",
+    "sources": [
+      {
+        "label": "StreetEasy (delisted 11/20)",
+        "url": "https://streeteasy.com/building/the-houston/th3"
+      },
+      {
+        "label": "Zumper",
+        "url": "https://www.zumper.com/address/280-e-houston-st-new-york-ny-10002-usa"
+      },
+      {
+        "label": "PadMapper",
+        "url": "https://www.padmapper.com/address/280-e-houston-st-new-york-ny-10002-usa"
+      },
+      {
+        "label": "Building leasing site",
+        "url": "https://thehoustonnyc.com/availability/"
+      }
+    ],
+    "flags": [
+      "⭐ Watchlist building",
+      "Above $6K",
+      "Size not stated"
+    ],
+    "concerns": [
+      "Delisted — no longer advertised on StreetEasy, Zumper or Linecity",
+      "Rent $13,995 is far above budget",
+      "$1,000 non-refundable pet fee per pet plus $100/month pet rent per pet (would be $3,000 + $300/month for three cats)",
+      "Photos are virtually staged",
+      "New-construction building — no loft or classic NY character"
+    ],
+    "fit": "The only possible 1BR/2BR at The Houston: a duplex 2BR with terrace and in-unit W/D, but it's far over budget, has no loft character, and may already be off the market.",
+    "unicornBlocker": "Delisted; rent $13,995 far above $6,000 cap; size not stated",
+    "scores": {
+      "loft": 2,
+      "laundry": 10,
+      "light": 6,
+      "space": 7,
+      "proximity": 5,
+      "cats": 5,
+      "price": 0,
+      "bedroom": 6,
+      "location": 7,
+      "amenities": 9
+    },
+    "firstSeen": "2026-12-12",
+    "lastChecked": "2026-12-13",
+    "priceHistory": [
+      {
+        "date": "2026-12-12",
+        "rent": 13995
+      }
+    ],
+    "watchBuilding": "The Houston — 280 East Houston Street"
   }
 ]

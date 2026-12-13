@@ -232,3 +232,5 @@ tbody tr.row.is-new td:first-child { box-shadow: inset 3px 0 0 var(--green); }
 .tala-facts b { font-size: 1.3rem; }
 .tala-card p { margin: 0; font-size: .9rem; }
 .tala-rules .chips { margin-bottom: 6px; }
+.tala-check { color: var(--amber); }
+.tala-warn { color: var(--brick); }
