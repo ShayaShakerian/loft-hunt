@@ -1,367 +1,172 @@
 [
  {
-  "id": "m-apt-555-w-23rd-st-s12e",
+  "id": "m-apt-505-w-47th-st-5es",
   "list": "manhattan-apartment",
   "borough": "Manhattan",
   "category": "apartment",
-  "title": "Renovated south-facing 12th-floor West Chelsea condo 1BR with new W/D",
-  "address": "555 W 23rd St",
-  "unit": "S12E",
-  "neighborhood": "West Chelsea",
-  "rent": 5995,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee to tenant (listing agent; FARE Act)",
+  "title": "South-facing corner 1BR with oversized windows and Bosch W/D at The 505",
+  "address": "505 W 47th St (The 505)",
+  "unit": "5ES",
+  "neighborhood": "Hell's Kitchen",
+  "rent": 4450,
+  "netEffective": 4203,
+  "concession": "1 month free on 18-month lease (StreetEasy)",
+  "brokerFee": "No fee to tenant (Compass; FARE Act)",
   "monthlyFees": null,
   "beds": 1,
   "bedLabel": "1 BR",
   "baths": 1,
-  "sqft": 670,
+  "sqft": 689,
   "laundry": "In-unit",
-  "pets": "Cats allowed",
+  "pets": "Pets allowed",
   "threeCats": "Confirm with broker",
-  "light": "12th floor, southern exposure, 'abundant natural light throughout the day', Gallery District views",
+  "light": "5th floor corner, south exposure, oversized south-facing windows in living room and king bedroom",
   "bedroomWindow": "Yes",
-  "loftEvidence": "2006 doorman condo; renovated unit with hardwood floors",
+  "loftEvidence": "2008 boutique doorman condo; modern finishes, bamboo floors",
   "renovated": "Yes",
-  "buildingType": "Postwar doorman condo (2006)",
-  "yearBuilt": 2006,
-  "availableDate": "2027-01-15",
+  "buildingType": "Postwar boutique doorman condo (2008, 7 stories, 108 units)",
+  "yearBuilt": 2008,
+  "availableDate": "2026-12-15",
   "status": "Available",
   "verified": true,
-  "statusEvidence": "StreetEasy listing active (Douglas Elliman), $5,995, 40 days on market, available 1/15/2027, checked 2026-12-13",
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($4,450, 689 ft\u00b2, 1 month free / 18-mo); Linecity 'Available now', listed 12/03/2026, updated 2026-12-14",
   "sources": [
-   {
-    "label": "StreetEasy",
-    "url": "https://streeteasy.com/building/555-west-23-street-new_york/s12e"
-   }
+   { "label": "Linecity", "url": "https://www.linecity.com/listing/3943515/The-505-505-West-47th-Street-Hells-Kitchen-Manhattan-NY-Rent" },
+   { "label": "Sidewalk", "url": "https://hellosidewalk.com/listings/505-west-forty-seventh-street-5-es" },
+   { "label": "StreetEasy search", "url": "https://streeteasy.com/for-rent/hells-kitchen/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets" }
   ],
   "flags": [
-   "Cats and dogs allowed (stated)"
+   "Photos are virtually staged (unit vacant)",
+   "StreetEasy shows it as 'total monthly price' $4,450",
+   "Condo: $700 application + $500 move-in fee"
   ],
   "concerns": [
-   "Top of budget at $5,995",
-   "Newer condo, not classic prewar"
+   "Newer condo, not classic prewar",
+   "PTAC heating/cooling units",
+   "Far west (10th-11th Ave)"
   ],
-  "fit": "Passes every Tala rule: south-facing high-floor renovated 1BR with in-unit W/D and cats allowed, in West Chelsea near the favorite buildings.",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 8,
-   "space": 2,
-   "proximity": 10,
-   "cats": 6,
-   "price": 4,
-   "bedroom": 7,
-   "location": 9,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5995
-   }
-  ],
-  "unicornBlocker": "Under 700 sq ft (670)"
+  "fit": "Cheapest strong Tala match: south-facing corner 1BR with oversized windows, in-unit W/D and pets allowed, about 5 blocks from The Armory.",
+  "scores": { "loft": 2, "laundry": 10, "light": 9, "space": 5, "proximity": 10, "cats": 5, "price": 10, "bedroom": 9, "location": 7, "amenities": 7 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 4450 }]
  },
  {
-  "id": "m-apt-50-w-30th-st-9b",
+  "id": "m-apt-1760-2nd-ave-9a",
   "list": "manhattan-apartment",
   "borough": "Manhattan",
   "category": "apartment",
-  "title": "NoMad condo 1BR at The NOMA with wall of oversized E/N windows and Bosch W/D",
-  "address": "50 W 30th St (The NOMA)",
-  "unit": "9B",
-  "neighborhood": "NoMad",
-  "rent": 5600,
+  "title": "Renovated north/east corner 1BR with W/D at Chartwell House",
+  "address": "1760 2nd Ave (Chartwell House)",
+  "unit": "9A",
+  "neighborhood": "Yorkville / Upper East Side",
+  "rent": 4800,
   "netEffective": null,
   "concession": null,
-  "brokerFee": "No fee (listing agent; FARE Act)",
+  "brokerFee": "Unknown (Compass listing; FARE Act)",
   "monthlyFees": null,
   "beds": 1,
   "bedLabel": "1 BR",
   "baths": 1,
-  "sqft": 696,
+  "sqft": 759,
   "laundry": "In-unit",
   "pets": "Pets allowed",
   "threeCats": "Confirm with broker",
-  "light": "9th floor, 'large wall of over-sized windows' with East & North exposures",
+  "light": "9th-floor corner, north and east exposures, 'filled with natural light'",
   "bedroomWindow": "Yes",
-  "loftEvidence": "2017 Neo-Bauhaus boutique condo tower; Miele kitchen, marble bath",
+  "loftEvidence": "2000 full-service condo tower; renovated unit with marble bath",
   "renovated": "Yes",
-  "buildingType": "Postwar doorman condo (2017, 24 stories)",
-  "yearBuilt": 2017,
-  "availableDate": "2026-12-13",
+  "buildingType": "Postwar full-service doorman condo (2000, 33 stories)",
+  "yearBuilt": 2000,
+  "availableDate": null,
   "status": "Available",
   "verified": true,
-  "statusEvidence": "StreetEasy listing active (Hooli Homes), 'Available now', listed 12/6/2026, 7 days on market, checked 2026-12-13; Linecity updated 12/8",
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($4,800, 759 ft\u00b2, Compass); Roofy shows StreetEasy rental listing seen ~2026-12-07; same unit also listed for sale at $825,000",
   "sources": [
-   {
-    "label": "StreetEasy",
-    "url": "https://streeteasy.com/building/the-noma/9b"
-   },
-   {
-    "label": "Linecity",
-    "url": "https://www.linecity.com/listing/3946014/The-Noma-50-West-30th-Street-NoMad-Manhattan-NY-Rent"
-   }
+   { "label": "StreetEasy search", "url": "https://streeteasy.com/for-rent/upper-east-side/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets" },
+   { "label": "StreetEasy unit", "url": "https://streeteasy.com/property/868997-1760-2-avenue-9a" },
+   { "label": "Compass sale listing (unit details)", "url": "https://heardkhedr.com/properties/1760-2nd-avenue-9a-new-york-city-ny-us-10128-rls20108821" }
   ],
   "flags": [
-   "Condo board application fees (~$200 + $75/applicant, $500 move-in/out)"
+   "Unit also for sale ($825K) - rental could be pulled if it sells",
+   "Unit description taken from the sale listing",
+   "Condo board application likely"
   ],
   "concerns": [
-   "North/east exposure — bright but little direct sun"
+   "Far from favorite buildings (91st-92nd St)",
+   "North/east exposure, not south"
   ],
-  "fit": "Near-new NoMad condo 1BR with oversized windows, in-unit W/D and pets allowed, a few blocks from 150 W 26th St and December Artists.",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 7,
-   "space": 5,
-   "proximity": 10,
-   "cats": 5,
-   "price": 6,
-   "bedroom": 8,
-   "location": 9,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5600
-   }
-  ],
-  "unicornBlocker": "Under 700 sq ft (696)"
+  "fit": "Large renovated corner 1BR with W/D and pets at a low $4,800, but far uptown from the Chelsea/Flatiron targets.",
+  "scores": { "loft": 2, "laundry": 10, "light": 7, "space": 3, "proximity": 1, "cats": 5, "price": 9, "bedroom": 9, "location": 6, "amenities": 7 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 4800 }]
  },
  {
-  "id": "m-apt-221-w-29th-st-18a",
+  "id": "m-apt-123-washington-st-44h",
   "list": "manhattan-apartment",
   "borough": "Manhattan",
   "category": "apartment",
-  "title": "Chelsea29 south-facing corner 1BR with Bosch W/D",
-  "address": "221 W 29th St (Chelsea29)",
-  "unit": "18A",
-  "neighborhood": "Chelsea",
-  "rent": 5475,
+  "title": "44th-floor south-facing 1BR with Statue of Liberty views at W Downtown Residences",
+  "address": "123 Washington St (W Downtown Residences)",
+  "unit": "44H",
+  "neighborhood": "Financial District",
+  "rent": 5100,
   "netEffective": null,
   "concession": null,
-  "brokerFee": "No fee (listing agent; FARE Act)",
+  "brokerFee": "No fee to tenant (Compass; FARE Act)",
   "monthlyFees": null,
   "beds": 1,
   "bedLabel": "1 BR",
   "baths": 1,
-  "sqft": 618,
+  "sqft": 606,
   "laundry": "In-unit",
   "pets": "Pets allowed",
   "threeCats": "Confirm with broker",
-  "light": "18th floor corner apartment, south exposure, large triple-pane windows, city views",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2017 stone/metal/glass tower 'inspired by industrial lofts'",
+  "light": "44th-floor corner, southern exposure, Verrazzano Bridge and Statue of Liberty views",
+  "bedroomWindow": "Unknown",
+  "loftEvidence": "2010 hotel/condo tower; no prewar character",
   "renovated": "Yes",
-  "buildingType": "Postwar elevator rental (2017, 21 stories, rent-stabilized)",
-  "yearBuilt": 2017,
-  "availableDate": "2027-01-18",
+  "buildingType": "Full-service condo tower above W hotel (2010, 53 floors)",
+  "yearBuilt": 2010,
+  "availableDate": "2027-02-01",
   "status": "Available",
   "verified": true,
-  "statusEvidence": "Linecity listing active (Chelsea29 leasing office), $5,475, listed 12/3/2026, available 1/18/2027; StreetEasy search result active 2026-12-13; RentCafe shows 18A",
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,100, 606 ft\u00b2); Linecity listed 12/11/2026, updated 2026-12-15, available 02/01/2027",
   "sources": [
-   {
-    "label": "Linecity",
-    "url": "https://www.linecity.com/listing/3943285/Chelsea29-221-West-29th-Street-Chelsea-Manhattan-NY-Rent"
-   },
-   {
-    "label": "StreetEasy search",
-    "url": "https://streeteasy.com/for-rent/chelsea/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets"
-   }
+   { "label": "Linecity", "url": "https://www.linecity.com/listing/3948841/W-New-York-Downtown-123-Washington-Street-Financial-District-Manhattan-NY-Rent" },
+   { "label": "Sidewalk", "url": "https://hellosidewalk.com/listings/123-washington-street-44-h" }
   ],
   "flags": [
-   "Rent-stabilized building"
+   "Washer/dryer is a combo unit",
+   "Barely over 600 sq ft (606)",
+   "Application fees ~$880 total"
   ],
   "concerns": [
-   "Just over 600 sq ft (618)"
+   "Small for the price per sq ft",
+   "FiDi - far from favorites",
+   "Hotel building"
   ],
-  "fit": "South-facing corner 1BR with W/D and pets allowed, three blocks from The Capitol Building (236 W 26th).",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 8,
-   "space": 2,
-   "proximity": 10,
-   "cats": 5,
-   "price": 7,
-   "bedroom": 9,
-   "location": 8,
-   "amenities": 7
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5475
-   }
-  ],
-  "unicornBlocker": "Under 700 sq ft (618)"
+  "fit": "High-floor south light and views with W/D and pets at $5,100, but only 606 sq ft and far downtown.",
+  "scores": { "loft": 1, "laundry": 9, "light": 9, "space": 2, "proximity": 3, "cats": 5, "price": 8, "bedroom": 6, "location": 6, "amenities": 9 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5100 }]
  },
  {
-  "id": "m-apt-221-w-29th-st-19a",
+  "id": "m-apt-350-w-42nd-st-27b",
   "list": "manhattan-apartment",
   "borough": "Manhattan",
   "category": "apartment",
-  "title": "Chelsea29 19th-floor 1BR (A line) with Bosch W/D",
-  "address": "221 W 29th St (Chelsea29)",
-  "unit": "19A",
-  "neighborhood": "Chelsea",
-  "rent": 5525,
+  "title": "Corner 27th-floor 1BR with 10 ft ceilings and floor-to-ceiling windows at the Orion",
+  "address": "350 W 42nd St (The Orion)",
+  "unit": "27B",
+  "neighborhood": "Hell's Kitchen",
+  "rent": 5150,
   "netEffective": null,
   "concession": null,
-  "brokerFee": "No fee (listing agent; FARE Act)",
+  "brokerFee": "Unknown (ACQUIRE listing; FARE Act)",
   "monthlyFees": null,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 618,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "19th floor, A line (18A directly below is a south-facing corner); exposure not stated for 19A itself",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2017 stone/metal/glass tower 'inspired by industrial lofts'",
-  "renovated": "Yes",
-  "buildingType": "Postwar elevator rental (2017, 21 stories, rent-stabilized)",
-  "yearBuilt": 2017,
-  "availableDate": "2026-12-14",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,525, 618 ft²); predict.rent shows move-in 12/14/2026; Sidewalk/openigloo show off-market (conflicting)",
-  "sources": [
-   {
-    "label": "StreetEasy search",
-    "url": "https://streeteasy.com/for-rent/chelsea/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets"
-   },
-   {
-    "label": "predict.rent",
-    "url": "https://www.predict.rent/p/chelsea-29-new-york-ny/1746654"
-   }
-  ],
-  "flags": [
-   "Exposure not stated (inferred south corner from 18A)",
-   "Conflicting availability across sites"
-  ],
-  "concerns": [
-   "Just over 600 sq ft (618)"
-  ],
-  "fit": "Same line as 18A one floor up; passes all rules if the south-corner exposure carries over.",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 7,
-   "space": 2,
-   "proximity": 10,
-   "cats": 5,
-   "price": 7,
-   "bedroom": 9,
-   "location": 8,
-   "amenities": 7
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5525
-   }
-  ],
-  "unicornBlocker": "Exposure unconfirmed; under 700 sq ft"
- },
- {
-  "id": "m-apt-125-w-31st-st-17d",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "The Epic 17th-floor 1BR with north-facing floor-to-ceiling windows and W/D",
-  "address": "125 W 31st St (The Epic)",
-  "unit": "17D",
-  "neighborhood": "Midtown South / NoMad",
-  "rent": 5550,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Fetner leasing; FARE Act)",
-  "monthlyFees": 70,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 698,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "17th floor, north-facing floor-to-ceiling windows with skyline views",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "LEED Gold full-service tower",
-  "renovated": "Unknown",
-  "buildingType": "Postwar full-service rental tower (2005, 59 stories)",
-  "yearBuilt": 2005,
-  "availableDate": "2026-12-13",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "Linecity 'Available now' updated a day ago; Zillow building page lists 17D available now $5,550; StreetEasy search result active 2026-12-13",
-  "sources": [
-   {
-    "label": "Linecity",
-    "url": "https://www.linecity.com/listing/3930776/The-Epic-125-West-31st-Street-Chelsea-Manhattan-NY-Rent"
-   },
-   {
-    "label": "Zillow",
-    "url": "https://www.zillow.com/apartments/new-york-ny/125-w-31st-st/6QjG/"
-   }
-  ],
-  "flags": [
-   "$70/person monthly amenity fee"
-  ],
-  "concerns": [
-   "North exposure — no direct sun",
-   "Glassy tower, no prewar character"
-  ],
-  "fit": "Bright floor-to-ceiling north-facing 1BR with W/D and pets, steps from December Artists (114 W 27th).",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 7,
-   "space": 5,
-   "proximity": 10,
-   "cats": 5,
-   "price": 7,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5550
-   }
-  ],
-  "unicornBlocker": "Under 700 sq ft (698)"
- },
- {
-  "id": "m-apt-125-w-31st-st-21j",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "The Epic 21st-floor south-facing 1BR with W/D",
-  "address": "125 W 31st St (The Epic)",
-  "unit": "21J",
-  "neighborhood": "Midtown South / NoMad",
-  "rent": 5600,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Fetner leasing; FARE Act)",
-  "monthlyFees": 70,
   "beds": 1,
   "bedLabel": "1 BR",
   "baths": 1,
@@ -369,825 +174,386 @@
   "laundry": "In-unit",
   "pets": "Pets allowed",
   "threeCats": "Confirm with broker",
-  "light": "21st floor, southern exposure 'lots of direct sunlight' (per prior J-line listing)",
+  "light": "27th-floor corner, west and north exposures, floor-to-ceiling windows, Hudson River and skyline views",
   "bedroomWindow": "Yes",
-  "loftEvidence": "LEED Gold full-service tower",
-  "renovated": "Unknown",
-  "buildingType": "Postwar full-service rental tower (2005, 59 stories)",
-  "yearBuilt": 2005,
-  "availableDate": "2027-01-07",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,600, 712 ft²); Zillow lists 21J available Jan 7; openigloo verified listing",
-  "sources": [
-   {
-    "label": "Zillow",
-    "url": "https://www.zillow.com/apartments/new-york-ny/125-w-31st-st/6QjG/"
-   },
-   {
-    "label": "openigloo",
-    "url": "https://www.openigloo.com/unit/nyc/1087535-1008077501-21j/manhattan-midtown-south-125-w-31-st-10001-21j"
-   }
-  ],
-  "flags": [
-   "Exposure from prior (inactive) Nest Seekers listing — confirm"
-  ],
-  "concerns": [
-   "Glassy tower, no prewar character"
-  ],
-  "fit": "South-facing 712 sq ft 1BR with W/D and pets in NoMad near the favorite buildings.",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 8,
-   "space": 2,
-   "proximity": 10,
-   "cats": 5,
-   "price": 6,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5600
-   }
-  ],
-  "unicornBlocker": "Exposure from older listing; renovation not stated"
- },
- {
-  "id": "m-apt-300-e-39th-st-12c",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "Corner 1BR with N/S/W floor-to-ceiling windows and W/D, Murray Hill",
-  "address": "300 E 39th St",
-  "unit": "12C",
-  "neighborhood": "Murray Hill",
-  "rent": 5585,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Equity leasing; FARE Act)",
-  "monthlyFees": 120,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 722,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "12th-floor corner, North/South/West exposures, floor-to-ceiling windows, windowed kitchen",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2000 doorman tower",
-  "renovated": "Unknown",
-  "buildingType": "Postwar doorman rental tower (2000, 27 stories, Equity)",
-  "yearBuilt": 2000,
-  "availableDate": "2026-12-03",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,585, 722 ft², $120 fees); Linecity/Sidewalk listings active with fluctuating algorithmic pricing",
-  "sources": [
-   {
-    "label": "Linecity",
-    "url": "https://www.linecity.com/listing/3910600/300-East-39th-Street-Manhattan-NY-Rent"
-   },
-   {
-    "label": "Sidewalk",
-    "url": "https://hellosidewalk.com/listings/300-east-thirty-ninth-street-12c"
-   }
-  ],
-  "flags": [
-   "Algorithmic daily pricing — rent changes often",
-   "Cat/dog fee $100"
-  ],
-  "concerns": [
-   "Recent heat and pest complaints reported in building reviews",
-   "Amenity fee ~$73/resident + utilities billing"
-  ],
-  "fit": "Very bright three-exposure corner 1BR with W/D and pets; Murray Hill, adjacent to the favorite-building area.",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 9,
-   "space": 5,
-   "proximity": 7,
-   "cats": 6,
-   "price": 7,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5585
-   }
-  ],
-  "unicornBlocker": "Building reviews note recent heat and pest problems"
- },
- {
-  "id": "m-apt-300-e-39th-st-18g",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "18th-floor 1BR with floor-to-ceiling windows and W/D, Murray Hill",
-  "address": "300 E 39th St",
-  "unit": "18G",
-  "neighborhood": "Murray Hill",
-  "rent": 5548,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Equity leasing; FARE Act)",
-  "monthlyFees": 90,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 709,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "18th floor, building-wide floor-to-ceiling windows with river/city views; unit exposure not stated",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2000 doorman tower",
-  "renovated": "Unknown",
-  "buildingType": "Postwar doorman rental tower (2000, 27 stories, Equity)",
-  "yearBuilt": 2000,
-  "availableDate": "2027-01-09",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,548, 709 ft²); Sidewalk shows available Jan 8–9",
-  "sources": [
-   {
-    "label": "Sidewalk",
-    "url": "https://hellosidewalk.com/listings/300-east-thirty-ninth-street-18g"
-   }
-  ],
-  "flags": [
-   "Exposure not stated",
-   "Algorithmic daily pricing"
-  ],
-  "concerns": [
-   "Recent heat and pest complaints reported in building reviews"
-  ],
-  "fit": "High-floor 1BR with floor-to-ceiling windows, W/D and pets; exposure needs confirmation.",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 7,
-   "space": 5,
-   "proximity": 7,
-   "cats": 6,
-   "price": 7,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5548
-   }
-  ],
-  "unicornBlocker": "Exposure unconfirmed; building heat/pest reviews"
- },
- {
-  "id": "m-apt-300-e-39th-st-27a",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "27th-floor 1BR with floor-to-ceiling windows and W/D, Murray Hill",
-  "address": "300 E 39th St",
-  "unit": "27A",
-  "neighborhood": "Murray Hill",
-  "rent": 5821,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Equity leasing; FARE Act)",
-  "monthlyFees": 90,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 684,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "27th floor (near top), floor-to-ceiling windows; unit exposure not stated",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2000 doorman tower",
-  "renovated": "Unknown",
-  "buildingType": "Postwar doorman rental tower (2000, 27 stories, Equity)",
-  "yearBuilt": 2000,
-  "availableDate": "2027-01-08",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,821, 684 ft²)",
-  "sources": [
-   {
-    "label": "StreetEasy search",
-    "url": "https://streeteasy.com/for-rent/murray-hill/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets"
-   },
-   {
-    "label": "apartmentbuildings.nyc",
-    "url": "https://apartmentbuildings.nyc/buildings/300-east-39th"
-   }
-  ],
-  "flags": [
-   "Exposure not stated",
-   "Algorithmic daily pricing"
-  ],
-  "concerns": [
-   "Recent heat and pest complaints reported in building reviews"
-  ],
-  "fit": "Top-floor 1BR with floor-to-ceiling windows, W/D and pets; near the top of budget.",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 8,
-   "space": 5,
-   "proximity": 7,
-   "cats": 6,
-   "price": 5,
-   "bedroom": 7,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5821
-   }
-  ],
-  "unicornBlocker": "Under 700 sq ft; exposure unconfirmed"
- },
- {
-  "id": "m-apt-300-e-39th-st-7p",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "7th-floor 1BR with floor-to-ceiling windows and W/D, Murray Hill",
-  "address": "300 E 39th St",
-  "unit": "7P",
-  "neighborhood": "Murray Hill",
-  "rent": 5296,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Equity leasing; FARE Act)",
-  "monthlyFees": 90,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 650,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "7th floor, floor-to-ceiling windows; unit exposure not stated",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2000 doorman tower",
-  "renovated": "Unknown",
-  "buildingType": "Postwar doorman rental tower (2000, 27 stories, Equity)",
-  "yearBuilt": 2000,
-  "availableDate": "2027-01-28",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,296, 650 ft²); Homefinder verified today",
-  "sources": [
-   {
-    "label": "Homefinder",
-    "url": "https://homefinder.com/rentals/details/300-E-39th-St-Apt-7P_New-York_NY_10016_M30358-42319"
-   }
-  ],
-  "flags": [
-   "Exposure not stated",
-   "Lower floor — confirm light"
-  ],
-  "concerns": [
-   "Recent heat and pest complaints reported in building reviews"
-  ],
-  "fit": "Cheapest unit in the building with W/D and pets; light depends on the unconfirmed exposure.",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 7,
-   "space": 5,
-   "proximity": 7,
-   "cats": 6,
-   "price": 8,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5296
-   }
-  ],
-  "unicornBlocker": "Exposure/light unconfirmed; under 700 sq ft"
- },
- {
-  "id": "m-apt-222-e-39th-st-13b",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "Oversized 850 sq ft Junior-4 1BR / 1.5BA with W/D and high ceilings, Murray Hill",
-  "address": "222 E 39th St",
-  "unit": "13B",
-  "neighborhood": "Murray Hill",
-  "rent": 5650,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (listing agent; FARE Act)",
-  "monthlyFees": null,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 850,
-  "laundry": "In-unit",
-  "pets": "Cats allowed",
-  "threeCats": "Confirm with broker",
-  "light": "13th floor, 'large windows', 'bright, sun-filled'; exposure not stated",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "Doorman building with condo-style finishes; high ceilings stated",
-  "renovated": "Yes",
-  "buildingType": "Postwar doorman rental (The Nash)",
-  "yearBuilt": null,
-  "availableDate": "2026-12-13",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,650, $150 fees); RentHop posted 5 days ago 'Immediate'; broker list dated 12/10 says 'Application pending'",
-  "sources": [
-   {
-    "label": "RentHop",
-    "url": "https://www.renthop.com/listings/222-east-39th-street/13b/77347416"
-   },
-   {
-    "label": "Zillow",
-    "url": "https://www.zillow.com/homedetails/222-E-39th-St-APT-13B-New-York-NY-10016/2073824720_zpid/"
-   }
-  ],
-  "flags": [
-   "Exposure not stated",
-   "Application pending per broker list (12/10)",
-   "'Junior 4' = 1BR with dining area, true separate bedroom"
-  ],
-  "concerns": [
-   "May already be spoken for"
-  ],
-  "fit": "Huge 850 sq ft 1BR with 1.5 baths, W/D, cats and dogs allowed; possible flex 2.",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 7,
-   "space": 9,
-   "proximity": 7,
-   "cats": 6,
-   "price": 7,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5650
-   }
-  ],
-  "unicornBlocker": "Application pending; exposure unconfirmed"
- },
- {
-  "id": "m-apt-222-e-39th-st-18b",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "850 sq ft Junior-4 1BR / 1.5BA with oversized windows and W/D, Murray Hill",
-  "address": "222 E 39th St",
-  "unit": "18B",
-  "neighborhood": "Murray Hill",
-  "rent": 5850,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (listing agent; FARE Act)",
-  "monthlyFees": null,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 850,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "18th floor, 'oversized windows offering abundant natural light'; exposure not stated",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "Doorman building with condo-style finishes",
-  "renovated": "Unknown",
-  "buildingType": "Postwar doorman rental (The Nash)",
-  "yearBuilt": null,
-  "availableDate": "2026-12-13",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,850); RentHop posted 1 day ago 'Immediate'; broker list 12/10 'Immediate'",
-  "sources": [
-   {
-    "label": "RentHop",
-    "url": "https://www.renthop.com/listings/222-east-39th-street/18b/77542790"
-   },
-   {
-    "label": "Homefinder",
-    "url": "https://homefinder.com/rentals/details/222-E-39th-St-Apt-18B_New-York_NY_10016_M41912-53607"
-   }
-  ],
-  "flags": [
-   "Exposure not stated",
-   "All units come unfurnished (stated)"
-  ],
-  "concerns": [
-   "Near top of budget"
-  ],
-  "fit": "Same 850 sq ft 1.5-bath layout five floors higher with oversized windows, W/D and pets.",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 7,
-   "space": 6,
-   "proximity": 7,
-   "cats": 6,
-   "price": 5,
-   "bedroom": 9,
-   "location": 7,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5850
-   }
-  ],
-  "unicornBlocker": "Exposure unconfirmed"
- },
- {
-  "id": "m-apt-431-w-37th-st-6d",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "Mantena 1BR with private balcony and W/D, next to The Glass Farmhouse",
-  "address": "431 W 37th St (Mantena)",
-  "unit": "6D",
-  "neighborhood": "Hudson Yards / Hell's Kitchen",
-  "rent": 4921,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Equity leasing; FARE Act)",
-  "monthlyFees": 120,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 728,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "6th floor, north exposure, private 53 sq ft balcony",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2009 doorman rental",
-  "renovated": "Unknown",
-  "buildingType": "Postwar doorman rental (2009, 12 stories, Equity)",
-  "yearBuilt": 2009,
-  "availableDate": "2026-12-16",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($4,921, 728 ft², $120 fees); Linecity available 12/16",
-  "sources": [
-   {
-    "label": "Linecity",
-    "url": "https://www.linecity.com/listing/3939719/Mantena-431-West-37th-Street-Hells-Kitchen-Manhattan-NY-Rent"
-   },
-   {
-    "label": "Sidewalk",
-    "url": "https://hellosidewalk.com/listings/431-west-thirty-seventh-street-6d"
-   }
-  ],
-  "flags": [
-   "North exposure, mid-floor — confirm brightness",
-   "Algorithmic daily pricing"
-  ],
-  "concerns": [
-   "Dyer Ave/Lincoln Tunnel approach block"
-  ],
-  "fit": "Cheapest strong match: 728 sq ft 1BR with balcony, W/D and pets, across the street from favorite #1 The Glass Farmhouse (448 W 37th).",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 7,
-   "space": 2,
-   "proximity": 10,
-   "cats": 5,
-   "price": 9,
-   "bedroom": 9,
-   "location": 6,
-   "amenities": 7
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 4921
-   }
-  ],
-  "unicornBlocker": "North exposure on 6th floor; tunnel-approach block"
- },
- {
-  "id": "m-apt-350-w-43rd-st-39c",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "Renovated high-floor south-facing 1BR with W/D at Ivy Tower",
-  "address": "350 W 43rd St (Ivy Tower)",
-  "unit": "39C",
-  "neighborhood": "Hell's Kitchen",
-  "rent": 5310,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (Vector leasing; FARE Act)",
-  "monthlyFees": null,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 708,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "39th floor, southern exposure, oversized windows",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2001 doorman tower; newly renovated unit (quartz, wide-plank floors)",
-  "renovated": "Yes",
-  "buildingType": "Postwar doorman rental tower (2001, 45 stories)",
-  "yearBuilt": 2001,
-  "availableDate": "2026-12-13",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 ($5,310, 708 ft²); Linecity 'Available now', listed 11/30/2026",
-  "sources": [
-   {
-    "label": "Linecity",
-    "url": "https://www.linecity.com/listing/3940868/Ivy-Tower-350-West-43rd-Street-Hells-Kitchen-Manhattan-NY-Rent"
-   },
-   {
-    "label": "StreetEasy",
-    "url": "https://streeteasy.com/building/ivy-tower/39c"
-   }
-  ],
-  "flags": [
-   "Photos may be of a similar line on another floor",
-   "Complimentary movers offered"
-  ],
-  "concerns": [
-   "Port Authority / Times Square edge"
-  ],
-  "fit": "Newly renovated, very bright south-facing 39th-floor 1BR with W/D and pets, near The Armory (529 W 42nd).",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 9,
-   "space": 5,
-   "proximity": 10,
-   "cats": 5,
-   "price": 8,
-   "bedroom": 9,
-   "location": 6,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5310
-   }
-  ]
- },
- {
-  "id": "m-apt-350-w-42nd-st-35h",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "High-floor south/west corner 1BR with W/D at The Orion",
-  "address": "350 W 42nd St (The Orion)",
-  "unit": "35H",
-  "neighborhood": "Hell's Kitchen",
-  "rent": 5600,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee to tenant (FARE Act)",
-  "monthlyFees": null,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 794,
-  "laundry": "In-unit",
-  "pets": "Cats allowed",
-  "threeCats": "Confirm with broker",
-  "light": "35th-floor corner, south- and west-facing, 'sun-drenched', open city/water views",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "2007 60-story full-service condo with pool",
+  "loftEvidence": "2007 60-story full-service condo with pool; 10 ft ceilings",
   "renovated": "Yes",
   "buildingType": "Postwar full-service condo tower (2007, 60 stories)",
   "yearBuilt": 2007,
-  "availableDate": "2026-12-13",
+  "availableDate": null,
   "status": "Available",
   "verified": true,
-  "statusEvidence": "StreetEasy listing active (Realty Artes), 'Available now', listed 11/30/2026, 13 days on market, checked 2026-12-13",
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,150, 712 ft\u00b2, ACQUIRE) under in-unit W/D + pets filter; Rentberry listed 12/07/2026",
   "sources": [
-   {
-    "label": "StreetEasy",
-    "url": "https://streeteasy.com/building/orion-condominium/35h"
-   }
+   { "label": "StreetEasy search", "url": "https://streeteasy.com/for-rent/hells-kitchen/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets" },
+   { "label": "Rentberry", "url": "https://rentberry.com/houses/180206076-one-br-350-w-42nd-st-apt-27b-new-york-10036" },
+   { "label": "StreetEasy building", "url": "https://streeteasy.com/building/orion-condominium" }
   ],
   "flags": [
-   "Cats and dogs allowed (stated)",
+   "In-unit W/D unconfirmed - only StreetEasy's W/D filter; an old sale record lists building laundry",
    "Condo board application likely"
   ],
   "concerns": [
    "Port Authority / Times Square edge"
   ],
-  "fit": "Best light in the batch: 794 sq ft SW corner 1BR with renovated floors, W/D and cats allowed, near The Armory.",
-  "scores": {
-   "loft": 2,
-   "laundry": 10,
-   "light": 10,
-   "space": 3,
-   "proximity": 10,
-   "cats": 6,
-   "price": 7,
-   "bedroom": 9,
-   "location": 6,
-   "amenities": 9
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5600
-   }
-  ]
+  "fit": "Bright corner high-floor 1BR with 10 ft ceilings near The Armory at $5,150; confirm the in-unit W/D before touring.",
+  "scores": { "loft": 2, "laundry": 8, "light": 9, "space": 8, "proximity": 10, "cats": 5, "price": 8, "bedroom": 8, "location": 6, "amenities": 9 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5150 }],
+  "unicornBlocker": "In-unit W/D unconfirmed"
  },
  {
-  "id": "m-apt-40-broad-st-26g",
+  "id": "m-apt-408-e-92nd-st-33c",
   "list": "manhattan-apartment",
   "borough": "Manhattan",
   "category": "apartment",
-  "title": "High-floor 805 sq ft 1BR/1.5BA condo with 10 ft ceilings, oversized windows and W/D",
-  "address": "40 Broad St",
-  "unit": "26G",
-  "neighborhood": "Financial District",
-  "rent": 5580,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "Unknown (City Square Group listing)",
+  "title": "33rd-floor south-facing corner 1BR with floor-to-ceiling windows at RiverEast",
+  "address": "408 E 92nd St (RiverEast)",
+  "unit": "33C",
+  "neighborhood": "Yorkville / Upper East Side",
+  "rent": 5395,
+  "netEffective": 4945,
+  "concession": "1 month free on 12-month lease",
+  "brokerFee": "No fee (Stonehenge leasing office)",
   "monthlyFees": null,
   "beds": 1,
   "bedLabel": "1 BR",
   "baths": 1,
-  "sqft": 805,
+  "sqft": 725,
   "laundry": "In-unit",
   "pets": "Pets allowed",
   "threeCats": "Confirm with broker",
-  "light": "26th floor, eastern Wall Street skyline views, oversized windows (per 2023 sale listing)",
+  "light": "33rd-floor corner, south exposure, floor-to-ceiling windows",
   "bedroomWindow": "Yes",
-  "loftEvidence": "1982 full-service condo; Sub-Zero/Miele kitchen, Brazilian walnut floors, 10 ft+ ceilings",
-  "renovated": "Unknown",
-  "buildingType": "Postwar full-service condo (1982, 31 stories)",
-  "yearBuilt": 1982,
-  "availableDate": "2026-12-13",
-  "status": "Available",
-  "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 (City Square Group, $5,580, 805 ft²)",
-  "sources": [
-   {
-    "label": "StreetEasy",
-    "url": "https://streeteasy.com/building/40-broad-street-new_york?unit_type=rentals"
-   },
-   {
-    "label": "RealtyHop (2023 sale details)",
-    "url": "https://www.realtyhop.com/building/40-broad-street-new-york-ny-10004/26g/45711437"
-   }
-  ],
-  "flags": [
-   "Light/ceiling details from 2023 sale listing — confirm current",
-   "FiDi — far from favorite buildings"
-  ],
-  "concerns": [
-   "Financial District location"
-  ],
-  "fit": "Spacious high-floor 1.5-bath condo with high ceilings, W/D and pets; strong on paper but far from the favorite neighborhoods.",
-  "scores": {
-   "loft": 3,
-   "laundry": 10,
-   "light": 8,
-   "space": 9,
-   "proximity": 3,
-   "cats": 5,
-   "price": 7,
-   "bedroom": 7,
-   "location": 6,
-   "amenities": 8
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5580
-   }
-  ],
-  "unicornBlocker": "Details from older listing; far from priority areas"
- },
- {
-  "id": "m-apt-31-e-31st-st-5a",
-  "list": "manhattan-apartment",
-  "borough": "Manhattan",
-  "category": "apartment",
-  "title": "922 sq ft renovated prewar 1BR + office with W/D and 11 ft ceilings (lease takeover)",
-  "address": "31 E 31st St (Nomad Lofts)",
-  "unit": "5A",
-  "neighborhood": "NoMad / Murray Hill",
-  "rent": 5800,
-  "netEffective": null,
-  "concession": null,
-  "brokerFee": "No fee (tenant listing)",
-  "monthlyFees": null,
-  "beds": 1,
-  "bedLabel": "1 BR",
-  "baths": 1,
-  "sqft": 922,
-  "laundry": "In-unit",
-  "pets": "Pets allowed",
-  "threeCats": "Confirm with broker",
-  "light": "5th floor, east exposure, 'exceptional light', large windows",
-  "bedroomWindow": "Yes",
-  "loftEvidence": "1914 prewar elevator building marketed as 'Nomad Lofts'; 11 ft ceilings",
+  "loftEvidence": "2004 doorman rental tower; no prewar character",
   "renovated": "Yes",
-  "buildingType": "Prewar elevator rental (1914, 13 stories)",
-  "yearBuilt": 1914,
-  "availableDate": "2026-12-30",
+  "buildingType": "Postwar doorman rental tower (2004, 32 stories, 196 units) with pool",
+  "yearBuilt": 2004,
+  "availableDate": "2026-12-15",
   "status": "Available",
   "verified": true,
-  "statusEvidence": "StreetEasy search result active 2026-12-13 (Living New York, $5,800, 922 ft²); LeaseBreak updated 12/7: lease ends 4/30/27 with option to renew",
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,395, 725 ft\u00b2); Stonehenge site lists 33C at $5,395 with 1 month free; Linecity 'Available Now', listed 11/03/2026",
   "sources": [
-   {
-    "label": "LeaseBreak",
-    "url": "https://www.leasebreak.com/short-term-rental-details/412554/31-east-31st-street"
-   },
-   {
-    "label": "StreetEasy search",
-    "url": "https://streeteasy.com/for-rent/midtown-south/price:-6000%7Cbeds%3E=1%7Csqft%3E=600%7Camenities:washer_dryer,pets"
-   }
+   { "label": "Stonehenge", "url": "https://www.stonehengenyc.com/apartments/408e92ow-33c" },
+   { "label": "Linecity", "url": "https://www.linecity.com/listing/3928596/River-East-408-East-92nd-Street-Upper-East-Side-Manhattan-NY-Rent" }
   ],
   "flags": [
-   "Lease takeover ending 4/30/27 with renewal option",
-   "Unfurnished, but tenant offers to leave a few items",
-   "1BR + alcove/office",
-   "Loft-style marketing in prewar apartment building"
+   "Photos/tour are of a similar apartment",
+   "Openigloo: 4.3 rating, no bedbug history, no violations",
+   "Cats and dogs allowed; $50/month pet fee per pet"
   ],
   "concerns": [
-   "Short initial term — confirm landlord renewal terms",
-   "East exposure, 5th floor"
+   "Far from favorite buildings (92nd St, First/York)",
+   "Glass tower, not classic"
   ],
-  "fit": "Largest classic-building option: renovated 922 sq ft prewar 1BR with office, 11 ft ceilings, W/D and pets in NoMad near 254 PAS and Alma Lofts.",
-  "scores": {
-   "loft": 6,
-   "laundry": 10,
-   "light": 7,
-   "space": 7,
-   "proximity": 10,
-   "cats": 6,
-   "price": 4,
-   "bedroom": 8,
-   "location": 9,
-   "amenities": 5
-  },
-  "firstSeen": "2026-12-13",
-  "lastChecked": "2026-12-13",
-  "priceHistory": [
-   {
-    "date": "2026-12-13",
-    "rent": 5800
-   }
+  "fit": "Excellent light (south corner, 33rd floor, floor-to-ceiling windows) with W/D and pets at about $4,945 net, but far uptown.",
+  "scores": { "loft": 1, "laundry": 10, "light": 10, "space": 5, "proximity": 1, "cats": 5, "price": 7, "bedroom": 8, "location": 5, "amenities": 9 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5395 }]
+ },
+ {
+  "id": "m-apt-1760-2nd-ave-5c",
+  "list": "manhattan-apartment",
+  "borough": "Manhattan",
+  "category": "apartment",
+  "title": "843 sq ft 1BR + 1.5 baths with W/D and large west-facing windows at Chartwell House",
+  "address": "1760 2nd Ave (Chartwell House)",
+  "unit": "5C",
+  "neighborhood": "Yorkville / Upper East Side",
+  "rent": 5495,
+  "netEffective": null,
+  "concession": null,
+  "brokerFee": "Unknown (FARE Act)",
+  "monthlyFees": null,
+  "beds": 1,
+  "bedLabel": "1 BR",
+  "baths": 1.5,
+  "sqft": 843,
+  "laundry": "In-unit",
+  "pets": "Case by case",
+  "threeCats": "Confirm with broker",
+  "light": "5th floor, large west-facing CityQuiet windows",
+  "bedroomWindow": "Yes",
+  "loftEvidence": "2000 full-service condo; high ceilings in the C line per another C-line listing",
+  "renovated": "Unknown",
+  "buildingType": "Postwar full-service doorman condo (2000, 33 stories)",
+  "yearBuilt": 2000,
+  "availableDate": "2026-12-15",
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "Zumper updated 2026-12-15 (listed 11/03/2026, $5,495); ApartmentAdvisor 'Available now', 28 days on market",
+  "sources": [
+   { "label": "Zumper", "url": "https://www.zumper.com/address/1760-2nd-ave-new-york-ny-10128-usa" },
+   { "label": "ApartmentAdvisor", "url": "https://www.apartmentadvisor.com/details/1760-2-ave-ny-ny-10128" }
   ],
-  "unicornBlocker": "Lease takeover through 4/30/27 only"
+  "flags": [
+   "Pets unconfirmed for this unit - the building says 'pets are welcome', but the listing didn't appear under StreetEasy's pets filter",
+   "Walk-in closet, en-suite bath + powder room",
+   "Condo board application likely"
+  ],
+  "concerns": [
+   "5th floor facing west across 2nd Ave",
+   "Far from favorite buildings"
+  ],
+  "fit": "Biggest of today's finds at 843 sq ft with 1.5 baths and in-unit W/D; confirm the unit allows cats.",
+  "scores": { "loft": 2, "laundry": 10, "light": 7, "space": 6, "proximity": 1, "cats": 4, "price": 6, "bedroom": 9, "location": 6, "amenities": 7 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5495 }],
+  "unicornBlocker": "Pet policy unconfirmed for unit"
+ },
+ {
+  "id": "m-apt-555-w-43rd-st-8a",
+  "list": "manhattan-apartment",
+  "borough": "Manhattan",
+  "category": "apartment",
+  "title": "754 sq ft 1BR with floor-to-ceiling windows, balcony and W/D at The Oskar",
+  "address": "555 W 43rd St (The Oskar)",
+  "unit": "8A",
+  "neighborhood": "Hell's Kitchen",
+  "rent": 5655,
+  "netEffective": 5419,
+  "concession": "0.5 months free on 12-month lease (StreetEasy)",
+  "brokerFee": "Unknown (Corcoran; FARE Act)",
+  "monthlyFees": null,
+  "beds": 1,
+  "bedLabel": "1 BR",
+  "baths": 1,
+  "sqft": 754,
+  "laundry": "In-unit",
+  "pets": "Pets allowed",
+  "threeCats": "Confirm with broker",
+  "light": "8th floor, floor-to-ceiling windows ('sunlight cascades'), ~77 sq ft private balcony; exposure not stated",
+  "bedroomWindow": "Yes",
+  "loftEvidence": "2018 building with condo finishes; no prewar character",
+  "renovated": "Yes",
+  "buildingType": "Postwar doorman rental with condo finishes (2018)",
+  "yearBuilt": 2018,
+  "availableDate": "2026-12-15",
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,655, 754 ft\u00b2, open house Dec 17); Zillow 'Now', price cut from $5,995",
+  "sources": [
+   { "label": "Corcoran", "url": "https://www.corcoran.com/listing/for-rent/555-west-43rd-street-8a-manhattan-ny-10036/24012720/regionId/1" },
+   { "label": "Zillow", "url": "https://www.zillow.com/homedetails/555-W-43rd-St-APT-8A-New-York-NY-10036/452718080_zpid/" }
+  ],
+  "flags": [
+   "Exposure unconfirmed",
+   "Price dropped $340 since listing (84 days on market)"
+  ],
+  "concerns": [
+   "Far west (11th Ave edge)",
+   "Newer building, not classic"
+  ],
+  "fit": "Roomy 754 sq ft 1BR with floor-to-ceiling windows, balcony, W/D and pets, one block from The Armory.",
+  "scores": { "loft": 2, "laundry": 10, "light": 8, "space": 6, "proximity": 10, "cats": 5, "price": 6, "bedroom": 9, "location": 6, "amenities": 8 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5655 }]
+ },
+ {
+  "id": "m-apt-1113-york-ave-20a",
+  "list": "manhattan-apartment",
+  "borough": "Manhattan",
+  "category": "apartment",
+  "title": "755 sq ft 1BR + 1.5 baths with floor-to-ceiling windows at Two Sutton Place North",
+  "address": "1113 York Ave (Two Sutton Place North)",
+  "unit": "20A",
+  "neighborhood": "Lenox Hill / Upper East Side",
+  "rent": 5900,
+  "netEffective": null,
+  "concession": null,
+  "brokerFee": "No fee (Vector leasing)",
+  "monthlyFees": null,
+  "beds": 1,
+  "bedLabel": "1 BR",
+  "baths": 1.5,
+  "sqft": 755,
+  "laundry": "In-unit",
+  "pets": "Pets allowed",
+  "threeCats": "Confirm with broker",
+  "light": "20th floor, floor-to-ceiling windows (building standard; A line has East River views); exposure not stated",
+  "bedroomWindow": "Yes",
+  "loftEvidence": "2014 black-glass Solow rental tower; no prewar character",
+  "renovated": "Yes",
+  "buildingType": "Luxury doorman rental tower (2014, 37 stories) with pool",
+  "yearBuilt": 2014,
+  "availableDate": "2026-12-15",
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,900, 755 ft\u00b2, Vector); StreetEasy building page 'Available: Now'",
+  "sources": [
+   { "label": "StreetEasy building", "url": "https://streeteasy.com/building/two-sutton-place-north" },
+   { "label": "CityRealty", "url": "https://www.cityrealty.com/nyc/lenox-hill/two-sutton-place-north-1113-york-avenue/58014" }
+  ],
+  "flags": [
+   "Exposure unconfirmed",
+   "Some units in building are furnished - confirm 20A is unfurnished"
+  ],
+  "concerns": [
+   "Top of budget",
+   "Far from favorites (60th & York)"
+  ],
+  "fit": "Large high-floor 1BR with half bath, floor-to-ceiling windows, W/D and pets, but expensive and far east.",
+  "scores": { "loft": 1, "laundry": 10, "light": 8, "space": 6, "proximity": 1, "cats": 5, "price": 4, "bedroom": 9, "location": 6, "amenities": 9 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5900 }]
+ },
+ {
+  "id": "m-apt-19-dutch-st-52d",
+  "list": "manhattan-apartment",
+  "borough": "Manhattan",
+  "category": "apartment",
+  "title": "52nd-floor 1BR with W/D at 19 Dutch",
+  "address": "19 Dutch St",
+  "unit": "52D",
+  "neighborhood": "Financial District / Fulton",
+  "rent": 5922,
+  "netEffective": null,
+  "concession": null,
+  "brokerFee": "No fee (Bozzuto leasing office)",
+  "monthlyFees": null,
+  "beds": 1,
+  "bedLabel": "1 BR",
+  "baths": 1,
+  "sqft": 695,
+  "laundry": "In-unit",
+  "pets": "Pets allowed",
+  "threeCats": "Confirm with broker",
+  "light": "52nd floor of 63-story tower; exposure not stated",
+  "bedroomWindow": "Unknown",
+  "loftEvidence": "2018 glass rental tower; no prewar character",
+  "renovated": "Yes",
+  "buildingType": "Full-service rental tower (2018, 63 floors, 483 units)",
+  "yearBuilt": 2018,
+  "availableDate": "2027-02-07",
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,921, 695 ft\u00b2); Linecity listed 12/15/2026 at $5,922, available 02/07/2027; building site plan 52-60 D available 02/08/2027",
+  "sources": [
+   { "label": "Linecity", "url": "https://www.linecity.com/listing/3950276/The-Dutch-19-Dutch-Street-Seaport-District-Manhattan-NY-Rent" },
+   { "label": "19 Dutch floor plans", "url": "https://www.19dutch.com/floor-plans/" }
+  ],
+  "flags": [
+   "Exposure unconfirmed",
+   "Price changes daily (revenue-managed)",
+   "One aggregator lists the D line as having W/D hookups only"
+  ],
+  "concerns": [
+   "Top of budget",
+   "FiDi - far from favorites",
+   "Not available until February"
+  ],
+  "fit": "Very high floor with W/D and pets in a newer tower, but pricey for 695 sq ft and far downtown.",
+  "scores": { "loft": 1, "laundry": 10, "light": 8, "space": 2, "proximity": 3, "cats": 5, "price": 4, "bedroom": 7, "location": 6, "amenities": 10 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5922 }],
+  "unicornBlocker": "Exposure unconfirmed; February availability"
+ },
+ {
+  "id": "m-apt-309-5th-ave-15b",
+  "list": "manhattan-apartment",
+  "borough": "Manhattan",
+  "category": "apartment",
+  "title": "705 sq ft 15th-floor 1BR with W/D at The Dylan, Fifth Ave & 32nd",
+  "address": "309 5th Ave (The Dylan)",
+  "unit": "15B",
+  "neighborhood": "NoMad / Midtown South",
+  "rent": 5957,
+  "netEffective": 5798,
+  "concession": "0.32 months free on 12-month lease",
+  "brokerFee": "No fee (Greystar leasing office)",
+  "monthlyFees": 77,
+  "beds": 1,
+  "bedLabel": "1 BR",
+  "baths": 1,
+  "sqft": 705,
+  "laundry": "In-unit",
+  "pets": "Cats allowed",
+  "threeCats": "Confirm with broker",
+  "light": "15th floor of a 36-story tower; exposure not stated",
+  "bedroomWindow": "Unknown",
+  "loftEvidence": "2013 glass rental tower; no prewar character",
+  "renovated": "Yes",
+  "buildingType": "Greystar doorman rental tower (2013, 36 stories, 165 units)",
+  "yearBuilt": 2013,
+  "availableDate": null,
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,957 base, $5,798 net, 705 ft\u00b2); Highrises.com 'New - 9 hours ago' at $5,856 on 2026-12-15",
+  "sources": [
+   { "label": "StreetEasy building", "url": "https://streeteasy.com/building/the-dylan?unit_type=rentals" },
+   { "label": "Highrises.com", "url": "https://www.highrises.com/rentals/details/309-5th-Ave-Apt-15B_New-York_NY_10016_M43585-74877" }
+  ],
+  "flags": [
+   "Exposure unconfirmed",
+   "Cats and dogs allowed (breed restrictions)",
+   "Revenue-managed price: $5,856-$5,957 seen today"
+  ],
+  "concerns": [
+   "$65-70/resident monthly amenity fee + utility admin fee",
+   "Glass tower, not classic"
+  ],
+  "fit": "Best-located new find: 705 sq ft 1BR with W/D and cats on Fifth Ave in NoMad near 254 PAS and Alma Lofts; light depends on exposure.",
+  "scores": { "loft": 1, "laundry": 10, "light": 7, "space": 2, "proximity": 10, "cats": 6, "price": 4, "bedroom": 7, "location": 9, "amenities": 8 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5957 }],
+  "unicornBlocker": "Exposure unconfirmed"
+ },
+ {
+  "id": "m-apt-346-w-53rd-st-6",
+  "list": "manhattan-apartment",
+  "borough": "Manhattan",
+  "category": "apartment",
+  "title": "1,000 sq ft renovated 2BR/2BA duplex with balcony, skyline patio and W/D",
+  "address": "346 W 53rd St",
+  "unit": "6",
+  "neighborhood": "Hell's Kitchen",
+  "rent": 5975,
+  "netEffective": 5121,
+  "concession": "2 months free on 14-month lease (StreetEasy)",
+  "brokerFee": "No fee (owner listing)",
+  "monthlyFees": null,
+  "beds": 2,
+  "bedLabel": "2 BR",
+  "baths": 2,
+  "sqft": 1000,
+  "laundry": "In-unit",
+  "pets": "Pets allowed",
+  "threeCats": "Confirm with broker",
+  "light": "Top-floor duplex (6th & 7th floors), private balcony plus outdoor patio with skyline views",
+  "bedroomWindow": "Yes",
+  "loftEvidence": "Renovated duplex in a mid-block elevator building",
+  "renovated": "Yes",
+  "buildingType": "Elevator apartment building (renovated duplex units)",
+  "yearBuilt": null,
+  "availableDate": "2026-12-15",
+  "status": "Available",
+  "verified": true,
+  "statusEvidence": "StreetEasy search result active 2026-12-15 ($5,975, 1,000 ft\u00b2, 2 months free / 14-mo); Zillow 'Available now', updated 2026-12-15",
+  "sources": [
+   { "label": "Zillow", "url": "https://www.zillow.com/homedetails/346-W-53rd-St-6-New-York-NY-10019/450828096_zpid/" },
+   { "label": "Zillow building", "url": "https://www.zillow.com/b/346-w-53rd-st-new-york-ny-3HcB/" }
+  ],
+  "flags": [
+   "Duplex: 2nd bedroom is upstairs on 7th floor",
+   "Cats and dogs OK (stated)",
+   "Owner also lists duplex 6R at $5,600 (1,000 sq ft, avail 12/15)",
+   "Tenant pays all utilities"
+  ],
+  "concerns": [
+   "Owner listing - confirm lease terms and management",
+   "Building age not stated"
+  ],
+  "fit": "Most space for the money: 1,000 sq ft renovated 2BR duplex with two outdoor spaces, W/D and pets, about $5,121 net.",
+  "scores": { "loft": 3, "laundry": 10, "light": 8, "space": 4, "proximity": 7, "cats": 6, "price": 6, "bedroom": 9, "location": 7, "amenities": 4 },
+  "firstSeen": "2026-12-15",
+  "lastChecked": "2026-12-15",
+  "priceHistory": [{ "date": "2026-12-15", "rent": 5975 }]
  }
 ]

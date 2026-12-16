@@ -1,24 +1,20 @@
 # Loft Hunt — Agent Instructions
 
-These are the standing instructions for the daily apartment hunt. **As of 2026-12-12 the hunt is MANHATTAN ONLY** —
-do not search or reverify Brooklyn (its old data is kept in the inventory but hidden on the site).
+These are the standing instructions for the daily apartment hunt. **The hunt is MANHATTAN ONLY.** Never search Brooklyn
+or add Brooklyn listings (old Brooklyn data was archived to `data/archive/` on 2026-12-15).
 The public site (`index.html`) renders everything from `data/inventory.json`.
 
-## Searches (four separate lists — never mix them)
+## Searches (two separate lists — never mix them)
 
 | List id | Borough | Category |
 |---|---|---|
 | `manhattan-loft` | Manhattan | Genuine lofts (industrial / warehouse / cast-iron / prewar loft buildings) |
 | `manhattan-apartment` | Manhattan | Regular (non-loft) apartments that meet the other requirements |
-| `brooklyn-loft` | Brooklyn | Genuine lofts |
-| `brooklyn-apartment` | Brooklyn | Regular (non-loft) apartments |
 
 ### Areas
 - **Manhattan:** preferably 70th Street and below. Prioritize Tribeca, SoHo, NoHo, Nolita, Chelsea, Flatiron,
   Greenwich Village, West Village, East Village, Lower East Side, Financial District, Midtown South.
   Other Manhattan areas only if unusually strong.
-- **Brooklyn:** DUMBO, Williamsburg, Greenpoint, Brooklyn Heights, Boerum Hill, Cobble Hill, Carroll Gardens,
-  Fort Greene, Clinton Hill, Gowanus, Red Hook, Prospect Heights, Park Slope, Bushwick.
 
 ### Requirements (kept deliberately loose)
 - **Layout:** prefer 1BR / convertible 1BR / junior 1BR / 1BR + office. Studios only if unusually strong. Flag flex walls & windowless sleeping areas.

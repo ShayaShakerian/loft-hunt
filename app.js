@@ -557,8 +557,8 @@
   function readHash() {
     if (location.hash === "#favorites") { state.borough = "Favorites"; return; }
     if (location.hash === "#tala") { state.borough = "Tala"; return; }
-    const m = location.hash.match(/^#(manhattan|brooklyn)-(loft|apartment|unicorn|premium)$/);
-    if (m) { state.borough = "Manhattan"; state.category = m[2]; }
+    const m = location.hash.match(/^#[a-z]+-(loft|apartment|unicorn|premium)$/);
+    if (m) { state.borough = "Manhattan"; state.category = m[1]; }
   }
   function syncTabs() {
     document.querySelectorAll("#boroughTabs button").forEach((b) => b.classList.toggle("active", b.dataset.borough === state.borough));

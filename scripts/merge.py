@@ -21,7 +21,7 @@ DATA = ROOT / "data"
 RAW = DATA / "raw"
 INVENTORY = DATA / "inventory.json"
 HISTORY = DATA / "history"
-LISTS = ["manhattan-loft", "manhattan-apartment", "brooklyn-loft", "brooklyn-apartment"]
+LISTS = ["manhattan-loft", "manhattan-apartment"]
 STATUSES = {"Available", "Rented", "In Contract", "Delisted", "Status Unverified"}
 
 
@@ -66,7 +66,7 @@ def main():
     added = updated = 0
     for name, item in batches:
             item["list"] = name
-            item["borough"] = "Manhattan" if name.startswith("manhattan") else "Brooklyn"
+            item["borough"] = "Manhattan"
             item["category"] = "loft" if name.endswith("loft") else "apartment"
             if item.get("status") not in STATUSES:
                 item["status"] = "Status Unverified"
